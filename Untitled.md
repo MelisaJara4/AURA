@@ -1,0 +1,1 @@
+quiero escribir un reporte inicial del proyecto que reuna lo existente con su resumen y fotografias, cual es el objetivo principal del proyecto y las metas. señalice las fallas actuales y todo lo que se plantea trabajar en esta segunda fase, asi como posibles soluciones o pasos a seguir. tambien que incluya un  aproximado para seguir

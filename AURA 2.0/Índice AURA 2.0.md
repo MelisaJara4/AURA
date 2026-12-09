@@ -1,0 +1,42 @@
+# Índice AURA 2.0
+
+Consulta el [[Proyecto Aura|alcance y las fases]], sigue las [tareas de puesta a punto](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/tareas%20de%20fase.md) y documenta los resultados en el [registro de trabajo de AURA 2.0](Tareas.md). Para consultar la tesis, los planos y el estado original de la línea, abre el [índice de AURA 1.0](../AURA%201.0/Index.md).
+
+## Diagnóstico y planificación
+
+- [Informe inicial de la celda](00%20Diagn%C3%B3stico/Informe%20inicial%20de%20la%20celda.md) · Inventario, incidencias D-01 a D-07, comprobaciones pendientes y galería fotográfica.
+- [Informe inicial del proyecto AURA 2.0](06%20Entregables/Informe%20inicial%20del%20proyecto%20AURA%202.0.md) · Resumen del estado de partida, objetivos, soluciones propuestas y Gantt preliminar de doce semanas.
+- [Presentación inicial del proyecto AURA 2.0 en Canva](https://canva.link/ia5pd8o6368s5vg) · Ocho diapositivas sobre el diagnóstico, las fases, los hitos y los criterios de validación.
+- [Guion para la reunión del 11 de diciembre de 2026](06%20Entregables/Guion%20para%20la%20reuni%C3%B3n%20del%2011%20de%20diciembre%20de%202026.md) · Propuesta de prototipo modular, prueba de cámaras en color e histórico de ciclos.
+
+## Investigación
+
+- [Comparativa de cámaras para AURA 2.0](Comparativa%20de%20cámaras%20para%20AURA%202.0.md) · Cuatro conjuntos de cámara y objetivo, cobertura de 100 × 100 mm, precios para tres estaciones y selección recomendada.
+- [Revisión técnica de las cámaras de AURA 2.0](06%20Entregables/Revisi%C3%B3n%20t%C3%A9cnica%20de%20las%20c%C3%A1maras%20de%20AURA%202.0.md) · Documentación de Cognex y criterios para conservar o sustituir cada cámara.
+- [[Documentación del FANUC M-6iB]] con la ficha técnica y los manuales de la unidad mecánica.
+
+## Dónde guardar cada archivo
+
+| Carpeta | Qué guardar |
+| --- | --- |
+| `00 Diagnóstico` | Inventario del equipo instalado, estado inicial de la celda, incidencias y fotos de partida. |
+| `02 Investigación` | Fichas técnicas, manuales, comparativas y notas de investigación. Registra la fuente y la fecha de consulta cuando corresponda. |
+| `03 Bitácora` | Una nota por sesión de trabajo con fecha, observaciones, decisiones y próximos pasos. Enlaza los archivos y pruebas de esa sesión. |
+| `04 Implementación` | Notas de cambios y archivos editables, como CAD, esquemas y proyectos de PLC. Usa la carpeta de la fase correspondiente. |
+| `05 Pruebas` | Procedimientos de validación, condiciones de prueba, resultados y evidencias. Indica qué se comprobó y qué queda pendiente. |
+| `06 Entregables` | Informes, planos exportados y paquetes de entrega con su fecha o versión. |
+
+## Fases de implementación
+
+- **Fase 1 - Puesta a punto**. Correcciones mecánicas, tolvas, giro del bloque y cableado.
+  - [Inventario de componentes CAD](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/Componentes.md). Resumen de la BOM y registro de archivos por estación.
+- **Fase 2 - Actualizaciones**. Migración a PLC Siemens, caja de piezas y visión artificial en color.
+- **Fase 3 - InduBrainAI**. Documentación de la integración con la celda.
+
+## Cómo registrar el trabajo
+
+Pon la fecha al inicio de las notas de sesión y de las pruebas, por ejemplo `AAAA-MM-DD - Prueba de tolva.md`. Guarda fotos y capturas junto al informe o prueba que documentan. Si un tema acumula varios archivos, crea una subcarpeta con su nombre, por ejemplo `02 Investigación/Visión artificial`.
+
+Para un cambio de tolva, anota la incidencia en el diagnóstico, registra la intervención en la bitácora y enlaza desde allí el diseño en la Fase 1 y el resultado en Pruebas. Actualiza el pendiente en las [tareas de la fase 1](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/tareas%20de%20fase.md).
+
+Para redactar un informe técnico, de viabilidad o de avance, usa la [plantilla de informes](../Plantillas/Plantilla%20de%20informes.md).
