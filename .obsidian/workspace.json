@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AURA 2.0/03 Bitácora/2026-12-09.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-09"
+              "title": "README"
             }
           }
         ]
@@ -41,7 +41,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": true,
+                "autoReveal": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -211,23 +211,30 @@
       "copilot:Open Copilot Agent Chat": false
     }
   },
-  "active": "fe7dd5bd5f3c3520",
+  "active": "db2b78160b347806",
   "lastOpenFiles": [
+    "AURA 2.0/06 Entregables/CAD/SW PKNGO/~$plataforma_placa.SLDPRT",
+    "AURA 2.0/06 Entregables/CAD/SW PKNGO/plataforma_placa.SLDPRT",
+    "AURA 2.0/06 Entregables/CAD/SW PKNGO/~$Part1.SLDPRT",
+    "AURA 2.0/06 Entregables/CAD/SW PKNGO/Part1.SLDPRT",
+    "AURA 2.0/06 Entregables/CAD/SW PKNGO/~$Ensamble_Principal.SLDASM",
+    "AURA 2.0/06 Entregables/CAD/SW PKNGO/~$Camara_V2.SLDPRT",
+    "AURA 2.0/06 Entregables/CAD/SW PKNGO/~$Caja_Triangulo.SLDPRT",
+    "AURA 2.0/06 Entregables/CAD/SW PKNGO/~$Caja_Cuadrado.SLDPRT",
+    "AURA 2.0/06 Entregables/CAD/SW PKNGO/~$Caja Redondo.SLDPRT",
+    "AURA 2.0/06 Entregables/CAD/SW PKNGO/~$Banda2_Completa.SLDASM",
+    "AURA 2.0/06 Entregables/CAD/SW PKNGO/~$S65V_colorsensors_IGES.SLDPRT",
+    "Untitled.md",
+    "Proyecto Aura.md",
+    "README.md",
+    "notas indubrain.md",
+    "cotizacion.md",
+    "AGENTS.md",
+    "AURA 2.0/Índice AURA 2.0.md",
+    "AURA 2.0/03 Bitácora/2026-12-09.md",
     "AURA 2.0/06 Entregables/Revisión técnica de las cámaras de AURA 2.0.md",
     "AURA 2.0/06 Entregables/Informe inicial del proyecto AURA 2.0.md",
     "AURA 2.0/06 Entregables/Guion para la reunión del 11 de diciembre de 2026.md",
-    "AURA 2.0/03 Bitácora/2026-12-09.md",
-    "notas indubrain.md",
-    "AURA 1.0/TESIS - SICMA21/1. Fase Proyecto/2. Planos Electricos/Manuales Electricos/Sinamics V20.pdf",
-    "AURA 1.0/TESIS - SICMA21/Anexo/Tesis _ documentos desactualizados/Diseño Electrico/Célula Robotica SICMA21.edb/IEC_symbol.sdb/XBlob.lck",
-    "AURA 1.0/TESIS - SICMA21/Anexo/Tesis _ documentos desactualizados/Diseño Electrico/Célula Robotica SICMA21.edb/IEC_symbol.sdb/Variant.eox",
-    "AURA 1.0/TESIS - SICMA21/Anexo/Tesis _ documentos desactualizados/Diseño Electrico/Célula Robotica SICMA21.edb/IEC_symbol.sdb/Variant.lck",
-    "AURA 1.0/TESIS - SICMA21/Anexo/Tesis _ documentos desactualizados/Diseño Electrico/Célula Robotica SICMA21.edb/IEC_symbol.sdb/XBlob.eod",
-    "AURA 1.0/TESIS - SICMA21/Anexo/Tesis _ documentos desactualizados/Diseño Electrico/Célula Robotica SICMA21.edb/IEC_symbol.sdb/XBlob.eox",
-    "AURA 1.0/TESIS - SICMA21/Anexo/Tesis _ documentos desactualizados/Diseño Electrico/Célula Robotica SICMA21.edb/Instance.eod",
-    "AURA 1.0/TESIS - SICMA21/Anexo/Tesis _ documentos desactualizados/Diseño Electrico/Célula Robotica SICMA21.edb/Instance.eox",
-    "AURA 1.0/TESIS - SICMA21/Anexo/Tesis _ documentos desactualizados/Diseño Electrico/Célula Robotica SICMA21.edb/GRAPHICS.slk",
-    "AURA 1.0/TESIS - SICMA21/Anexo/Tesis _ documentos desactualizados/Diseño Electrico/Célula Robotica SICMA21.edb/IEC_single_symbol.slk",
     "AURA 1.0/TESIS - SICMA21/1. Fase Proyecto/4. FSM Moore/FSM_Celula_Fanuc_Sicma21.png",
     "AURA 1.0/TESIS - SICMA21/Anexo/Tesis _ documentos desactualizados/Diseño Electrico/Imagenes/Logo_Sicma21.jpg",
     "AURA 1.0/TESIS - SICMA21/Anexo/Tesis _ documentos desactualizados/Diseño Electrico/Imagenes/Célula Sicma21_Recorte.png",
@@ -241,17 +248,11 @@
     "AURA 1.0/TESIS - SICMA21/5. Documentacion Final/Documentacion/Plano_Diagrama_P%26ID_Fanuc_Sicma21 - Andrés Villegas.pdf.md",
     "AURA 1.0/Index.md",
     "AURA 1.0/Resumen del Proyecto V1.0.md",
-    "cotizacion.md",
-    "AGENTS.md",
-    "Proyecto Aura.md",
     "AURA 2.0/Tareas.md",
-    "AURA 2.0/Índice AURA 2.0.md",
-    "Untitled.md",
     "AURA 2.0/00 Diagnóstico/Informe inicial de la celda.md",
     "AURA 2.0/04 Implementación/Fase 1 - Puesta a punto/Comparativa de cámaras para AURA 2.0.md",
     "AURA 2.0/03 Bitácora/2026-12-07.md",
     "AURA 2.0/04 Implementación/Fase 1 - Puesta a punto/Componentes.md",
-    "README.md",
     "Untitled 2.md",
     "AURA 2.0/03 Bitácora/2026-12-04.md",
     "AURA 2.0/03 Bitácora/2026-11-26.md",
