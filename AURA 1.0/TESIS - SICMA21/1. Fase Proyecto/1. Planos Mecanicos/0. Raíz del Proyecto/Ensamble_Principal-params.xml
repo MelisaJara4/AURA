@@ -1,0 +1,472 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<ParamWithValueList xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+  <version>20080502</version>
+
+  <parameterTypes>
+    <ParamType>
+      <typeName>Inventor</typeName>
+      <typeCode>0</typeCode>
+    </ParamType>
+    <ParamType>
+      <typeName>String</typeName>
+      <typeCode>1</typeCode>
+    </ParamType>
+    <ParamType>
+      <typeName>Boolean</typeName>
+      <typeCode>2</typeCode>
+    </ParamType>
+  </parameterTypes>
+
+  <parameters>
+    <ParamWithValue>
+      <name>d65</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d71</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d73</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d94</name>
+      <typeCode>mm</typeCode>
+      <value>0 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d96</name>
+      <typeCode>mm</typeCode>
+      <value>0.500 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d97</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d100</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d116</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d124</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d130</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d131</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d132</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d139</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d140</name>
+      <typeCode>mm</typeCode>
+      <value>1.500 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d143</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d144</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d145</name>
+      <typeCode>mm</typeCode>
+      <value>2.233 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d148</name>
+      <typeCode>mm</typeCode>
+      <value>16 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d152</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d153</name>
+      <typeCode>mm</typeCode>
+      <value>30 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d154</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d159</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d161</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d168</name>
+      <typeCode>mm</typeCode>
+      <value>30 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d169</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d170</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d171</name>
+      <typeCode>mm</typeCode>
+      <value>30 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d174</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d175</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d176</name>
+      <typeCode>mm</typeCode>
+      <value>55.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d177</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d178</name>
+      <typeCode>mm</typeCode>
+      <value>55 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d179</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d180</name>
+      <typeCode>mm</typeCode>
+      <value>55 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d181</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d182</name>
+      <typeCode>mm</typeCode>
+      <value>36.500 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d183</name>
+      <typeCode>mm</typeCode>
+      <value>5 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d184</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d185</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d186</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d187</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d188</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d189</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>sa_0</name>
+      <typeCode>N</typeCode>
+      <value>100 N</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>sa_1</name>
+      <typeCode>N</typeCode>
+      <value>100 N</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d193</name>
+      <typeCode>mm</typeCode>
+      <value>3.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d196</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d198</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d199</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d200</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d201</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d203</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d204</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d205</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d207</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+    <ParamWithValue>
+      <name>d210</name>
+      <typeCode>mm</typeCode>
+      <value>0.000 mm</value>
+      <comment/>
+      <isKey>false</isKey>
+      <tolerance>Default;Nominal;Document Precision</tolerance>
+    </ParamWithValue>
+  </parameters>
+
+</ParamWithValueList>
