@@ -4,53 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "0d8cba28c0c8447b",
+        "id": "3f9016edddc19a53",
         "type": "tabs",
         "children": [
           {
-            "id": "cf6fd6723d113c42",
+            "id": "fe7dd5bd5f3c3520",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AURA 2.0/03 Bitácora/2026-12-07.md",
+                "file": "AURA 2.0/03 Bitácora/2026-12-09.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-07"
+              "title": "2026-12-09"
             }
           },
           {
-            "id": "a244370aa96e805a",
+            "id": "f2dee0fb5ea4b718",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AURA 2.0/06 Entregables/Guion para la reunión del 11 de diciembre de 2026.md",
+                "file": "notas indubrain.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Guion para la reunión del 11 de diciembre de 2026"
-            }
-          },
-          {
-            "id": "87ee9871a0d107d3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "AURA 2.0/04 Implementación/Fase 1 - Puesta a punto/Comparativa de cámaras para AURA 2.0.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Comparativa de cámaras para AURA 2.0"
+              "title": "notas indubrain"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -205,8 +191,8 @@
             "state": {
               "type": "calendar",
               "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Calendar"
+              "icon": "lucide-ghost",
+              "title": "calendar"
             }
           },
           {
@@ -215,8 +201,8 @@
             "state": {
               "type": "copilot-agent-chat-view",
               "state": {},
-              "icon": "copilot-agent",
-              "title": "Copilot Agent Chat"
+              "icon": "lucide-ghost",
+              "title": "copilot-agent-chat-view"
             }
           }
         ],
@@ -240,54 +226,54 @@
       "copilot:Open Copilot Agent Chat": false
     }
   },
-  "active": "87ee9871a0d107d3",
+  "active": "f2dee0fb5ea4b718",
   "lastOpenFiles": [
+    "Attachments/Pasted image 20261209192657.png",
+    "Attachments/Pasted image 20261209191405.png",
+    "Attachments/Pasted image 20261209191336.png",
+    "Attachments/Pasted image 20261209191207.png",
+    "Attachments/Pasted image 20261209190848.png",
+    "Attachments",
+    "AURA 2.0/03 Bitácora/2026-12-09.md",
+    "notas indubrain.md",
+    "cotizacion.md",
+    "AGENTS.md",
+    "Proyecto Aura.md",
     "AURA 2.0/06 Entregables/Guion para la reunión del 11 de diciembre de 2026.md",
-    "AURA 2.0/03 Bitácora/2026-12-07.md",
-    "AURA 2.0/04 Implementación/Fase 1 - Puesta a punto/Comparativa de cámaras para AURA 2.0.md",
+    "AURA 2.0/Tareas.md",
+    "AURA 2.0/Índice AURA 2.0.md",
     "AURA 2.0/06 Entregables/Revisión técnica de las cámaras de AURA 2.0.md",
+    "AURA 2.0/06 Entregables/Informe inicial del proyecto AURA 2.0.md",
+    "Untitled.md",
+    "AURA 2.0/00 Diagnóstico/Informe inicial de la celda.md",
+    "AURA 2.0/04 Implementación/Fase 1 - Puesta a punto/Comparativa de cámaras para AURA 2.0.md",
+    "output/word/Ficha de cámara y objetivo.docx",
+    "output/word",
+    "output/pdf/Ficha de cámara y objetivo.pdf",
+    "output/pdf",
+    "output",
+    "AURA 2.0/03 Bitácora/2026-12-07.md",
+    "AURA 2.0/04 Implementación/Fase 1 - Puesta a punto/Componentes.md",
+    "README.md",
+    "Untitled 2.md",
     "AURA 2.0/03 Bitácora/2026-12-04.md",
     "AURA 2.0/03 Bitácora/2026-11-26.md",
-    "Untitled 1.md",
     "AURA 2.0/06 Entregables/CAD/SW/packngo2/sw/Nueva carpeta/~$Soporte_Cam_N2.SLDPRT",
     "AURA 2.0/06 Entregables/CAD/SW/packngo2/sw/Nueva carpeta/~$Camara_V2.SLDPRT",
     "AURA 2.0/06 Entregables/CAD/SW/packngo2/sw/Nueva carpeta/~$Soporte_Sensor_Color_V2.SLDPRT",
     "AURA 2.0/06 Entregables/CAD/SW/packngo2/sw/Nueva carpeta/~$FinalBanda.SLDPRT",
-    "AURA 2.0/06 Entregables/CAD/SW/packngo2/sw/Nueva carpeta/~$Pieza_Adicional_3_2.SLDPRT",
-    "AURA 2.0/06 Entregables/CAD/SW/packngo2/sw/Nueva carpeta/~$Pieza_Adicional_1_2.SLDPRT",
-    "AURA 2.0/06 Entregables/CAD/SW/packngo2/sw/Nueva carpeta/~$Pieza_Adicional_6.SLDPRT",
-    "AURA 2.0/06 Entregables/CAD/SW/packngo2/sw/Nueva carpeta/~$Pieza_Adicional_3_1.SLDPRT",
-    "AURA 2.0/06 Entregables/CAD/SW/packngo2/sw/Nueva carpeta/~$Pieza_Adicional_2_1.SLDPRT",
-    "AURA 2.0/06 Entregables/CAD/SW/packngo2/sw/Nueva carpeta/~$Soporte_Cam_Presion.SLDPRT",
     "AURA 2.0/06 Entregables/CAD/SW/packngo2/Design Data/Simulation/Report/Autodesk_Logo_Black.png",
-    "AURA 2.0/04 Implementación/Fase 1 - Puesta a punto/Componentes.md",
     "AURA 2.0/04 Implementación/Fase 1 - Puesta a punto/tareas de fase.md",
-    "AURA 2.0/06 Entregables/Informe inicial del proyecto AURA 2.0.md",
-    "AURA 2.0/00 Diagnóstico/Informe inicial de la celda.md",
-    "AURA 2.0/Tareas.md",
-    "AURA 2.0/Índice AURA 2.0.md",
     "AURA 2.0/00 Diagnóstico/attachments/Pasted image 20261130101936.png",
     "AURA 2.0/00 Diagnóstico/attachments/Pasted image 20261130102002.png",
-    "Untitled.md",
     "AURA 2.0/00 Diagnóstico/attachments/Pasted image 20261130103341.png",
     "AURA 2.0/00 Diagnóstico/attachments/Pasted image 20261130101905.png",
     "AURA 2.0/00 Diagnóstico/attachments/Pasted image 20261130101931.png",
-    "AURA 2.0/00 Diagnóstico/attachments/Pasted image 20261130103249.png",
-    "AURA 2.0/00 Diagnóstico/attachments/Pasted image 20261130103057.png",
-    "AURA 2.0/00 Diagnóstico/attachments/Pasted image 20261130103043.png",
-    "AURA 2.0/00 Diagnóstico/attachments/Pasted image 20261130102128.png",
-    "Proyecto Aura.md",
     "AURA 2.0/03 Bitácora/Untitled.md",
     "AURA 1.0/Resumen del Proyecto V1.0.md",
     "AURA 1.0/Index.md",
     "clave sw.md",
-    "AGENTS.md",
     "Tareas general.md",
-    "AURA 2.0/03 Bitácora/2026-11-27.md",
-    "file:C:/Users/mjaramillo/Desktop/Partes_diarios_noviembre_2026.md",
-    "file:C:/Users/mjaramillo/Desktop/pomodoro-month-2026-11-27.md",
-    "AURA 2.0/04 Implementación/Fase 1 - Puesta a punto/Untitled.md",
-    "().md",
     "Untitled.canvas",
     "Sin título.canvas"
   ]
