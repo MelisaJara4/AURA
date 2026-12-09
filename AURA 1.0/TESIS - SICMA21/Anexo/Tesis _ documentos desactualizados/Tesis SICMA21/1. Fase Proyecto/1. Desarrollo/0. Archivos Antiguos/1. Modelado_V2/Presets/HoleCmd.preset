@@ -1,0 +1,12 @@
+<Presets Version="1">
+  <Preset Name="Agujero sencillo_Taladrado_Plano_5" ID="e5b9c47d-96d5-434a-ba6f-8349c00a7aa6" MruTime="2025-03-06 14:03:58" MrmTime="2025-03-06 14:03:58">
+    <SeatType Value="IDC_HOLE_DRILL_BTN" />
+    <HoleType Value="IDC_HOLE_SIMPLE_BTN" />
+    <Termination Value="IDC_TERM_DISTANCE" />
+    <DrillPoint Value="IDC_HOLE_DRILL_FLAT_BTN" />
+    <IMate Value="False" />
+    <ExtendStart Value="False" />
+    <Depth Value="5 mm" />
+    <Diameter Value="5 mm" />
+  </Preset>
+</Presets>
