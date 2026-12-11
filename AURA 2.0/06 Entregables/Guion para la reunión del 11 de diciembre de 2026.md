@@ -38,5 +38,5 @@ Me gustaría que hoy salgamos con tres acuerdos. El primero es dar luz verde al 
 
 - [Nota de partida del 7 de diciembre](../03%20Bit%C3%A1cora/2026-12-07.md)
 - [Diagnóstico de la celda, incidencias D-02 y D-05](../00%20Diagn%C3%B3stico/Informe%20inicial%20de%20la%20celda.md)
-- [Comparativa de cámaras y objetivos](../04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/Comparativa%20de%20c%C3%A1maras%20para%20AURA%202.0.md)
+- [Comparativa de cámaras y objetivos](Comparativa%20de%20cámaras%20para%20AURA%202.0.md)
 - [Alcance y fases del proyecto AURA](../../Proyecto%20Aura.md)

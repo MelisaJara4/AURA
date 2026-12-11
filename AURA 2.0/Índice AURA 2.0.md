@@ -11,7 +11,7 @@ Consulta el [[Proyecto Aura|alcance y las fases]], sigue las [tareas de puesta a
 
 ## Investigación
 
-- [Comparativa de cámaras para AURA 2.0](Comparativa%20de%20cámaras%20para%20AURA%202.0.md) · Cuatro conjuntos de cámara y objetivo, cobertura de 100 × 100 mm, precios para tres estaciones y selección recomendada.
+- [Comparativa de cámaras para AURA 2.0](Comparativa%20de%20cámaras%20para%20AURA%202.0.md) · Cuatro conjuntos, precios para tres estaciones y comprobación del campo de visión con los objetivos Fujinon de 16 mm y Basler de 8 mm.
 - [Revisión técnica de las cámaras de AURA 2.0](06%20Entregables/Revisi%C3%B3n%20t%C3%A9cnica%20de%20las%20c%C3%A1maras%20de%20AURA%202.0.md) · Documentación de Cognex y criterios para conservar o sustituir cada cámara.
 - [[Documentación del FANUC M-6iB]] con la ficha técnica y los manuales de la unidad mecánica.
 
@@ -29,7 +29,8 @@ Consulta el [[Proyecto Aura|alcance y las fases]], sigue las [tareas de puesta a
 ## Fases de implementación
 
 - **Fase 1 - Puesta a punto**. Correcciones mecánicas, tolvas, giro del bloque y cableado.
-  - [Inventario de componentes CAD](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/Componentes.md). Resumen de la BOM y registro de archivos por estación.
+  - [Inventario de componentes CAD](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/Componentes.md). BOM de SOLIDWORKS y registro enlazado de piezas y ensamblajes por carpeta.
+  - [Propuesta de organización del CAD en SOLIDWORKS](06%20Entregables/CAD/Propuesta%20de%20organizaci%C3%B3n%20del%20CAD%20en%20SOLIDWORKS.md). Propuesta inicial archivada con enlaces a los archivos CAD actuales.
 - **Fase 2 - Actualizaciones**. Migración a PLC Siemens, caja de piezas y visión artificial en color.
 - **Fase 3 - InduBrainAI**. Documentación de la integración con la celda.
 

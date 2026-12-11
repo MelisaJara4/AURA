@@ -2,6 +2,22 @@
 
 Track commissioning actions in the [Phase 1 task list](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/tareas%20de%20fase.md).
 
+## 2026-12-10
+
+- Updated the [CAD component inventory](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/Componentes.md) to the deployed SOLIDWORKS package. Reconciled 193 BOM rows with 137 CAD files, added four CAD files outside the BOM, and verified all 141 CAD links.
+
+- Applied all 137 unique SOLIDWORKS BOM destination paths and renamed 97 files. Preserved all 25 identified purchased filenames. SOLIDWORKS opened the deployed main assembly with zero errors or warnings and resolved 267 occurrences across 138 referenced CAD documents.
+
+- Updated the 193 SOLIDWORKS BOM name and path proposals using the read-only FeatureManager folder tree. Preserved purchased filenames and checked all 141 CAD files against their original paths and checksums.
+
+- Added the Fujinon lens reuse check to the [camera comparison report](Comparativa%20de%20cámaras%20para%20AURA%202.0.md), including the field-of-view estimates at 250 mm and the clearance required for the recommended 8 mm lens. Updated the AURA 2.0 index link.
+
+- Checked reuse of the two user-identified Fujinon HF16HA-1B lenses (16 mm, f/1.4, C-mount). They fit the C-mount Daheng MER2-160-75GC-P and Basler a2A1920-51gcBAS mechanically. At a nominal 250 mm working distance, their estimated fields are 73 × 55 mm and 97 × 61 mm respectively. Full 100 × 100 mm coverage requires a wider lens at each station. The estimates have not been checked on the cell.
+
+- Added proposed names, destination paths, and review notes to all 193 rows of the SOLIDWORKS Pack and Go BOM.
+
+- Drafted the [SOLIDWORKS Pack and Go naming and folder proposal](06%20Entregables/CAD/Propuesta%20de%20organizaci%C3%B3n%20del%20CAD%20en%20SOLIDWORKS.md). Matched 193 BOM rows to 137 CAD files and flagged four CAD files outside the BOM. The package was left unchanged.
+
 ## 2026-12-07
 
 - Wrote a [speaking script for the December 11 meeting](06%20Entregables/Guion%20para%20la%20reuni%C3%B3n%20del%2011%20de%20diciembre%20de%202026.md) with project context and three decisions for attendees.
