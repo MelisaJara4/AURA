@@ -73,12 +73,12 @@ El sensor Sony IMX264 de 5 MP conserva el muestreo aproximado de la opción de 3
 
 *Tabla 3. Comparación de los cuatro conjuntos de cámara y objetivo*
 
-| Cámara | Objetivo Basler | Resolución | Campo a 250 mm (ancho × alto) | Cámara | Objetivo | Total por estación | Total para tres | Ventaja principal | Adecuación a AURA |
-| --- | --- | --- | --- | ---: | ---: | ---: | ---: | --- | ---: |
-| **Daheng MER2-160-75GC-P** | C23-0824-5M, 8 mm | 1440 × 1080 | ≈150 × 113 mm | 273 € | 106 € | **379 €** | **1.137 €** | Menor coste y detalle suficiente según el cálculo para un orificio de 10 mm. | **5/5** |
-| Basler ace 2 a2A1920-51gcBAS | C23-0824-5M, 8 mm | 1920 × 1200 | ≈200 × 125 mm | 359 € | 106 € | 465 € | 1.395 € | Campo más amplio con el mismo objetivo de 8 mm. | 4/5 |
-| Daheng MER2-302-37GC-P | C23-1224-5M, 12 mm | 2048 × 1536 | ≈140 × 105 mm | 413 € | 106 € | 519 € | 1.557 € | Mayor muestreo con un encuadre ajustado. | 3/5 |
-| Daheng MER2-503-23GC-P | C23-1224-5M, 12 mm | 2448 × 2048 | ≈168 × 140 mm | 552 € | 106 € | 658 € | 1.974 € | Mayor muestreo con margen para el movimiento de la pieza. | 4/5 |
+| Cámara                       | Objetivo Basler    | Resolución  | Campo a 250 mm (ancho × alto) | Cámara | Objetivo | Total por estación | Ventaja principal                                                            |
+| ---------------------------- | ------------------ | ----------- | ----------------------------- | -----: | -------: | -----------------: | ---------------------------------------------------------------------------- |
+| **Daheng MER2-160-75GC-P**   | C23-0824-5M, 8 mm  | 1440 × 1080 | ≈150 × 113 mm                 |  273 € |    106 € |          **379 €** | Menor coste y detalle suficiente según el cálculo para un orificio de 10 mm. |
+| Basler ace 2 a2A1920-51gcBAS | C23-0824-5M, 8 mm  | 1920 × 1200 | ≈200 × 125 mm                 |  359 € |    106 € |              465 € | Campo más amplio con el mismo objetivo de 8 mm.                              |
+| Daheng MER2-302-37GC-P       | C23-1224-5M, 12 mm | 2048 × 1536 | ≈140 × 105 mm                 |  413 € |    106 € |              519 € | Mayor muestreo con un encuadre ajustado.                                     |
+| Daheng MER2-503-23GC-P       | C23-1224-5M, 12 mm | 2448 × 2048 | ≈168 × 140 mm                 |  552 € |    106 € |              658 € | Mayor muestreo con margen para el movimiento de la pieza.                    |
 
 La puntuación de 1 a 5 es una valoración para AURA que prioriza el coste del conjunto, el margen de encuadre y el detalle disponible para medir la posición. El muestreo estimado indica cuántos píxeles cubren una distancia física. La precisión de medida se tendrá que comprobar con la óptica calibrada, la iluminación definitiva y piezas en movimiento.
 

@@ -7,7 +7,7 @@ Consulta el [[Proyecto Aura|alcance y las fases]], sigue las [tareas de puesta a
 - [Informe inicial de la celda](00%20Diagn%C3%B3stico/Informe%20inicial%20de%20la%20celda.md) · Inventario, incidencias D-01 a D-07, comprobaciones pendientes y galería fotográfica.
 - [Informe inicial del proyecto AURA 2.0](06%20Entregables/Informe%20inicial%20del%20proyecto%20AURA%202.0.md) · Resumen del estado de partida, objetivos, soluciones propuestas y Gantt preliminar de doce semanas.
 - [Presentación inicial del proyecto AURA 2.0 en Canva](https://canva.link/ia5pd8o6368s5vg) · Ocho diapositivas sobre el diagnóstico, las fases, los hitos y los criterios de validación.
-- [Guion para la reunión del 11 de diciembre de 2026](06%20Entregables/Guion%20para%20la%20reuni%C3%B3n%20del%2011%20de%20diciembre%20de%202026.md) · Propuesta de prototipo modular, prueba de cámaras en color e histórico de ciclos.
+- [reunión del 11 de diciembre de 2026](reunión%20del%2011%20de%20diciembre%20de%202026.md) · Propuesta de prototipo modular, prueba de cámaras en color e histórico de ciclos.
 
 ## Investigación
 

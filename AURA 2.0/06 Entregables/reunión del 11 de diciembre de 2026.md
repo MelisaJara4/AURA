@@ -1,8 +1,5 @@
-# Guion para la reunión de AURA 2.0 del 11 de diciembre de 2026
 
-*Intervención de unos cinco minutos.*
 
-## Apertura
 
 Buenos días. Para quienes veis AURA por primera vez, es una pequeña línea de producción que usamos para formación. Un robot y dos cintas transportadoras mueven las piezas. En distintos puntos de la línea se realizan operaciones y se comprueba que las piezas queden bien antes de clasificarlas.
 

@@ -20,7 +20,7 @@ Track commissioning actions in the [Phase 1 task list](04%20Implementaci%C3%B3n/
 
 ## 2026-12-07
 
-- Wrote a [speaking script for the December 11 meeting](06%20Entregables/Guion%20para%20la%20reuni%C3%B3n%20del%2011%20de%20diciembre%20de%202026.md) with project context and three decisions for attendees.
+- Wrote a [speaking script for the December 11 meeting](reunión%20del%2011%20de%20diciembre%20de%202026.md) with project context and three decisions for attendees.
 
 - Prepared the [December 11 meeting outline](03%20Bit%C3%A1cora/2026-12-07.md) with the modular station proposal, camera options from the selection report, and PLC data logging for future InduBrainAI integration.
 
