@@ -1,0 +1,51 @@
+{
+  "scope": "DG",
+  "version": 2,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "query.sql"
+  ],
+  "attributes": {
+    "useMaxReturnSize": false,
+    "autoBatchEnabled": false,
+    "fallbackValue": "",
+    "maxReturnSize": 100,
+    "cacheUnit": "SEC",
+    "type": "Query",
+    "enabled": true,
+    "cacheAmount": 1,
+    "cacheEnabled": false,
+    "database": "Sicma21_DB_Local",
+    "fallbackEnabled": false,
+    "lastModificationSignature": "4b9ac1bd44b315b57cbfef0847a933348c8cd427c296d73cfdd3de443c19adae",
+    "permissions": [
+      {
+        "zone": "",
+        "role": ""
+      }
+    ],
+    "lastModification": {
+      "actor": "AVillegas",
+      "timestamp": "2025-10-07T13:45:32Z"
+    },
+    "syntaxProvider": "class com.adbs.syntax.UniversalSyntaxProvider",
+    "parameters": [
+      {
+        "type": "Parameter",
+        "identifier": "usuario",
+        "sqlType": 7
+      },
+      {
+        "type": "Parameter",
+        "identifier": "fechaInicio",
+        "sqlType": 8
+      },
+      {
+        "type": "Parameter",
+        "identifier": "fechaFin",
+        "sqlType": 8
+      }
+    ]
+  }
+}

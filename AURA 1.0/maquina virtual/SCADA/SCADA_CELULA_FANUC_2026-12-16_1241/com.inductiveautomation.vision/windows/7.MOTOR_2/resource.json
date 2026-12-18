@@ -1,0 +1,18 @@
+{
+  "scope": "C",
+  "version": 2,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "window.bin",
+    "thumbnail.png"
+  ],
+  "attributes": {
+    "xml-format-version": 1,
+    "lastModificationSignature": "297c951237b15da6b22efec962395a499294f7d758c7811b4f8a7322d9957eec",
+    "lastModification": {
+      "actor": "AVillegas",
+      "timestamp": "2025-10-15T14:27:37Z"
+    }
+  }
+}

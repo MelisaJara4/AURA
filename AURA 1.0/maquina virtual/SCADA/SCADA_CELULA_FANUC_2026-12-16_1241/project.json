@@ -1,0 +1,7 @@
+{
+  "title": "SCADA CELULA SICMA21",
+  "description": "Sistema SCADA desarrollado para la supervisión y control de la célula robótica FANUC de la empresa SICMA21. El proyecto integra el PLC Omron CJ1M, el robot FANUC M-6iB y los elementos de campo mediante DeviceNet, con monitoreo y control desde Ignition Vision.",
+  "enabled": true,
+  "inheritable": false,
+  "parent": ""
+}

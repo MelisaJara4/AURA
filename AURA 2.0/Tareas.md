@@ -2,6 +2,23 @@
 
 Track commissioning actions in the [Phase 1 task list](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/tareas%20de%20fase.md).
 
+## 2026-12-18
+
+- Reviewed the photos and the incomplete 90° turn documented in [finding D-03](00%20Diagn%C3%B3stico/Informe%20inicial%20de%20la%20celda.md#D-03%20%E2%80%94%20Estaci%C3%B3n%20de%20giro). The [CAD inventory](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/Componentes.md) lists a Festo DRVS-16-90-P. A magnetic gripper quotation should specify the holding force and slip resistance on the actual part. The installed actuator, working pressure, and cause of the incomplete turn remain unverified.
+- The user reported that the DIY suction cup grips poorly and may have been added after the thesis presentation. They proposed replacing the rotating side plates with a shaft-mounted holding magnet and fitting steel inserts into the approximately 50 g PLA cube. Shortlisted the Hyab 71-1212-24-JS (24 V DC, Ø12 mm, 10 N catalog pull) for a prototype and the Ø15 mm, 20 N 71-1515-24-JS as a second quote option. [Hyab catalog](https://hyab.com/catproduct.php?cat=Elektromagnet+cylinder&id=11736&lang=en)
+- Documented the shaft-mounted electromagnet proposal in the [conveyor 1 turning station design note](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/Propuesta%20de%20electroim%C3%A1n%20para%20la%20estaci%C3%B3n%20de%20giro%20de%20la%20banda%201.md), with a prototype materials list and acceptance checks. Catalog data was reviewed. Fit, grip and release still require a test on the cell.
+- [ ] Measure shaft-to-cube clearance, verify positioning after removal of the rotating side plates, and test 90° rotation and release with a flush steel insert. Confirm belt support, resistance to angular slip, and release at the maximum operating cycle rate. The installed geometry and the two candidates' performance remain unverified.
+
+## 2026-12-17
+
+- Compared Ignition Trial with four locally hosted alternatives in the [SCADA software comparison](02%20Investigaci%C3%B3n/Comparativa%20de%20software%20SCADA%20para%20AURA%202.0.md). Shortlisted FUXA and Rapid SCADA Community. The documented OMRON path depends on KepServerEX. The installed license, planned Siemens CPU, and live compatibility remain unverified.
+- [ ] Pilot FUXA with the three color counters and two alarms, then verify acquisition continuity and a data export for InduBrainAI.
+
+## 2026-12-16
+
+- Reviewed the original Ignition project documentation, SQLite connection, historian, alarm journal, and available archives. Added the [Phase 3 data access plan](04%20Implementaci%C3%B3n/Fase%203%20-%20InduBrainAI/Plan%20de%20acceso%20a%20datos%20de%20AURA%20para%20InduBrainAI.md) and linked it in the AURA 2.0 index. The live Gateway, SQLite file, and historical coverage remain unverified.
+- [ ] Locate the original PC Station or its backup and confirm whether a real session of counters and alarms can be recovered for the read-only pilot.
+
 ## 2026-12-10
 
 - Updated the [CAD component inventory](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/Componentes.md) to the deployed SOLIDWORKS package. Reconciled 193 BOM rows with 137 CAD files, added four CAD files outside the BOM, and verified all 141 CAD links.
