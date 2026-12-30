@@ -4,6 +4,8 @@ Track commissioning actions in the [Phase 1 task list](04%20Implementaci%C3%B3n/
 
 ## 2026-12-30
 
+- Wrote the root [README](../README.md) with an overview of the SICMA21 training cell, the original project, and the three modernization phases.
+
 - Moved the virtual-machine files into [Cell software](../AURA%201.0/Index.md#Cell%20software) and added usage notes for the PLC, robot, OPC UA, Ignition and cell backups. Verified 91 files by SHA-256 after moving them. Two editable CX-Programmer projects are present. The version installed on the PLC remains unverified.
 
 - Updated the [AURA 1.0 index](../AURA%201.0/Index.md), the [AURA 2.0 index](%C3%8Dndice%20AURA%202.0.md), and the [vault homepage](../Inicio%20-%20AURA.md). Repaired links to archived documents and added the original SCADA sources and Perspective test status. The Perspective test note records that all 103 simulation tags were verified on 8090 after the earlier check. Installation and rendering of v0.2.2 on that Gateway remain pending.
