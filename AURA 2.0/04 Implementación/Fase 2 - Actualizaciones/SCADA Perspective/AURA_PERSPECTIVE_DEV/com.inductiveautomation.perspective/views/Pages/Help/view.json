@@ -1,0 +1,150 @@
+{
+  "custom": {},
+  "params": {},
+  "propConfig": {},
+  "props": {
+    "defaultSize": {
+      "width": 1080,
+      "height": 800
+    }
+  },
+  "root": {
+    "type": "ia.container.flex",
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column",
+      "style": {
+        "gap": "10px",
+        "padding": "16px",
+        "overflow": "auto",
+        "backgroundColor": "#f4f7fa"
+      }
+    },
+    "children": [
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Title"
+        },
+        "props": {
+          "text": "Información de la célula",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "fontSize": "28px",
+            "fontWeight": 750,
+            "color": "#13283b"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Project"
+        },
+        "props": {
+          "text": "Puesta a punto de una célula industrial FANUC · SICMA21",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Author"
+        },
+        "props": {
+          "text": "Proyecto original de Andrés Mauricio Villegas Zapata.",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Process"
+        },
+        "props": {
+          "text": "Dos bandas transportan piezas para su detección, inspección y clasificación con el robot.",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Operate"
+        },
+        "props": {
+          "text": "Desde Principal, selecciona el robot, un motor o una electroválvula en el sinóptico.",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Quality"
+        },
+        "props": {
+          "text": "«Sin comunicación» indica que el valor del banco aún no se puede confirmar.",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Simulation"
+        },
+        "props": {
+          "text": "Las solicitudes y estados son datos de banco. Las maniobras están deshabilitadas.",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      }
+    ]
+  }
+}

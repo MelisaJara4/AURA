@@ -1,0 +1,16 @@
+{
+  "scope": "D",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "data.bin"
+  ],
+  "attributes": {
+    "lastModificationSignature": "5f6c4229b82f3f0b82d6d6ba2e7d9d0531529d6a109f6215f1e61c64678b4055",
+    "lastModification": {
+      "actor": "AVillegas",
+      "timestamp": "2025-10-07T09:57:48Z"
+    }
+  }
+}

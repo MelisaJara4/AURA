@@ -1,0 +1,7 @@
+{
+  "title": "AURA_PERSPECTIVE_DEV",
+  "description": "Célula FANUC · Banco de simulación",
+  "enabled": true,
+  "inheritable": false,
+  "parent": ""
+}

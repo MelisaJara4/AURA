@@ -1,0 +1,17 @@
+{
+  "scope": "C",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "onStartup.py"
+  ],
+  "attributes": {
+    "lastModificationSignature": "2d7d12c52008e984c4287bd798fec6e5c493ca0e334684db644efb4b5857e369",
+    "lastModification": {
+      "actor": "AVillegas",
+      "timestamp": "2025-09-24T21:26:31Z"
+    },
+    "enabled": true
+  }
+}

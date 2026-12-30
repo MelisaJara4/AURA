@@ -1,5 +1,7 @@
 # Índice AURA 2.0
 
+[Inicio de AURA](../Inicio%20-%20AURA.md) · Pendientes activos, trabajo reciente y accesos por tema.
+
 Consulta el [[Proyecto Aura|alcance y las fases]], sigue las [tareas de puesta a punto](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/tareas%20de%20fase.md) y documenta los resultados en el [registro de trabajo de AURA 2.0](Tareas.md). Para consultar la tesis, los planos y el estado original de la línea, abre el [índice de AURA 1.0](../AURA%201.0/Index.md).
 
 ## Diagnóstico y planificación
@@ -11,8 +13,8 @@ Consulta el [[Proyecto Aura|alcance y las fases]], sigue las [tareas de puesta a
 
 ## Investigación
 
-- [Comparativa de software SCADA para AURA 2.0](02%20Investigaci%C3%B3n/Comparativa%20de%20software%20SCADA%20para%20AURA%202.0.md) · Ignition Trial, cuatro alternativas gratuitas y criterios de prueba para OMRON y Siemens.
-- [Comparativa de cámaras para AURA 2.0](Comparativa%20de%20cámaras%20para%20AURA%202.0.md) · Cuatro conjuntos, precios para tres estaciones y comprobación del campo de visión con los objetivos Fujinon de 16 mm y Basler de 8 mm.
+- [Comparativa de software SCADA para AURA 2.0](02%20Investigaci%C3%B3n/Comparativa%20de%20software%20SCADA%20para%20AURA%202.0.md) · Ignition Trial, alternativas gratuitas y compatibilidad con las 15 pantallas Vision del proyecto actual.
+- [Comparativa de cámaras para AURA 2.0](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/Comparativa%20de%20c%C3%A1maras%20para%20AURA%202.0.md) · Cuatro conjuntos, precios para tres estaciones y comprobación del campo de visión con los objetivos Fujinon de 16 mm y Basler de 8 mm.
 - [Revisión técnica de las cámaras de AURA 2.0](06%20Entregables/Revisi%C3%B3n%20t%C3%A9cnica%20de%20las%20c%C3%A1maras%20de%20AURA%202.0.md) · Documentación de Cognex y criterios para conservar o sustituir cada cámara.
 - [[Documentación del FANUC M-6iB]] con la ficha técnica y los manuales de la unidad mecánica.
 
@@ -33,7 +35,15 @@ Consulta el [[Proyecto Aura|alcance y las fases]], sigue las [tareas de puesta a
   - [Inventario de componentes CAD](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/Componentes.md). BOM de SOLIDWORKS y registro enlazado de piezas y ensamblajes por carpeta.
   - [Propuesta de electroimán para la estación de giro de la banda 1](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/Propuesta%20de%20electroim%C3%A1n%20para%20la%20estaci%C3%B3n%20de%20giro%20de%20la%20banda%201.md). Montaje, materiales para cotizar y comprobaciones del prototipo.
   - [Propuesta de organización del CAD en SOLIDWORKS](06%20Entregables/CAD/Propuesta%20de%20organizaci%C3%B3n%20del%20CAD%20en%20SOLIDWORKS.md). Propuesta inicial archivada con enlaces a los archivos CAD actuales.
-- **Fase 2 - Actualizaciones**. Migración a PLC Siemens, caja de piezas y visión artificial en color.
+- **Fase 2 - Actualizaciones**. Integración de visión en color con el PLC OMRON original y caja de piezas.
+  - [Plan de migración del SCADA de Vision a Perspective](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20Perspective/Plan%20de%20migraci%C3%B3n%20del%20SCADA%20de%20Vision%20a%20Perspective.md). Inventario de las 15 ventanas, reutilización de los tags y plan de pruebas y seguridad.
+  - [Perspective v0.1 e instrucciones de banco](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20Perspective/Instrucciones%20de%20importaci%C3%B3n%20y%20pruebas.md). Paquete generado con cinco páginas, diez popups y 103 tags de memoria. Pruebas en Gateway pendientes.
+  - [Perspective v0.2 — Diseño y pruebas](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20Perspective/Perspective%20v0.2%20-%20Dise%C3%B1o%20y%20pruebas.md). Rediseño visual, seis páginas, diagnóstico de 103 tags y estado de validación en el banco 8089.
+  - [Perspective v0.2.2 - Vista de proceso P&ID](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20Perspective/Perspective%20v0.2%20-%20Dise%C3%B1o%20y%20pruebas.md) — Nueva disposición ilustrativa de la celda; paquete de banco pendiente de prueba en 8090.
+  - [Migración del SCADA a FUXA](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20FUXA/Migraci%C3%B3n%20del%20SCADA%20a%20FUXA.md). Copia de banco con 103 tags del CJ1M y las 15 pantallas Vision recreadas.
+  - [Mapa de comunicaciones de las cámaras](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/Mapa%20de%20comunicaciones%20de%20las%20c%C3%A1maras.md). Red de visión PoE e intercambio con el OMRON CJ1M-CPU21 mediante KepServerEX y Toolbus.
+  - Resumen de comunicaciones de las cámaras AURA 2.0 v2.4 en [PDF](06%20Entregables/Resumen%20de%20comunicaciones%20de%20las%20c%C3%A1maras%20AURA%202.0%20v2.4.pdf) y [Word editable](06%20Entregables/Resumen%20de%20comunicaciones%20de%20las%20c%C3%A1maras%20AURA%202.0%20v2.4.docx). Esquema ilustrado, IP propuestas y comprobaciones del piloto.
+  - [Cotización de cámaras v2.0](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/COTIZACION%20v2.0.md). Solicitud de oferta para tres Basler a2A1920-51gcBAS con objetivos, switch PoE con fuente y cuatro latiguillos de visión.
 - **Fase 3 - InduBrainAI**. Documentación de la integración con la celda.
   - [Plan de acceso a datos de AURA para InduBrainAI](04%20Implementaci%C3%B3n/Fase%203%20-%20InduBrainAI/Plan%20de%20acceso%20a%20datos%20de%20AURA%20para%20InduBrainAI.md). Histórico de Ignition y SQLite de AURA 1.0, piloto de solo lectura y registro de ciclos para la migración a Siemens.
 

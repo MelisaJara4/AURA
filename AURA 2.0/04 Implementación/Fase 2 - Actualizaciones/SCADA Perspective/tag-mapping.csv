@@ -1,0 +1,104 @@
+﻿Tag original,Dirección CJ1M,Tipo KepServerEX,Acceso original,Tipo Ignition,Ruta de simulación,Ruta futura prevista,Unidad,Función,Ventanas Vision,Vista Perspective,Histórico/alarma,Verificación
+ALL_P5,H0525.02,Boolean,RO,Boolean,[AURA_SIM]ALL_P5,[Sicma21_TagsProvider]ALL_P5 (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B1_CI_01_NG,W002.09,Boolean,RO,Boolean,[AURA_SIM]B1_CI_01_NG,[Sicma21_TagsProvider]B1_CI_01_NG (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B1_CI_01_OK,W002.08,Boolean,RO,Boolean,[AURA_SIM]B1_CI_01_OK,[Sicma21_TagsProvider]B1_CI_01_OK (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B1_CI_02_NG,W002.11,Boolean,RO,Boolean,[AURA_SIM]B1_CI_02_NG,[Sicma21_TagsProvider]B1_CI_02_NG (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B1_CI_02_OK,W002.10,Boolean,RO,Boolean,[AURA_SIM]B1_CI_02_OK,[Sicma21_TagsProvider]B1_CI_02_OK (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B1_CI_03_NG,W002.13,Boolean,RO,Boolean,[AURA_SIM]B1_CI_03_NG,[Sicma21_TagsProvider]B1_CI_03_NG (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B1_CI_03_OK,W002.12,Boolean,RO,Boolean,[AURA_SIM]B1_CI_03_OK,[Sicma21_TagsProvider]B1_CI_03_OK (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B1_CS_01_C1,W000.09,Boolean,RO,Boolean,[AURA_SIM]B1_CS_01_C1,[Sicma21_TagsProvider]B1_CS_01_C1 (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B1_CS_01_C2,W000.10,Boolean,RO,Boolean,[AURA_SIM]B1_CS_01_C2,[Sicma21_TagsProvider]B1_CS_01_C2 (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B1_CS_01_C3,W000.11,Boolean,RO,Boolean,[AURA_SIM]B1_CS_01_C3,[Sicma21_TagsProvider]B1_CS_01_C3 (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B1_CV_01_MAN,W100.00,Boolean,R/W,Boolean,[AURA_SIM]B1_CV_01_MAN,[Sicma21_TagsProvider]B1_CV_01_MAN (candidata),,Solicitud mostrada en lectura,8.CV_1,Equipment/Valve,,Referencia explícita y destino estático
+B1_CV_02_MAN,W100.01,Boolean,R/W,Boolean,[AURA_SIM]B1_CV_02_MAN,[Sicma21_TagsProvider]B1_CV_02_MAN (candidata),,Solicitud mostrada en lectura,9.CV_2,Equipment/Valve,,Referencia explícita y destino estático
+B1_CV_03_MAN,W100.02,Boolean,R/W,Boolean,[AURA_SIM]B1_CV_03_MAN,[Sicma21_TagsProvider]B1_CV_03_MAN (candidata),,Solicitud mostrada en lectura,10.CV_3,Equipment/Valve,,Referencia explícita y destino estático
+B1_CV_04_MAN,W100.03,Boolean,R/W,Boolean,[AURA_SIM]B1_CV_04_MAN,[Sicma21_TagsProvider]B1_CV_04_MAN (candidata),,Solicitud mostrada en lectura,11.CV_4,Equipment/Valve,,Referencia explícita y destino estático
+B1_LS_01,W001.06,Boolean,RO,Boolean,[AURA_SIM]B1_LS_01,[Sicma21_TagsProvider]B1_LS_01 (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B1_LS_02,W001.07,Boolean,RO,Boolean,[AURA_SIM]B1_LS_02,[Sicma21_TagsProvider]B1_LS_02 (candidata),,Estado o sensor,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+B1_LS_03,W001.08,Boolean,RO,Boolean,[AURA_SIM]B1_LS_03,[Sicma21_TagsProvider]B1_LS_03 (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B1_LS_04,W001.09,Boolean,RO,Boolean,[AURA_SIM]B1_LS_04,[Sicma21_TagsProvider]B1_LS_04 (candidata),,Estado o sensor,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+B1_SER_01_ENA_MAN,W100.07,Boolean,R/W,Boolean,[AURA_SIM]B1_SER_01_ENA_MAN,[Sicma21_TagsProvider]B1_SER_01_ENA_MAN (candidata),,Solicitud mostrada en lectura,0.MAIN | 6.MOTOR_1,Equipment/Servo | Pages/Main,,Referencia explícita y destino estático
+B1_SER_01_STR_MAN,W100.08,Boolean,R/W,Boolean,[AURA_SIM]B1_SER_01_STR_MAN,[Sicma21_TagsProvider]B1_SER_01_STR_MAN (candidata),,Solicitud mostrada en lectura,6.MOTOR_1,Equipment/Servo,,Referencia explícita y destino estático
+B1_XH_01,W001.10,Boolean,RO,Boolean,[AURA_SIM]B1_XH_01,[Sicma21_TagsProvider]B1_XH_01 (candidata),,Estado o sensor,0.MAIN | 8.CV_1,Equipment/Valve | Pages/Main,,Referencia explícita y destino estático
+B1_XH_02,W001.12,Boolean,RO,Boolean,[AURA_SIM]B1_XH_02,[Sicma21_TagsProvider]B1_XH_02 (candidata),,Estado o sensor,0.MAIN | 9.CV_2,Equipment/Valve | Pages/Main,,Referencia explícita y destino estático
+B1_XH_03,W001.14,Boolean,RO,Boolean,[AURA_SIM]B1_XH_03,[Sicma21_TagsProvider]B1_XH_03 (candidata),,Estado o sensor,0.MAIN | 10.CV_3,Equipment/Valve | Pages/Main,,Referencia explícita y destino estático
+B1_XH_04,W002.00,Boolean,RO,Boolean,[AURA_SIM]B1_XH_04,[Sicma21_TagsProvider]B1_XH_04 (candidata),,Estado o sensor,0.MAIN | 11.CV_4,Equipment/Valve | Pages/Main,,Referencia explícita y destino estático
+B1_XL_01,W001.11,Boolean,RO,Boolean,[AURA_SIM]B1_XL_01,[Sicma21_TagsProvider]B1_XL_01 (candidata),,Estado o sensor,0.MAIN | 8.CV_1,Equipment/Valve | Pages/Main,,Referencia explícita y destino estático
+B1_XL_02,W001.13,Boolean,RO,Boolean,[AURA_SIM]B1_XL_02,[Sicma21_TagsProvider]B1_XL_02 (candidata),,Estado o sensor,0.MAIN | 9.CV_2,Equipment/Valve | Pages/Main,,Referencia explícita y destino estático
+B1_XL_03,W001.15,Boolean,RO,Boolean,[AURA_SIM]B1_XL_03,[Sicma21_TagsProvider]B1_XL_03 (candidata),,Estado o sensor,0.MAIN | 10.CV_3,Equipment/Valve | Pages/Main,,Referencia explícita y destino estático
+B1_XL_04,W002.01,Boolean,RO,Boolean,[AURA_SIM]B1_XL_04,[Sicma21_TagsProvider]B1_XL_04 (candidata),,Estado o sensor,0.MAIN | 11.CV_4,Equipment/Valve | Pages/Main,,Referencia explícita y destino estático
+B1_ZS_01,W000.12,Boolean,RO,Boolean,[AURA_SIM]B1_ZS_01,[Sicma21_TagsProvider]B1_ZS_01 (candidata),,Estado o sensor,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+B1_ZS_02,W000.13,Boolean,RO,Boolean,[AURA_SIM]B1_ZS_02,[Sicma21_TagsProvider]B1_ZS_02 (candidata),,Estado o sensor,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+B1_ZS_03,W000.14,Boolean,RO,Boolean,[AURA_SIM]B1_ZS_03,[Sicma21_TagsProvider]B1_ZS_03 (candidata),,Estado o sensor,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+B1_ZS_04,W000.15,Boolean,RO,Boolean,[AURA_SIM]B1_ZS_04,[Sicma21_TagsProvider]B1_ZS_04 (candidata),,Estado o sensor,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+B1_ZS_05,W001.00,Boolean,RO,Boolean,[AURA_SIM]B1_ZS_05,[Sicma21_TagsProvider]B1_ZS_05 (candidata),,Estado o sensor,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+B1_ZS_06,W001.01,Boolean,RO,Boolean,[AURA_SIM]B1_ZS_06,[Sicma21_TagsProvider]B1_ZS_06 (candidata),,Estado o sensor,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+B2_CI_04_JB0_MAN,W100.14,Boolean,R/W,Boolean,[AURA_SIM]B2_CI_04_JB0_MAN,[Sicma21_TagsProvider]B2_CI_04_JB0_MAN (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B2_CI_04_JB1_MAN,W100.15,Boolean,R/W,Boolean,[AURA_SIM]B2_CI_04_JB1_MAN,[Sicma21_TagsProvider]B2_CI_04_JB1_MAN (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B2_CI_04_JB2_MAN,W101.00,Boolean,R/W,Boolean,[AURA_SIM]B2_CI_04_JB2_MAN,[Sicma21_TagsProvider]B2_CI_04_JB2_MAN (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B2_CI_04_NG,W002.15,Boolean,RO,Boolean,[AURA_SIM]B2_CI_04_NG,[Sicma21_TagsProvider]B2_CI_04_NG (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B2_CI_04_OK,W002.14,Boolean,RO,Boolean,[AURA_SIM]B2_CI_04_OK,[Sicma21_TagsProvider]B2_CI_04_OK (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B2_CI_04_SJB_MAN,W100.13,Boolean,R/W,Boolean,[AURA_SIM]B2_CI_04_SJB_MAN,[Sicma21_TagsProvider]B2_CI_04_SJB_MAN (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B2_CV_05_MAN,W100.04,Boolean,R/W,Boolean,[AURA_SIM]B2_CV_05_MAN,[Sicma21_TagsProvider]B2_CV_05_MAN (candidata),,Solicitud mostrada en lectura,12.CV_5,Equipment/Valve,,Referencia explícita y destino estático
+B2_CV_06_MAN,W100.05,Boolean,R/W,Boolean,[AURA_SIM]B2_CV_06_MAN,[Sicma21_TagsProvider]B2_CV_06_MAN (candidata),,Solicitud mostrada en lectura,13.CV_6,Equipment/Valve,,Referencia explícita y destino estático
+B2_CV_07_MAN,W100.06,Boolean,R/W,Boolean,[AURA_SIM]B2_CV_07_MAN,[Sicma21_TagsProvider]B2_CV_07_MAN (candidata),,Solicitud mostrada en lectura,14.CV_7,Equipment/Valve,,Referencia explícita y destino estático
+B2_VFD_01_EN_MAN,W100.09,Boolean,R/W,Boolean,[AURA_SIM]B2_VFD_01_EN_MAN,[Sicma21_TagsProvider]B2_VFD_01_EN_MAN (candidata),,Solicitud mostrada en lectura,0.MAIN | 7.MOTOR_2,Equipment/VFD | Pages/Main,,Referencia explícita y destino estático
+B2_VFD_01_F1_MAN,W100.10,Boolean,R/W,Boolean,[AURA_SIM]B2_VFD_01_F1_MAN,[Sicma21_TagsProvider]B2_VFD_01_F1_MAN (candidata),,Solicitud mostrada en lectura,7.MOTOR_2,Equipment/VFD,,Referencia explícita y destino estático
+B2_VFD_01_F2_MAN,W100.11,Boolean,R/W,Boolean,[AURA_SIM]B2_VFD_01_F2_MAN,[Sicma21_TagsProvider]B2_VFD_01_F2_MAN (candidata),,Solicitud mostrada en lectura,7.MOTOR_2,Equipment/VFD,,Referencia explícita y destino estático
+B2_VFD_01_F3_MAN,W100.12,Boolean,R/W,Boolean,[AURA_SIM]B2_VFD_01_F3_MAN,[Sicma21_TagsProvider]B2_VFD_01_F3_MAN (candidata),,Solicitud mostrada en lectura,7.MOTOR_2,Equipment/VFD,,Referencia explícita y destino estático
+B2_VFD_01_OK,W003.00,Boolean,RO,Boolean,[AURA_SIM]B2_VFD_01_OK,[Sicma21_TagsProvider]B2_VFD_01_OK (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B2_VFD_01_RUN,W003.01,Boolean,RO,Boolean,[AURA_SIM]B2_VFD_01_RUN,[Sicma21_TagsProvider]B2_VFD_01_RUN (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+B2_XH_05,W002.02,Boolean,RO,Boolean,[AURA_SIM]B2_XH_05,[Sicma21_TagsProvider]B2_XH_05 (candidata),,Estado o sensor,0.MAIN | 12.CV_5,Equipment/Valve | Pages/Main,,Referencia explícita y destino estático
+B2_XH_06,W002.04,Boolean,RO,Boolean,[AURA_SIM]B2_XH_06,[Sicma21_TagsProvider]B2_XH_06 (candidata),,Estado o sensor,0.MAIN | 13.CV_6,Equipment/Valve | Pages/Main,,Referencia explícita y destino estático
+B2_XH_07,W002.06,Boolean,RO,Boolean,[AURA_SIM]B2_XH_07,[Sicma21_TagsProvider]B2_XH_07 (candidata),,Estado o sensor,0.MAIN | 14.CV_7,Equipment/Valve | Pages/Main,,Referencia explícita y destino estático
+B2_XL_05,W002.03,Boolean,RO,Boolean,[AURA_SIM]B2_XL_05,[Sicma21_TagsProvider]B2_XL_05 (candidata),,Estado o sensor,0.MAIN | 12.CV_5,Equipment/Valve | Pages/Main,,Referencia explícita y destino estático
+B2_XL_06,W002.05,Boolean,RO,Boolean,[AURA_SIM]B2_XL_06,[Sicma21_TagsProvider]B2_XL_06 (candidata),,Estado o sensor,0.MAIN | 13.CV_6,Equipment/Valve | Pages/Main,,Referencia explícita y destino estático
+B2_XL_07,W002.07,Boolean,RO,Boolean,[AURA_SIM]B2_XL_07,[Sicma21_TagsProvider]B2_XL_07 (candidata),,Estado o sensor,0.MAIN | 14.CV_7,Equipment/Valve | Pages/Main,,Referencia explícita y destino estático
+B2_ZS_07,W001.02,Boolean,RO,Boolean,[AURA_SIM]B2_ZS_07,[Sicma21_TagsProvider]B2_ZS_07 (candidata),,Estado o sensor,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+B2_ZS_08,W001.03,Boolean,RO,Boolean,[AURA_SIM]B2_ZS_08,[Sicma21_TagsProvider]B2_ZS_08 (candidata),,Estado o sensor,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+B2_ZS_09,W001.04,Boolean,RO,Boolean,[AURA_SIM]B2_ZS_09,[Sicma21_TagsProvider]B2_ZS_09 (candidata),,Estado o sensor,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+B2_ZS_10,W001.05,Boolean,RO,Boolean,[AURA_SIM]B2_ZS_10,[Sicma21_TagsProvider]B2_ZS_10 (candidata),,Estado o sensor,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+P0_ACTIVE,W511.00,Boolean,RO,Boolean,[AURA_SIM]P0_ACTIVE,[Sicma21_TagsProvider]P0_ACTIVE (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+P0_P1,H0512.13,Boolean,RO,Boolean,[AURA_SIM]P0_P1,[Sicma21_TagsProvider]P0_P1 (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+P1_ACTIVE,W511.01,Boolean,RO,Boolean,[AURA_SIM]P1_ACTIVE,[Sicma21_TagsProvider]P1_ACTIVE (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+P1_P2,H0512.14,Boolean,RO,Boolean,[AURA_SIM]P1_P2,[Sicma21_TagsProvider]P1_P2 (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+P2_ACTIVE,W511.02,Boolean,RO,Boolean,[AURA_SIM]P2_ACTIVE,[Sicma21_TagsProvider]P2_ACTIVE (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+P2_P3,H0512.15,Boolean,RO,Boolean,[AURA_SIM]P2_P3,[Sicma21_TagsProvider]P2_P3 (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+P3_ACTIVE,W511.03,Boolean,RO,Boolean,[AURA_SIM]P3_ACTIVE,[Sicma21_TagsProvider]P3_ACTIVE (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+P3_P4,H0525.01,Boolean,RO,Boolean,[AURA_SIM]P3_P4,[Sicma21_TagsProvider]P3_P4 (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+P4_ACTIVE,W511.04,Boolean,RO,Boolean,[AURA_SIM]P4_ACTIVE,[Sicma21_TagsProvider]P4_ACTIVE (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+P4_P1,H0525.07,Boolean,RO,Boolean,[AURA_SIM]P4_P1,[Sicma21_TagsProvider]P4_P1 (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+P5_ACTIVE,W511.05,Boolean,RO,Boolean,[AURA_SIM]P5_ACTIVE,[Sicma21_TagsProvider]P5_ACTIVE (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+P5_P0,H0525.03,Boolean,RO,Boolean,[AURA_SIM]P5_P0,[Sicma21_TagsProvider]P5_P0 (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+RB_ROB_01_B1,W000.01,Boolean,RO,Boolean,[AURA_SIM]RB_ROB_01_B1,[Sicma21_TagsProvider]RB_ROB_01_B1 (candidata),,Estado o sensor,5.RBT_FANUC,Equipment/Robot,,Referencia explícita y destino estático
+RB_ROB_01_B2,W000.03,Boolean,RO,Boolean,[AURA_SIM]RB_ROB_01_B2,[Sicma21_TagsProvider]RB_ROB_01_B2 (candidata),,Estado o sensor,5.RBT_FANUC,Equipment/Robot,,Referencia explícita y destino estático
+RB_ROB_01_B3,W000.05,Boolean,RO,Boolean,[AURA_SIM]RB_ROB_01_B3,[Sicma21_TagsProvider]RB_ROB_01_B3 (candidata),,Estado o sensor,5.RBT_FANUC,Equipment/Robot,,Referencia explícita y destino estático
+RB_ROB_01_B4,W000.07,Boolean,RO,Boolean,[AURA_SIM]RB_ROB_01_B4,[Sicma21_TagsProvider]RB_ROB_01_B4 (candidata),,Estado o sensor,5.RBT_FANUC,Equipment/Robot,,Referencia explícita y destino estático
+RB_ROB_01_COMFLT,W005.01,Boolean,RO,Boolean,[AURA_SIM]RB_ROB_01_COMFLT,[Sicma21_TagsProvider]RB_ROB_01_COMFLT (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+RB_ROB_01_D1,W000.02,Boolean,RO,Boolean,[AURA_SIM]RB_ROB_01_D1,[Sicma21_TagsProvider]RB_ROB_01_D1 (candidata),,Estado o sensor,5.RBT_FANUC,Equipment/Robot,,Referencia explícita y destino estático
+RB_ROB_01_D2,W000.04,Boolean,RO,Boolean,[AURA_SIM]RB_ROB_01_D2,[Sicma21_TagsProvider]RB_ROB_01_D2 (candidata),,Estado o sensor,5.RBT_FANUC,Equipment/Robot,,Referencia explícita y destino estático
+RB_ROB_01_D3,W000.06,Boolean,RO,Boolean,[AURA_SIM]RB_ROB_01_D3,[Sicma21_TagsProvider]RB_ROB_01_D3 (candidata),,Estado o sensor,5.RBT_FANUC,Equipment/Robot,,Referencia explícita y destino estático
+RB_ROB_01_D4,W000.08,Boolean,RO,Boolean,[AURA_SIM]RB_ROB_01_D4,[Sicma21_TagsProvider]RB_ROB_01_D4 (candidata),,Estado o sensor,5.RBT_FANUC,Equipment/Robot,,Referencia explícita y destino estático
+RB_ROB_01_ENA_MAN,W101.01,Boolean,R/W,Boolean,[AURA_SIM]RB_ROB_01_ENA_MAN,[Sicma21_TagsProvider]RB_ROB_01_ENA_MAN (candidata),,Solicitud mostrada en lectura,5.RBT_FANUC,Equipment/Robot,,Referencia explícita y destino estático
+RB_ROB_01_FLT,W005.00,Boolean,RO,Boolean,[AURA_SIM]RB_ROB_01_FLT,[Sicma21_TagsProvider]RB_ROB_01_FLT (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+RB_ROB_01_RDY,W000.00,Boolean,RO,Boolean,[AURA_SIM]RB_ROB_01_RDY,[Sicma21_TagsProvider]RB_ROB_01_RDY (candidata),,Estado o sensor,0.MAIN | 5.RBT_FANUC,Equipment/Robot | Pages/Main,,Referencia explícita y destino estático
+RB_ROB_01_RT1_MAN,W101.02,Boolean,R/W,Boolean,[AURA_SIM]RB_ROB_01_RT1_MAN,[Sicma21_TagsProvider]RB_ROB_01_RT1_MAN (candidata),,Solicitud mostrada en lectura,5.RBT_FANUC,Equipment/Robot,,Referencia explícita y destino estático
+RB_ROB_01_RT2_MAN,W101.03,Boolean,R/W,Boolean,[AURA_SIM]RB_ROB_01_RT2_MAN,[Sicma21_TagsProvider]RB_ROB_01_RT2_MAN (candidata),,Solicitud mostrada en lectura,5.RBT_FANUC,Equipment/Robot,,Referencia explícita y destino estático
+RB_ROB_01_RT3_MAN,W101.04,Boolean,R/W,Boolean,[AURA_SIM]RB_ROB_01_RT3_MAN,[Sicma21_TagsProvider]RB_ROB_01_RT3_MAN (candidata),,Solicitud mostrada en lectura,5.RBT_FANUC,Equipment/Robot,,Referencia explícita y destino estático
+RB_ROB_01_RT4_MAN,W101.05,Boolean,R/W,Boolean,[AURA_SIM]RB_ROB_01_RT4_MAN,[Sicma21_TagsProvider]RB_ROB_01_RT4_MAN (candidata),,Solicitud mostrada en lectura,5.RBT_FANUC,Equipment/Robot,,Referencia explícita y destino estático
+SCD_CMD_AUT,W200.03,Boolean,R/W,Boolean,[AURA_SIM]SCD_CMD_AUT,[Sicma21_TagsProvider]SCD_CMD_AUT (candidata),,Solicitud mostrada en lectura,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+SCD_CMD_MAN,W200.04,Boolean,R/W,Boolean,[AURA_SIM]SCD_CMD_MAN,[Sicma21_TagsProvider]SCD_CMD_MAN (candidata),,Solicitud mostrada en lectura,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+SCD_CMD_RESET,W200.02,Boolean,R/W,Boolean,[AURA_SIM]SCD_CMD_RESET,[Sicma21_TagsProvider]SCD_CMD_RESET (candidata),,Solicitud mostrada en lectura,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+SCD_CMD_START,W200.00,Boolean,R/W,Boolean,[AURA_SIM]SCD_CMD_START,[Sicma21_TagsProvider]SCD_CMD_START (candidata),,Solicitud mostrada en lectura,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+SCD_CMD_STOP,W200.01,Boolean,R/W,Boolean,[AURA_SIM]SCD_CMD_STOP,[Sicma21_TagsProvider]SCD_CMD_STOP (candidata),,Solicitud mostrada en lectura,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+SCD_EST_ALM,W200.11,Boolean,R/W,Boolean,[AURA_SIM]SCD_EST_ALM,[Sicma21_TagsProvider]SCD_EST_ALM (candidata),,Estado o sensor,0.MAIN,Pages/AlarmHistory | Pages/Main,AURA_SIM_Alarmas,Referencia explícita y destino estático
+SCD_EST_AUT,W200.05,Boolean,R/W,Boolean,[AURA_SIM]SCD_EST_AUT,[Sicma21_TagsProvider]SCD_EST_AUT (candidata),,Estado o sensor,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+SCD_EST_EMG,W200.10,Boolean,R/W,Boolean,[AURA_SIM]SCD_EST_EMG,[Sicma21_TagsProvider]SCD_EST_EMG (candidata),,Reserva de inventario,,,,Solo CSV; sin destino Vision confirmado
+SCD_EST_FAULT,W200.09,Boolean,R/W,Boolean,[AURA_SIM]SCD_EST_FAULT,[Sicma21_TagsProvider]SCD_EST_FAULT (candidata),,Estado o sensor,0.MAIN,Pages/AlarmHistory | Pages/Main,AURA_SIM_Alarmas,Referencia explícita y destino estático
+SCD_EST_MAN,W200.06,Boolean,R/W,Boolean,[AURA_SIM]SCD_EST_MAN,[Sicma21_TagsProvider]SCD_EST_MAN (candidata),,Solicitud mostrada en lectura,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+SCD_EST_REQ_RESET,W200.12,Boolean,RO,Boolean,[AURA_SIM]SCD_EST_REQ_RESET,[Sicma21_TagsProvider]SCD_EST_REQ_RESET (candidata),,Estado o sensor,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+SCD_EST_RUN,W200.07,Boolean,R/W,Boolean,[AURA_SIM]SCD_EST_RUN,[Sicma21_TagsProvider]SCD_EST_RUN (candidata),,Estado o sensor,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+SCD_EST_STOP,W200.08,Boolean,R/W,Boolean,[AURA_SIM]SCD_EST_STOP,[Sicma21_TagsProvider]SCD_EST_STOP (candidata),,Estado o sensor,0.MAIN,Pages/Main,,Referencia explícita y destino estático
+STAT_BLUE_CNT,W401,Word,RO,Int4,[AURA_SIM]STAT_BLUE_CNT,[Sicma21_TagsProvider]STAT_BLUE_CNT (candidata),piezas,Contador,0.MAIN,Pages/Main,AURA_SIM_Historia,Referencia explícita y destino estático
+STAT_GREEN_CNT,W400,Word,RO,Int4,[AURA_SIM]STAT_GREEN_CNT,[Sicma21_TagsProvider]STAT_GREEN_CNT (candidata),piezas,Contador,0.MAIN,Pages/Main,AURA_SIM_Historia,Referencia explícita y destino estático
+STAT_RED_CNT,W402,Word,RO,Int4,[AURA_SIM]STAT_RED_CNT,[Sicma21_TagsProvider]STAT_RED_CNT (candidata),piezas,Contador,0.MAIN,Pages/Main,AURA_SIM_Historia,Referencia explícita y destino estático

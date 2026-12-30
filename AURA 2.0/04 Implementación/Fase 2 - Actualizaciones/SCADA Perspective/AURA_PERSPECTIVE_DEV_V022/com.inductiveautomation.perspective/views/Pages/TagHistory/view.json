@@ -1,0 +1,429 @@
+{
+  "custom": {},
+  "params": {},
+  "propConfig": {},
+  "props": {
+    "defaultSize": {
+      "width": 1080,
+      "height": 800
+    }
+  },
+  "root": {
+    "type": "ia.container.flex",
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column",
+      "style": {
+        "gap": "16px",
+        "backgroundColor": "#f1f5f9",
+        "padding": "20px",
+        "overflow": "auto"
+      }
+    },
+    "children": [
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Title"
+        },
+        "props": {
+          "text": "Producción e histórico",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "fontSize": "28px",
+            "fontWeight": 700,
+            "color": "#142b40"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Provenance"
+        },
+        "props": {
+          "text": "Muestras de simulación. La gráfica se llena al registrar cambios en AURA_SIM_Historia.",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.container.flex",
+        "meta": {
+          "name": "Counters"
+        },
+        "props": {
+          "direction": "row",
+          "style": {
+            "gap": "12px",
+            "overflow": "visible",
+            "minHeight": "100px"
+          },
+          "wrap": "wrap"
+        },
+        "children": [
+          {
+            "type": "ia.container.flex",
+            "meta": {
+              "name": "Card_STAT_BLUE_CNT"
+            },
+            "props": {
+              "direction": "column",
+              "style": {
+                "gap": "10px",
+                "backgroundColor": "#ffffff",
+                "border": "1px solid #d5dee8",
+                "borderRadius": "10px",
+                "padding": "16px",
+                "borderTop": "3px solid #1d4ed8",
+                "minWidth": "170px",
+                "overflow": "visible",
+                "minHeight": "100px"
+              }
+            },
+            "children": [
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "Caption"
+                },
+                "props": {
+                  "text": "Piezas azules",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "fontSize": "14px",
+                    "fontWeight": 600,
+                    "color": "#1d4ed8"
+                  }
+                },
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "STAT_BLUE_CNT"
+                },
+                "props": {
+                  "text": "Sin comunicación",
+                  "style": {
+                    "fontSize": "26px",
+                    "fontWeight": 700,
+                    "color": "#142b40",
+                    "whiteSpace": "normal"
+                  }
+                },
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]STAT_BLUE_CNT",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Sin comunicación\"\n\treturn unicode(value) + u\" piezas\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ],
+            "position": {
+              "basis": "220px",
+              "grow": 1,
+              "shrink": 1
+            }
+          },
+          {
+            "type": "ia.container.flex",
+            "meta": {
+              "name": "Card_STAT_RED_CNT"
+            },
+            "props": {
+              "direction": "column",
+              "style": {
+                "gap": "10px",
+                "backgroundColor": "#ffffff",
+                "border": "1px solid #d5dee8",
+                "borderRadius": "10px",
+                "padding": "16px",
+                "borderTop": "3px solid #b91c1c",
+                "minWidth": "170px",
+                "overflow": "visible",
+                "minHeight": "100px"
+              }
+            },
+            "children": [
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "Caption"
+                },
+                "props": {
+                  "text": "Piezas rojas",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "fontSize": "14px",
+                    "fontWeight": 600,
+                    "color": "#b91c1c"
+                  }
+                },
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "STAT_RED_CNT"
+                },
+                "props": {
+                  "text": "Sin comunicación",
+                  "style": {
+                    "fontSize": "26px",
+                    "fontWeight": 700,
+                    "color": "#142b40",
+                    "whiteSpace": "normal"
+                  }
+                },
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]STAT_RED_CNT",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Sin comunicación\"\n\treturn unicode(value) + u\" piezas\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ],
+            "position": {
+              "basis": "220px",
+              "grow": 1,
+              "shrink": 1
+            }
+          },
+          {
+            "type": "ia.container.flex",
+            "meta": {
+              "name": "Card_STAT_GREEN_CNT"
+            },
+            "props": {
+              "direction": "column",
+              "style": {
+                "gap": "10px",
+                "backgroundColor": "#ffffff",
+                "border": "1px solid #d5dee8",
+                "borderRadius": "10px",
+                "padding": "16px",
+                "borderTop": "3px solid #047857",
+                "minWidth": "170px",
+                "overflow": "visible",
+                "minHeight": "100px"
+              }
+            },
+            "children": [
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "Caption"
+                },
+                "props": {
+                  "text": "Piezas verdes",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "fontSize": "14px",
+                    "fontWeight": 600,
+                    "color": "#047857"
+                  }
+                },
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "STAT_GREEN_CNT"
+                },
+                "props": {
+                  "text": "Sin comunicación",
+                  "style": {
+                    "fontSize": "26px",
+                    "fontWeight": 700,
+                    "color": "#142b40",
+                    "whiteSpace": "normal"
+                  }
+                },
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]STAT_GREEN_CNT",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Sin comunicación\"\n\treturn unicode(value) + u\" piezas\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ],
+            "position": {
+              "basis": "220px",
+              "grow": 1,
+              "shrink": 1
+            }
+          }
+        ],
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.chart.powerchart",
+        "meta": {
+          "name": "Chart"
+        },
+        "props": {
+          "config": {
+            "visibility": {
+              "showTagBrowser": false
+            }
+          },
+          "pens": [
+            {
+              "name": "Azules",
+              "enabled": true,
+              "visible": true,
+              "selectable": true,
+              "axis": "",
+              "plot": 0,
+              "data": {
+                "source": "[AURA_SIM]STAT_BLUE_CNT",
+                "aggregateMode": "LastValue"
+              },
+              "display": {
+                "breakLine": true,
+                "styles": {
+                  "normal": {
+                    "stroke": {
+                      "color": "#1d4ed8",
+                      "width": 2,
+                      "opacity": 1
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "name": "Rojas",
+              "enabled": true,
+              "visible": true,
+              "selectable": true,
+              "axis": "",
+              "plot": 0,
+              "data": {
+                "source": "[AURA_SIM]STAT_RED_CNT",
+                "aggregateMode": "LastValue"
+              },
+              "display": {
+                "breakLine": true,
+                "styles": {
+                  "normal": {
+                    "stroke": {
+                      "color": "#b91c1c",
+                      "width": 2,
+                      "opacity": 1
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "name": "Verdes",
+              "enabled": true,
+              "visible": true,
+              "selectable": true,
+              "axis": "",
+              "plot": 0,
+              "data": {
+                "source": "[AURA_SIM]STAT_GREEN_CNT",
+                "aggregateMode": "LastValue"
+              },
+              "display": {
+                "breakLine": true,
+                "styles": {
+                  "normal": {
+                    "stroke": {
+                      "color": "#047857",
+                      "width": 2,
+                      "opacity": 1
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "position": {
+          "basis": "535px",
+          "shrink": 0
+        }
+      }
+    ]
+  }
+}

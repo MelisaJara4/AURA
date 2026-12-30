@@ -1,0 +1,2675 @@
+{
+  "custom": {},
+  "params": {},
+  "propConfig": {},
+  "props": {
+    "defaultSize": {
+      "width": 1080,
+      "height": 800
+    }
+  },
+  "root": {
+    "type": "ia.container.flex",
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column",
+      "style": {
+        "gap": "16px",
+        "backgroundColor": "#f1f5f9",
+        "padding": "20px",
+        "overflow": "auto"
+      }
+    },
+    "children": [
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Title"
+        },
+        "props": {
+          "text": "Supervisión de la célula",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "fontSize": "28px",
+            "fontWeight": 700,
+            "color": "#142b40"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.container.flex",
+        "meta": {
+          "name": "Counters"
+        },
+        "props": {
+          "direction": "row",
+          "style": {
+            "gap": "12px",
+            "overflow": "visible",
+            "minHeight": "100px"
+          },
+          "wrap": "wrap"
+        },
+        "children": [
+          {
+            "type": "ia.container.flex",
+            "meta": {
+              "name": "Card_STAT_BLUE_CNT"
+            },
+            "props": {
+              "direction": "column",
+              "style": {
+                "gap": "10px",
+                "backgroundColor": "#ffffff",
+                "border": "1px solid #d5dee8",
+                "borderRadius": "10px",
+                "padding": "16px",
+                "borderTop": "3px solid #1d4ed8",
+                "minWidth": "170px",
+                "overflow": "visible",
+                "minHeight": "100px"
+              }
+            },
+            "children": [
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "Caption"
+                },
+                "props": {
+                  "text": "Piezas azules",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "fontSize": "14px",
+                    "fontWeight": 600,
+                    "color": "#1d4ed8"
+                  }
+                },
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "STAT_BLUE_CNT"
+                },
+                "props": {
+                  "text": "Sin comunicación",
+                  "style": {
+                    "fontSize": "26px",
+                    "fontWeight": 700,
+                    "color": "#142b40",
+                    "whiteSpace": "normal"
+                  }
+                },
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]STAT_BLUE_CNT",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Sin comunicación\"\n\treturn unicode(value) + u\" piezas\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ],
+            "position": {
+              "basis": "220px",
+              "grow": 1,
+              "shrink": 1
+            }
+          },
+          {
+            "type": "ia.container.flex",
+            "meta": {
+              "name": "Card_STAT_RED_CNT"
+            },
+            "props": {
+              "direction": "column",
+              "style": {
+                "gap": "10px",
+                "backgroundColor": "#ffffff",
+                "border": "1px solid #d5dee8",
+                "borderRadius": "10px",
+                "padding": "16px",
+                "borderTop": "3px solid #b91c1c",
+                "minWidth": "170px",
+                "overflow": "visible",
+                "minHeight": "100px"
+              }
+            },
+            "children": [
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "Caption"
+                },
+                "props": {
+                  "text": "Piezas rojas",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "fontSize": "14px",
+                    "fontWeight": 600,
+                    "color": "#b91c1c"
+                  }
+                },
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "STAT_RED_CNT"
+                },
+                "props": {
+                  "text": "Sin comunicación",
+                  "style": {
+                    "fontSize": "26px",
+                    "fontWeight": 700,
+                    "color": "#142b40",
+                    "whiteSpace": "normal"
+                  }
+                },
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]STAT_RED_CNT",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Sin comunicación\"\n\treturn unicode(value) + u\" piezas\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ],
+            "position": {
+              "basis": "220px",
+              "grow": 1,
+              "shrink": 1
+            }
+          },
+          {
+            "type": "ia.container.flex",
+            "meta": {
+              "name": "Card_STAT_GREEN_CNT"
+            },
+            "props": {
+              "direction": "column",
+              "style": {
+                "gap": "10px",
+                "backgroundColor": "#ffffff",
+                "border": "1px solid #d5dee8",
+                "borderRadius": "10px",
+                "padding": "16px",
+                "borderTop": "3px solid #047857",
+                "minWidth": "170px",
+                "overflow": "visible",
+                "minHeight": "100px"
+              }
+            },
+            "children": [
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "Caption"
+                },
+                "props": {
+                  "text": "Piezas verdes",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "fontSize": "14px",
+                    "fontWeight": 600,
+                    "color": "#047857"
+                  }
+                },
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "STAT_GREEN_CNT"
+                },
+                "props": {
+                  "text": "Sin comunicación",
+                  "style": {
+                    "fontSize": "26px",
+                    "fontWeight": 700,
+                    "color": "#142b40",
+                    "whiteSpace": "normal"
+                  }
+                },
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]STAT_GREEN_CNT",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Sin comunicación\"\n\treturn unicode(value) + u\" piezas\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ],
+            "position": {
+              "basis": "220px",
+              "grow": 1,
+              "shrink": 1
+            }
+          }
+        ],
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.container.flex",
+        "meta": {
+          "name": "AlertPanel"
+        },
+        "props": {
+          "direction": "column",
+          "style": {
+            "gap": "10px",
+            "backgroundColor": "#ffffff",
+            "border": "1px solid #d5dee8",
+            "borderRadius": "10px",
+            "padding": "16px",
+            "overflow": "visible"
+          }
+        },
+        "children": [
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "AlertPanelHeading"
+            },
+            "props": {
+              "text": "Alarmas y avisos",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "fontSize": "17px",
+                "fontWeight": 650,
+                "color": "#24374b"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            }
+          },
+          {
+            "type": "ia.container.flex",
+            "meta": {
+              "name": "AlertPanelContents"
+            },
+            "props": {
+              "direction": "row",
+              "style": {
+                "gap": "10px",
+                "overflow": "visible"
+              },
+              "wrap": "wrap"
+            },
+            "children": [
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "SCD_EST_REQ_RESET"
+                },
+                "props": {
+                  "text": "Reset requerido · Sin comunicación",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "color": "#2b4257",
+                    "classes": "signal",
+                    "fontSize": "14px",
+                    "minWidth": "190px",
+                    "minHeight": "42px"
+                  }
+                },
+                "position": {
+                  "basis": "235px",
+                  "shrink": 1,
+                  "grow": 1
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_EST_REQ_RESET",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Reset requerido · Sin comunicación\"\n\treturn u\"Reset requerido · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                        }
+                      ]
+                    }
+                  },
+                  "props.style.color": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_EST_REQ_RESET",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#a16207\" if value else \"#526579\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "SCD_EST_ALM"
+                },
+                "props": {
+                  "text": "Alarma de célula · Sin comunicación",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "color": "#2b4257",
+                    "classes": "signal",
+                    "fontSize": "14px",
+                    "minWidth": "190px",
+                    "minHeight": "42px"
+                  }
+                },
+                "position": {
+                  "basis": "235px",
+                  "shrink": 1,
+                  "grow": 1
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_EST_ALM",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Alarma de célula · Sin comunicación\"\n\treturn u\"Alarma de célula · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                        }
+                      ]
+                    }
+                  },
+                  "props.style.color": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_EST_ALM",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#a16207\" if value else \"#526579\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "SCD_EST_FAULT"
+                },
+                "props": {
+                  "text": "Fallo de célula · Sin comunicación",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "color": "#2b4257",
+                    "classes": "signal",
+                    "fontSize": "14px",
+                    "minWidth": "190px",
+                    "minHeight": "42px"
+                  }
+                },
+                "position": {
+                  "basis": "235px",
+                  "shrink": 1,
+                  "grow": 1
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_EST_FAULT",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Fallo de célula · Sin comunicación\"\n\treturn u\"Fallo de célula · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                        }
+                      ]
+                    }
+                  },
+                  "props.style.color": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_EST_FAULT",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#b91c1c\" if value else \"#526579\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ],
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            }
+          }
+        ],
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.container.flex",
+        "meta": {
+          "name": "Process"
+        },
+        "props": {
+          "direction": "column",
+          "style": {
+            "gap": "10px",
+            "backgroundColor": "#ffffff",
+            "border": "1px solid #d5dee8",
+            "borderRadius": "10px",
+            "padding": "16px",
+            "overflow": "visible"
+          }
+        },
+        "children": [
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "ProcessHeading"
+            },
+            "props": {
+              "text": "Vista del proceso · esquema funcional",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "fontSize": "17px",
+                "fontWeight": 650,
+                "color": "#24374b"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            }
+          },
+          {
+            "type": "ia.container.flex",
+            "meta": {
+              "name": "ProcessContents"
+            },
+            "props": {
+              "direction": "column",
+              "style": {
+                "gap": "10px",
+                "overflow": "visible"
+              }
+            },
+            "children": [
+              {
+                "type": "ia.container.coord",
+                "meta": {
+                  "name": "Cell"
+                },
+                "props": {
+                  "mode": "percent",
+                  "style": {
+                    "backgroundColor": "#f8fafc",
+                    "border": "1px solid #d5dee8",
+                    "borderRadius": "8px",
+                    "minHeight": "365px"
+                  }
+                },
+                "position": {
+                  "basis": "365px",
+                  "shrink": 0
+                },
+                "children": [
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "Belt1"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#cbd5e1",
+                        "border": "2px solid #94a3b8",
+                        "borderRadius": "5px"
+                      }
+                    },
+                    "position": {
+                      "x": 0.17,
+                      "y": 0.24,
+                      "width": 0.14,
+                      "height": 0.67
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "Belt2"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#cbd5e1",
+                        "border": "2px solid #94a3b8",
+                        "borderRadius": "5px"
+                      }
+                    },
+                    "position": {
+                      "x": 0.31,
+                      "y": 0.24,
+                      "width": 0.61,
+                      "height": 0.18
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerV0"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.183,
+                      "y": 0.265,
+                      "width": 0.114,
+                      "height": 0.009
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerV1"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.183,
+                      "y": 0.325,
+                      "width": 0.114,
+                      "height": 0.009
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerV2"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.183,
+                      "y": 0.385,
+                      "width": 0.114,
+                      "height": 0.009
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerV3"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.183,
+                      "y": 0.445,
+                      "width": 0.114,
+                      "height": 0.009
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerV4"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.183,
+                      "y": 0.505,
+                      "width": 0.114,
+                      "height": 0.009
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerV5"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.183,
+                      "y": 0.565,
+                      "width": 0.114,
+                      "height": 0.009
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerV6"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.183,
+                      "y": 0.625,
+                      "width": 0.114,
+                      "height": 0.009
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerV7"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.183,
+                      "y": 0.685,
+                      "width": 0.114,
+                      "height": 0.009
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerV8"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.183,
+                      "y": 0.745,
+                      "width": 0.114,
+                      "height": 0.009
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerV9"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.183,
+                      "y": 0.805,
+                      "width": 0.114,
+                      "height": 0.009
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerH0"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.323,
+                      "y": 0.26,
+                      "width": 0.008,
+                      "height": 0.14
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerH1"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.362,
+                      "y": 0.26,
+                      "width": 0.008,
+                      "height": 0.14
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerH2"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.401,
+                      "y": 0.26,
+                      "width": 0.008,
+                      "height": 0.14
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerH3"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.44,
+                      "y": 0.26,
+                      "width": 0.008,
+                      "height": 0.14
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerH4"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.479,
+                      "y": 0.26,
+                      "width": 0.008,
+                      "height": 0.14
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerH5"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.518,
+                      "y": 0.26,
+                      "width": 0.008,
+                      "height": 0.14
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerH6"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.5569999999999999,
+                      "y": 0.26,
+                      "width": 0.008,
+                      "height": 0.14
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerH7"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.5960000000000001,
+                      "y": 0.26,
+                      "width": 0.008,
+                      "height": 0.14
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerH8"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.635,
+                      "y": 0.26,
+                      "width": 0.008,
+                      "height": 0.14
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerH9"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.6739999999999999,
+                      "y": 0.26,
+                      "width": 0.008,
+                      "height": 0.14
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerH10"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.7130000000000001,
+                      "y": 0.26,
+                      "width": 0.008,
+                      "height": 0.14
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerH11"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.752,
+                      "y": 0.26,
+                      "width": 0.008,
+                      "height": 0.14
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerH12"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.7909999999999999,
+                      "y": 0.26,
+                      "width": 0.008,
+                      "height": 0.14
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerH13"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.8300000000000001,
+                      "y": 0.26,
+                      "width": 0.008,
+                      "height": 0.14
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RollerH14"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#9aa9b8"
+                      }
+                    },
+                    "position": {
+                      "x": 0.869,
+                      "y": 0.26,
+                      "width": 0.008,
+                      "height": 0.14
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "Belt1Title"
+                    },
+                    "props": {
+                      "text": "BANDA 1",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "13px",
+                        "fontWeight": 650,
+                        "color": "#526579",
+                        "textAlign": "center"
+                      }
+                    },
+                    "position": {
+                      "x": 0.14,
+                      "y": 0.91,
+                      "width": 0.2,
+                      "height": 0.07
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "Belt2Title"
+                    },
+                    "props": {
+                      "text": "BANDA 2",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "13px",
+                        "fontWeight": 650,
+                        "color": "#526579",
+                        "textAlign": "center"
+                      }
+                    },
+                    "position": {
+                      "x": 0.56,
+                      "y": 0.43,
+                      "width": 0.28,
+                      "height": 0.07
+                    }
+                  },
+                  {
+                    "type": "ia.input.button",
+                    "meta": {
+                      "name": "CV_1"
+                    },
+                    "props": {
+                      "text": "CV-01",
+                      "style": {
+                        "classes": "equipment",
+                        "fontSize": "12px",
+                        "minHeight": "28px"
+                      }
+                    },
+                    "position": {
+                      "x": 0.015,
+                      "y": 0.28,
+                      "width": 0.14,
+                      "height": 0.1
+                    },
+                    "events": {
+                      "component": {
+                        "onActionPerformed": {
+                          "type": "popup",
+                          "scope": "C",
+                          "config": {
+                            "type": "open",
+                            "id": "CV_1",
+                            "title": "Electroválvula 1",
+                            "viewPath": "Equipment/Valve",
+                            "draggable": true,
+                            "resizable": true,
+                            "showCloseIcon": true,
+                            "modal": false,
+                            "overlayDismiss": false,
+                            "viewportBound": true,
+                            "viewParams": {
+                              "valveId": "CV_1"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.input.button",
+                    "meta": {
+                      "name": "CV_2"
+                    },
+                    "props": {
+                      "text": "CV-02",
+                      "style": {
+                        "classes": "equipment",
+                        "fontSize": "12px",
+                        "minHeight": "28px"
+                      }
+                    },
+                    "position": {
+                      "x": 0.015,
+                      "y": 0.43000000000000005,
+                      "width": 0.14,
+                      "height": 0.1
+                    },
+                    "events": {
+                      "component": {
+                        "onActionPerformed": {
+                          "type": "popup",
+                          "scope": "C",
+                          "config": {
+                            "type": "open",
+                            "id": "CV_2",
+                            "title": "Electroválvula 2",
+                            "viewPath": "Equipment/Valve",
+                            "draggable": true,
+                            "resizable": true,
+                            "showCloseIcon": true,
+                            "modal": false,
+                            "overlayDismiss": false,
+                            "viewportBound": true,
+                            "viewParams": {
+                              "valveId": "CV_2"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.input.button",
+                    "meta": {
+                      "name": "CV_3"
+                    },
+                    "props": {
+                      "text": "CV-03",
+                      "style": {
+                        "classes": "equipment",
+                        "fontSize": "12px",
+                        "minHeight": "28px"
+                      }
+                    },
+                    "position": {
+                      "x": 0.015,
+                      "y": 0.5800000000000001,
+                      "width": 0.14,
+                      "height": 0.1
+                    },
+                    "events": {
+                      "component": {
+                        "onActionPerformed": {
+                          "type": "popup",
+                          "scope": "C",
+                          "config": {
+                            "type": "open",
+                            "id": "CV_3",
+                            "title": "Electroválvula 3",
+                            "viewPath": "Equipment/Valve",
+                            "draggable": true,
+                            "resizable": true,
+                            "showCloseIcon": true,
+                            "modal": false,
+                            "overlayDismiss": false,
+                            "viewportBound": true,
+                            "viewParams": {
+                              "valveId": "CV_3"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.input.button",
+                    "meta": {
+                      "name": "CV_4"
+                    },
+                    "props": {
+                      "text": "CV-04",
+                      "style": {
+                        "classes": "equipment",
+                        "fontSize": "12px",
+                        "minHeight": "28px"
+                      }
+                    },
+                    "position": {
+                      "x": 0.015,
+                      "y": 0.73,
+                      "width": 0.14,
+                      "height": 0.1
+                    },
+                    "events": {
+                      "component": {
+                        "onActionPerformed": {
+                          "type": "popup",
+                          "scope": "C",
+                          "config": {
+                            "type": "open",
+                            "id": "CV_4",
+                            "title": "Electroválvula 4",
+                            "viewPath": "Equipment/Valve",
+                            "draggable": true,
+                            "resizable": true,
+                            "showCloseIcon": true,
+                            "modal": false,
+                            "overlayDismiss": false,
+                            "viewportBound": true,
+                            "viewParams": {
+                              "valveId": "CV_4"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.input.button",
+                    "meta": {
+                      "name": "CV_5"
+                    },
+                    "props": {
+                      "text": "CV-05",
+                      "style": {
+                        "classes": "equipment",
+                        "fontSize": "12px",
+                        "minHeight": "28px"
+                      }
+                    },
+                    "position": {
+                      "x": 0.37,
+                      "y": 0.06,
+                      "width": 0.14,
+                      "height": 0.1
+                    },
+                    "events": {
+                      "component": {
+                        "onActionPerformed": {
+                          "type": "popup",
+                          "scope": "C",
+                          "config": {
+                            "type": "open",
+                            "id": "CV_5",
+                            "title": "Electroválvula 5",
+                            "viewPath": "Equipment/Valve",
+                            "draggable": true,
+                            "resizable": true,
+                            "showCloseIcon": true,
+                            "modal": false,
+                            "overlayDismiss": false,
+                            "viewportBound": true,
+                            "viewParams": {
+                              "valveId": "CV_5"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.input.button",
+                    "meta": {
+                      "name": "CV_6"
+                    },
+                    "props": {
+                      "text": "CV-06",
+                      "style": {
+                        "classes": "equipment",
+                        "fontSize": "12px",
+                        "minHeight": "28px"
+                      }
+                    },
+                    "position": {
+                      "x": 0.55,
+                      "y": 0.06,
+                      "width": 0.14,
+                      "height": 0.1
+                    },
+                    "events": {
+                      "component": {
+                        "onActionPerformed": {
+                          "type": "popup",
+                          "scope": "C",
+                          "config": {
+                            "type": "open",
+                            "id": "CV_6",
+                            "title": "Electroválvula 6",
+                            "viewPath": "Equipment/Valve",
+                            "draggable": true,
+                            "resizable": true,
+                            "showCloseIcon": true,
+                            "modal": false,
+                            "overlayDismiss": false,
+                            "viewportBound": true,
+                            "viewParams": {
+                              "valveId": "CV_6"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.input.button",
+                    "meta": {
+                      "name": "CV_7"
+                    },
+                    "props": {
+                      "text": "CV-07",
+                      "style": {
+                        "classes": "equipment",
+                        "fontSize": "12px",
+                        "minHeight": "28px"
+                      }
+                    },
+                    "position": {
+                      "x": 0.73,
+                      "y": 0.06,
+                      "width": 0.14,
+                      "height": 0.1
+                    },
+                    "events": {
+                      "component": {
+                        "onActionPerformed": {
+                          "type": "popup",
+                          "scope": "C",
+                          "config": {
+                            "type": "open",
+                            "id": "CV_7",
+                            "title": "Electroválvula 7",
+                            "viewPath": "Equipment/Valve",
+                            "draggable": true,
+                            "resizable": true,
+                            "showCloseIcon": true,
+                            "modal": false,
+                            "overlayDismiss": false,
+                            "viewportBound": true,
+                            "viewParams": {
+                              "valveId": "CV_7"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RobotBase"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#64748b",
+                        "borderRadius": "4px"
+                      }
+                    },
+                    "position": {
+                      "x": 0.5,
+                      "y": 0.79,
+                      "width": 0.19,
+                      "height": 0.07
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RobotColumn"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#94a3b8",
+                        "borderRadius": "8px"
+                      }
+                    },
+                    "position": {
+                      "x": 0.56,
+                      "y": 0.6,
+                      "width": 0.07,
+                      "height": 0.19
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RobotArm"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#94a3b8",
+                        "borderRadius": "12px",
+                        "transform": "rotate(-25deg)"
+                      }
+                    },
+                    "position": {
+                      "x": 0.57,
+                      "y": 0.54,
+                      "width": 0.17,
+                      "height": 0.08
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RobotWrist"
+                    },
+                    "props": {
+                      "text": "",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "fontSize": "14px",
+                        "fontWeight": 400,
+                        "color": "#24374b",
+                        "backgroundColor": "#64748b",
+                        "borderRadius": "8px",
+                        "transform": "rotate(23deg)"
+                      }
+                    },
+                    "position": {
+                      "x": 0.7,
+                      "y": 0.47,
+                      "width": 0.12,
+                      "height": 0.07
+                    }
+                  },
+                  {
+                    "type": "ia.input.button",
+                    "meta": {
+                      "name": "RBT_FANUC"
+                    },
+                    "props": {
+                      "text": "Robot FANUC",
+                      "style": {
+                        "minHeight": "34px",
+                        "classes": "equipment"
+                      }
+                    },
+                    "position": {
+                      "x": 0.44,
+                      "y": 0.88,
+                      "width": 0.32,
+                      "height": 0.1
+                    },
+                    "events": {
+                      "component": {
+                        "onActionPerformed": {
+                          "type": "popup",
+                          "scope": "C",
+                          "config": {
+                            "type": "open",
+                            "id": "RBT_FANUC",
+                            "title": "Robot FANUC",
+                            "viewPath": "Equipment/Robot",
+                            "draggable": true,
+                            "resizable": true,
+                            "showCloseIcon": true,
+                            "modal": false,
+                            "overlayDismiss": false,
+                            "viewportBound": true
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.input.button",
+                    "meta": {
+                      "name": "MOTOR_1"
+                    },
+                    "props": {
+                      "text": "Servo B1",
+                      "style": {
+                        "minHeight": "34px",
+                        "classes": "equipment"
+                      }
+                    },
+                    "position": {
+                      "x": 0.33,
+                      "y": 0.75,
+                      "width": 0.15,
+                      "height": 0.11
+                    },
+                    "events": {
+                      "component": {
+                        "onActionPerformed": {
+                          "type": "popup",
+                          "scope": "C",
+                          "config": {
+                            "type": "open",
+                            "id": "MOTOR_1",
+                            "title": "Motor 1 · Servomotor Beckhoff",
+                            "viewPath": "Equipment/Servo",
+                            "draggable": true,
+                            "resizable": true,
+                            "showCloseIcon": true,
+                            "modal": false,
+                            "overlayDismiss": false,
+                            "viewportBound": true
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.input.button",
+                    "meta": {
+                      "name": "MOTOR_2"
+                    },
+                    "props": {
+                      "text": "Variador B2",
+                      "style": {
+                        "minHeight": "34px",
+                        "classes": "equipment"
+                      }
+                    },
+                    "position": {
+                      "x": 0.8,
+                      "y": 0.52,
+                      "width": 0.18,
+                      "height": 0.11
+                    },
+                    "events": {
+                      "component": {
+                        "onActionPerformed": {
+                          "type": "popup",
+                          "scope": "C",
+                          "config": {
+                            "type": "open",
+                            "id": "MOTOR_2",
+                            "title": "Motor 2 · Variador",
+                            "viewPath": "Equipment/VFD",
+                            "draggable": true,
+                            "resizable": true,
+                            "showCloseIcon": true,
+                            "modal": false,
+                            "overlayDismiss": false,
+                            "viewportBound": true
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "ia.container.flex",
+                "meta": {
+                  "name": "EquipmentStatus"
+                },
+                "props": {
+                  "direction": "row",
+                  "style": {
+                    "gap": "10px",
+                    "overflow": "visible"
+                  },
+                  "wrap": "wrap"
+                },
+                "children": [
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "B1_SER_01_ENA_MAN"
+                    },
+                    "props": {
+                      "text": "Servo B1 · Sin comunicación",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "color": "#2b4257",
+                        "classes": "signal",
+                        "fontSize": "14px",
+                        "minWidth": "190px",
+                        "minHeight": "42px"
+                      }
+                    },
+                    "position": {
+                      "basis": "235px",
+                      "shrink": 1,
+                      "grow": 1
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]B1_SER_01_ENA_MAN",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Servo B1 · Sin comunicación\"\n\treturn u\"Servo B1 · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                            }
+                          ]
+                        }
+                      },
+                      "props.style.color": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]B1_SER_01_ENA_MAN",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#334155\" if value else \"#526579\""
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "B2_VFD_01_EN_MAN"
+                    },
+                    "props": {
+                      "text": "Variador B2 · Sin comunicación",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "color": "#2b4257",
+                        "classes": "signal",
+                        "fontSize": "14px",
+                        "minWidth": "190px",
+                        "minHeight": "42px"
+                      }
+                    },
+                    "position": {
+                      "basis": "235px",
+                      "shrink": 1,
+                      "grow": 1
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]B2_VFD_01_EN_MAN",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Variador B2 · Sin comunicación\"\n\treturn u\"Variador B2 · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                            }
+                          ]
+                        }
+                      },
+                      "props.style.color": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]B2_VFD_01_EN_MAN",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#334155\" if value else \"#526579\""
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RB_ROB_01_RDY"
+                    },
+                    "props": {
+                      "text": "Robot listo · Sin comunicación",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "color": "#2b4257",
+                        "classes": "signal",
+                        "fontSize": "14px",
+                        "minWidth": "190px",
+                        "minHeight": "42px"
+                      }
+                    },
+                    "position": {
+                      "basis": "235px",
+                      "shrink": 1,
+                      "grow": 1
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_RDY",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Robot listo · Sin comunicación\"\n\treturn u\"Robot listo · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                            }
+                          ]
+                        }
+                      },
+                      "props.style.color": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_RDY",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#166534\" if value else \"#526579\""
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ],
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "MapHelp"
+                },
+                "props": {
+                  "text": "Selecciona un equipo para consultar sus señales. Posiciones esquemáticas.",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "fontSize": "12px",
+                    "fontWeight": 400,
+                    "color": "#526579"
+                  }
+                },
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                }
+              }
+            ],
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            }
+          }
+        ],
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.container.flex",
+        "meta": {
+          "name": "StatePanel"
+        },
+        "props": {
+          "direction": "column",
+          "style": {
+            "gap": "10px",
+            "backgroundColor": "#ffffff",
+            "border": "1px solid #d5dee8",
+            "borderRadius": "10px",
+            "padding": "16px",
+            "overflow": "visible"
+          }
+        },
+        "children": [
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "StatePanelHeading"
+            },
+            "props": {
+              "text": "Estado de la célula",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "fontSize": "17px",
+                "fontWeight": 650,
+                "color": "#24374b"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            }
+          },
+          {
+            "type": "ia.container.flex",
+            "meta": {
+              "name": "StatePanelContents"
+            },
+            "props": {
+              "direction": "row",
+              "style": {
+                "gap": "10px",
+                "overflow": "visible"
+              },
+              "wrap": "wrap"
+            },
+            "children": [
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "SCD_EST_AUT"
+                },
+                "props": {
+                  "text": "Automático · Sin comunicación",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "color": "#2b4257",
+                    "classes": "signal",
+                    "fontSize": "14px",
+                    "minWidth": "190px",
+                    "minHeight": "42px"
+                  }
+                },
+                "position": {
+                  "basis": "235px",
+                  "shrink": 1,
+                  "grow": 1
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_EST_AUT",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Automático · Sin comunicación\"\n\treturn u\"Automático · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                        }
+                      ]
+                    }
+                  },
+                  "props.style.color": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_EST_AUT",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#166534\" if value else \"#526579\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "SCD_EST_MAN"
+                },
+                "props": {
+                  "text": "Manual · Sin comunicación",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "color": "#2b4257",
+                    "classes": "signal",
+                    "fontSize": "14px",
+                    "minWidth": "190px",
+                    "minHeight": "42px"
+                  }
+                },
+                "position": {
+                  "basis": "235px",
+                  "shrink": 1,
+                  "grow": 1
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_EST_MAN",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Manual · Sin comunicación\"\n\treturn u\"Manual · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                        }
+                      ]
+                    }
+                  },
+                  "props.style.color": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_EST_MAN",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#166534\" if value else \"#526579\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "SCD_EST_RUN"
+                },
+                "props": {
+                  "text": "Marcha · Sin comunicación",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "color": "#2b4257",
+                    "classes": "signal",
+                    "fontSize": "14px",
+                    "minWidth": "190px",
+                    "minHeight": "42px"
+                  }
+                },
+                "position": {
+                  "basis": "235px",
+                  "shrink": 1,
+                  "grow": 1
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_EST_RUN",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Marcha · Sin comunicación\"\n\treturn u\"Marcha · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                        }
+                      ]
+                    }
+                  },
+                  "props.style.color": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_EST_RUN",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#166534\" if value else \"#526579\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "SCD_EST_STOP"
+                },
+                "props": {
+                  "text": "Stop · Sin comunicación",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "color": "#2b4257",
+                    "classes": "signal",
+                    "fontSize": "14px",
+                    "minWidth": "190px",
+                    "minHeight": "42px"
+                  }
+                },
+                "position": {
+                  "basis": "235px",
+                  "shrink": 1,
+                  "grow": 1
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_EST_STOP",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Stop · Sin comunicación\"\n\treturn u\"Stop · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                        }
+                      ]
+                    }
+                  },
+                  "props.style.color": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_EST_STOP",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#166534\" if value else \"#526579\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ],
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            }
+          }
+        ],
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.container.flex",
+        "meta": {
+          "name": "Requests"
+        },
+        "props": {
+          "direction": "column",
+          "style": {
+            "gap": "10px",
+            "backgroundColor": "#ffffff",
+            "border": "1px solid #d5dee8",
+            "borderRadius": "10px",
+            "padding": "16px",
+            "overflow": "visible"
+          }
+        },
+        "children": [
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "RequestsHeading"
+            },
+            "props": {
+              "text": "Solicitudes de mando · solo lectura",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "fontSize": "17px",
+                "fontWeight": 650,
+                "color": "#24374b"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            }
+          },
+          {
+            "type": "ia.container.flex",
+            "meta": {
+              "name": "RequestsContents"
+            },
+            "props": {
+              "direction": "row",
+              "style": {
+                "gap": "10px",
+                "overflow": "visible"
+              },
+              "wrap": "wrap"
+            },
+            "children": [
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "SCD_CMD_MAN"
+                },
+                "props": {
+                  "text": "Manual · Sin comunicación",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "color": "#2b4257",
+                    "classes": "signal",
+                    "fontSize": "14px",
+                    "minWidth": "190px",
+                    "minHeight": "42px"
+                  }
+                },
+                "position": {
+                  "basis": "235px",
+                  "shrink": 1,
+                  "grow": 1
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_CMD_MAN",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Manual · Sin comunicación\"\n\treturn u\"Manual · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                        }
+                      ]
+                    }
+                  },
+                  "props.style.color": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_CMD_MAN",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#334155\" if value else \"#526579\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "SCD_CMD_AUT"
+                },
+                "props": {
+                  "text": "Automático · Sin comunicación",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "color": "#2b4257",
+                    "classes": "signal",
+                    "fontSize": "14px",
+                    "minWidth": "190px",
+                    "minHeight": "42px"
+                  }
+                },
+                "position": {
+                  "basis": "235px",
+                  "shrink": 1,
+                  "grow": 1
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_CMD_AUT",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Automático · Sin comunicación\"\n\treturn u\"Automático · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                        }
+                      ]
+                    }
+                  },
+                  "props.style.color": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_CMD_AUT",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#334155\" if value else \"#526579\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "SCD_CMD_START"
+                },
+                "props": {
+                  "text": "Start · Sin comunicación",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "color": "#2b4257",
+                    "classes": "signal",
+                    "fontSize": "14px",
+                    "minWidth": "190px",
+                    "minHeight": "42px"
+                  }
+                },
+                "position": {
+                  "basis": "235px",
+                  "shrink": 1,
+                  "grow": 1
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_CMD_START",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Start · Sin comunicación\"\n\treturn u\"Start · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                        }
+                      ]
+                    }
+                  },
+                  "props.style.color": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_CMD_START",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#334155\" if value else \"#526579\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "SCD_CMD_STOP"
+                },
+                "props": {
+                  "text": "Stop · Sin comunicación",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "color": "#2b4257",
+                    "classes": "signal",
+                    "fontSize": "14px",
+                    "minWidth": "190px",
+                    "minHeight": "42px"
+                  }
+                },
+                "position": {
+                  "basis": "235px",
+                  "shrink": 1,
+                  "grow": 1
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_CMD_STOP",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Stop · Sin comunicación\"\n\treturn u\"Stop · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                        }
+                      ]
+                    }
+                  },
+                  "props.style.color": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_CMD_STOP",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#334155\" if value else \"#526579\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "SCD_CMD_RESET"
+                },
+                "props": {
+                  "text": "Reset · Sin comunicación",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "color": "#2b4257",
+                    "classes": "signal",
+                    "fontSize": "14px",
+                    "minWidth": "190px",
+                    "minHeight": "42px"
+                  }
+                },
+                "position": {
+                  "basis": "235px",
+                  "shrink": 1,
+                  "grow": 1
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_CMD_RESET",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Reset · Sin comunicación\"\n\treturn u\"Reset · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                        }
+                      ]
+                    }
+                  },
+                  "props.style.color": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_CMD_RESET",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#334155\" if value else \"#526579\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ],
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            }
+          }
+        ],
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      }
+    ]
+  }
+}

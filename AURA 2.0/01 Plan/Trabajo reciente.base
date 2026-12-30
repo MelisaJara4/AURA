@@ -1,0 +1,21 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - 'file.inFolder("AURA 2.0")'
+    - 'file.path != "AURA 2.0/Índice AURA 2.0.md"'
+    - 'file.size > 0'
+properties:
+  file.name:
+    displayName: Nota
+  file.mtime:
+    displayName: Última edición
+views:
+  - type: table
+    name: Trabajo reciente
+    order:
+      - file.name
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 6

@@ -2,8 +2,58 @@
 
 Track commissioning actions in the [Phase 1 task list](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/tareas%20de%20fase.md).
 
+## 2026-12-29
+
+- Prepared and statically validated Perspective v0.2.2, aligning the process overview with the original P&ID: orthogonal conveyors, seven cylinder/valve stations, two hoppers, the FANUC work zone, and 28 quality-aware sensor indicators. Preserved v0.2.1, all ten equipment popups, and all 103 tag references. Runtime import/rendering on 8090 remains pending.
+
+- Confirmed the designated AURA Gateway at `http://localhost:8090` responds and the simulation export contains 103 memory tags (100 Boolean, 3 Int4). The open Designer was identified as AURA_V021, but desktop-control approval timed out; the Gateway REST API returned HTTP 401 without authentication. No tags were imported and no Gateway configuration was changed. The import into the root of `[AURA_SIM]` remains pending.
+
+## 2026-12-28
+
+- Published the [one-page camera communications summary](06%20Entregables/Resumen%20de%20comunicaciones%20de%20las%20c%C3%A1maras%20AURA%202.0%20v2.4.pdf) with an illustrated connection diagram based on map v2.4 and added the [editable Word version](06%20Entregables/Resumen%20de%20comunicaciones%20de%20las%20c%C3%A1maras%20AURA%202.0%20v2.4.docx).
+
+- Documented why the proposed vision subnet and address suffixes were chosen in the [camera communications map](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/Mapa%20de%20comunicaciones%20de%20las%20c%C3%A1maras.md) and its visual. Subnet and IP availability still need to be verified on site.
+
+- Recorded the decision to retain the OMRON CJ1M-CPU21 for Phase 2. Checked the documented Toolbus and KepServerEX route and revised the camera map and quotation to use four vision Ethernet cables plus an optional OT patch cable. The live OPC UA endpoint, license and inspection exchange still require verification.
+
+- Replaced the vision switch model in the communications map and quotation with minimum Gigabit RJ45 and IEEE 802.3af requirements. Verified the three-port PoE budget calculation. Switch pricing and simultaneous capture tests are pending.
+
+- Recorded the selection of three Basler a2A1920-51gcBAS cameras in the [communications map](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/Mapa%20de%20comunicaciones%20de%20las%20c%C3%A1maras.md) and [quotation v2.0](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/COTIZACION%20v2.0.md). Verified the documented Gigabit RJ45 and IEEE 802.3af interfaces, typical PoE draw and list price. Live power, link speed and capture timing remain unverified.
+
+- Created [Perspective v0.2](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20Perspective/Perspective%20v0.2%20-%20Dise%C3%B1o%20y%20pruebas.md) as a separate editable project and ZIP with redesigned navigation, overview, equipment details and history pages, plus diagnostics for all 103 simulated tags. Preserved v0.1 and validated 37 files, 18 manifests, six pages, ten popup targets, and 289 transforms. Verified the test Gateway on 8089; local-file browser permission blocked import.
+
+- Tested the user-imported `AURA_PERSPECTIVE 2` on port 8089: 6/6 pages and 10/10 equipment popups opened; identified collapsed Flex groups, empty `AURA_SIM` tag provider, missing chart data and a Named Query parameter-type exception. Verified the SQLite fixture contains four rows. Generated v0.2.1 with layout, query and alarm-filter corrections; preserved v0.1 and v0.2.
+
+- Validated the imported v0.2.1 on 8089: 6/6 pages, 10/10 equipment popups, readable cards and process diagram, four SQLite audit records. The user had opened the previous project URL; provided the corrected session URL.
+
+- Created the standard `AURA_SIM` provider on the newly designated AURA Gateway (8090). Verified `AURA_V021` responds and isolated the new provider from the existing default and System providers. Designer access approval timed out; no tags imported yet.
+
+- [x] Imported the 103 memory tags from `AURA_SIM_tags.json` into the root of `[AURA_SIM]` using Advanced Tag Import in the AURA_V021 Designer on the designated AURA Gateway (`Ignition-Domo-096`, port 8090). Read-only Designer verification: 103 expected and 103 actual atomic tags, no missing names, 103/103 good quality, and 103/103 initial values matching the source. No project edits or writes to PLCs were performed. Ports 8088 and 8089 were not changed.
+- [ ] Configure and validate the local historian, alarm journal and audit data on port 8090; these resources and live PLC communication remain unverified.
+
+## 2026-12-24
+
+- Built and statically verified the [Perspective v0.1 bench package](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20Perspective/Instrucciones%20de%20importaci%C3%B3n%20y%20pruebas.md). Checked 35 ZIP files, all 103 memory tags, 68 Vision tag references, five pages, ten popup instances and ten SQLite audit scenarios. Gateway import, Designer rendering, and runtime data tests are deferred at the user's request.
+
+- Updated the [Vision to Perspective migration plan](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20Perspective/Plan%20de%20migraci%C3%B3n%20del%20SCADA%20de%20Vision%20a%20Perspective.md) with an autonomous Codex implementation brief for Maker 8.3.11, the supplied backup identity, native sample schema reference, reproducible deliverables, safety constraints, static/runtime verification gates and licensing caveat. The backup contains all 15 Vision windows but no Perspective views; enumerated Gateway profiles are sample profiles. No migration or Gateway changes were performed.
+
+- Prepared the [Vision to Perspective migration plan](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20Perspective/Plan%20de%20migraci%C3%B3n%20del%20SCADA%20de%20Vision%20a%20Perspective.md). Inspected 15 compressed Vision window resources, matched 68 explicit tag names against 103 KepServerEX entries, identified reusable queries and profiles, and proposed five pages plus four parameterized equipment views. Gateway version, runtime behavior, historical data and live commissioning remain unverified.
+
+- [ ] When requested, import the Perspective package into a licensed, isolated Ignition Gateway and complete the session tests. Recover the original SICMA21 tag export, profiles, roles and historical data for a later parity check.
+
+- Created the [AURA homepage](../Inicio%20-%20AURA.md) with active tasks grouped by source, recent edits, and shortcuts to the project’s main work areas. Added a daily-note template and configured the vault’s bookmark and template folder.
+
+## 2026-12-22
+
+- Built the [FUXA migration copy](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20FUXA/Migraci%C3%B3n%20del%20SCADA%20a%20FUXA.md) with 103 local CJ1M tags and 15 recreated Vision screens. Verified the tag mapping, SVG view structure, navigation references, and a round-trip through the FUXA project store. Tested counter samples and both alarm lifecycles in the isolated FUXA engine. Viewer rendering, live OPC UA mapping, historical data recovery, and equipment commands remain pending.
+
+- Verified the Ignition project ZIP against its extracted copy and identified 15 Vision windows, a startup script, and an audit query. Confirmed 103 entries in the separate KepServerEX CSV. Updated the [SCADA software comparison](02%20Investigaci%C3%B3n/Comparativa%20de%20software%20SCADA%20para%20AURA%202.0.md#Importaci%C3%B3n%20del%20proyecto%20SCADA%20CELULA%20SICMA21) with native import, partial reuse, and migration service options. Gateway configuration, operational history, education license eligibility, and live import remain unverified.
+
 ## 2026-12-18
 
+- Selected a Teltonika TSW100 kit with EU power supply for the pilot and added its port assignments, six Cat 6A cable runs, and a two-subnet IP plan to the [camera communication map](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/Mapa%20de%20comunicaciones%20de%20las%20c%C3%A1maras.md). Prepared [quotation v2.0](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/COTIZACION%20v2.0.md) with public reference prices. Cable lengths, live OT port availability and IP assignments remain unverified.
+- Drafted the [camera communication map](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/Mapa%20de%20comunicaciones%20de%20las%20c%C3%A1maras.md) for stations 2, 4 and 7. Checked the station assignments and manufacturer documentation for GigE PoE, triggering and the proposed Siemens data exchange.
+- [ ] Validate the camera network on one station and then all three. Confirm the PLC model, switches, ports, IPs, trigger timing and behavior when a camera or the vision PC loses communication.
 - Reviewed the photos and the incomplete 90° turn documented in [finding D-03](00%20Diagn%C3%B3stico/Informe%20inicial%20de%20la%20celda.md#D-03%20%E2%80%94%20Estaci%C3%B3n%20de%20giro). The [CAD inventory](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/Componentes.md) lists a Festo DRVS-16-90-P. A magnetic gripper quotation should specify the holding force and slip resistance on the actual part. The installed actuator, working pressure, and cause of the incomplete turn remain unverified.
 - The user reported that the DIY suction cup grips poorly and may have been added after the thesis presentation. They proposed replacing the rotating side plates with a shaft-mounted holding magnet and fitting steel inserts into the approximately 50 g PLA cube. Shortlisted the Hyab 71-1212-24-JS (24 V DC, Ø12 mm, 10 N catalog pull) for a prototype and the Ø15 mm, 20 N 71-1515-24-JS as a second quote option. [Hyab catalog](https://hyab.com/catproduct.php?cat=Elektromagnet+cylinder&id=11736&lang=en)
 - Documented the shaft-mounted electromagnet proposal in the [conveyor 1 turning station design note](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/Propuesta%20de%20electroim%C3%A1n%20para%20la%20estaci%C3%B3n%20de%20giro%20de%20la%20banda%201.md), with a prototype materials list and acceptance checks. Catalog data was reviewed. Fit, grip and release still require a test on the cell.

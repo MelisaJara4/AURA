@@ -1,0 +1,7 @@
+{
+  "title": "AURA_PERSPECTIVE_DEV_V02",
+  "description": "AURA v0.2 · Supervisión de banco, solo lectura",
+  "enabled": true,
+  "inheritable": false,
+  "parent": ""
+}

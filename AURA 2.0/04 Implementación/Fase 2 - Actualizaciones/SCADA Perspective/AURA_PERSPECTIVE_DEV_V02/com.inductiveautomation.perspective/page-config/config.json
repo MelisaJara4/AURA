@@ -1,0 +1,139 @@
+{
+  "pages": {
+    "/": {
+      "title": "Principal",
+      "viewPath": "Pages/Main",
+      "docks": {
+        "top": [
+          {
+            "anchor": "fixed",
+            "autoBreakpoint": 480,
+            "content": "push",
+            "handle": "hide",
+            "iconUrl": "",
+            "id": "AURAHeader",
+            "modal": false,
+            "resizable": false,
+            "show": "visible",
+            "size": 115,
+            "viewParams": {},
+            "viewPath": "Shared/Header"
+          }
+        ]
+      }
+    },
+    "/audit": {
+      "title": "Usuarios",
+      "viewPath": "Pages/UserHistory",
+      "docks": {
+        "top": [
+          {
+            "anchor": "fixed",
+            "autoBreakpoint": 480,
+            "content": "push",
+            "handle": "hide",
+            "iconUrl": "",
+            "id": "AURAHeader",
+            "modal": false,
+            "resizable": false,
+            "show": "visible",
+            "size": 115,
+            "viewParams": {},
+            "viewPath": "Shared/Header"
+          }
+        ]
+      }
+    },
+    "/alarms": {
+      "title": "Alarmas",
+      "viewPath": "Pages/AlarmHistory",
+      "docks": {
+        "top": [
+          {
+            "anchor": "fixed",
+            "autoBreakpoint": 480,
+            "content": "push",
+            "handle": "hide",
+            "iconUrl": "",
+            "id": "AURAHeader",
+            "modal": false,
+            "resizable": false,
+            "show": "visible",
+            "size": 115,
+            "viewParams": {},
+            "viewPath": "Shared/Header"
+          }
+        ]
+      }
+    },
+    "/trends": {
+      "title": "Producción",
+      "viewPath": "Pages/TagHistory",
+      "docks": {
+        "top": [
+          {
+            "anchor": "fixed",
+            "autoBreakpoint": 480,
+            "content": "push",
+            "handle": "hide",
+            "iconUrl": "",
+            "id": "AURAHeader",
+            "modal": false,
+            "resizable": false,
+            "show": "visible",
+            "size": 115,
+            "viewParams": {},
+            "viewPath": "Shared/Header"
+          }
+        ]
+      }
+    },
+    "/help": {
+      "title": "Documentación",
+      "viewPath": "Pages/Help",
+      "docks": {
+        "top": [
+          {
+            "anchor": "fixed",
+            "autoBreakpoint": 480,
+            "content": "push",
+            "handle": "hide",
+            "iconUrl": "",
+            "id": "AURAHeader",
+            "modal": false,
+            "resizable": false,
+            "show": "visible",
+            "size": 115,
+            "viewParams": {},
+            "viewPath": "Shared/Header"
+          }
+        ]
+      }
+    },
+    "/diagnostics": {
+      "title": "Diagnóstico",
+      "viewPath": "Pages/Diagnostics",
+      "docks": {
+        "top": [
+          {
+            "anchor": "fixed",
+            "autoBreakpoint": 480,
+            "content": "push",
+            "handle": "hide",
+            "iconUrl": "",
+            "id": "AURAHeader",
+            "modal": false,
+            "resizable": false,
+            "show": "visible",
+            "size": 115,
+            "viewParams": {},
+            "viewPath": "Shared/Header"
+          }
+        ]
+      }
+    }
+  },
+  "sharedDocks": {
+    "cornerPriority": "top-bottom"
+  }
+}

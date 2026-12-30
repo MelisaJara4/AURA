@@ -1,0 +1,156 @@
+{
+  "custom": {},
+  "params": {},
+  "propConfig": {},
+  "props": {
+    "defaultSize": {
+      "width": 1080,
+      "height": 800
+    }
+  },
+  "root": {
+    "type": "ia.container.flex",
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column",
+      "style": {
+        "gap": "10px",
+        "padding": "16px",
+        "overflow": "auto",
+        "backgroundColor": "#f4f7fa"
+      }
+    },
+    "children": [
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Title"
+        },
+        "props": {
+          "text": "Histórico de contadores",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "fontSize": "28px",
+            "fontWeight": 750,
+            "color": "#13283b"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Provenance"
+        },
+        "props": {
+          "text": "Muestras de simulación. La gráfica se llena al registrar cambios en AURA_SIM_Historia.",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.chart.powerchart",
+        "meta": {
+          "name": "Chart"
+        },
+        "props": {
+          "config": {
+            "visibility": {
+              "showTagBrowser": false
+            }
+          },
+          "pens": [
+            {
+              "name": "Azules",
+              "enabled": true,
+              "visible": true,
+              "selectable": true,
+              "axis": "",
+              "plot": 0,
+              "data": {
+                "source": "[AURA_SIM]STAT_BLUE_CNT",
+                "aggregateMode": "LastValue"
+              },
+              "display": {
+                "breakLine": true,
+                "styles": {
+                  "normal": {
+                    "stroke": {
+                      "color": "#1d4ed8",
+                      "width": 2,
+                      "opacity": 1
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "name": "Rojas",
+              "enabled": true,
+              "visible": true,
+              "selectable": true,
+              "axis": "",
+              "plot": 0,
+              "data": {
+                "source": "[AURA_SIM]STAT_RED_CNT",
+                "aggregateMode": "LastValue"
+              },
+              "display": {
+                "breakLine": true,
+                "styles": {
+                  "normal": {
+                    "stroke": {
+                      "color": "#b91c1c",
+                      "width": 2,
+                      "opacity": 1
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "name": "Verdes",
+              "enabled": true,
+              "visible": true,
+              "selectable": true,
+              "axis": "",
+              "plot": 0,
+              "data": {
+                "source": "[AURA_SIM]STAT_GREEN_CNT",
+                "aggregateMode": "LastValue"
+              },
+              "display": {
+                "breakLine": true,
+                "styles": {
+                  "normal": {
+                    "stroke": {
+                      "color": "#047857",
+                      "width": 2,
+                      "opacity": 1
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "position": {
+          "basis": "535px",
+          "shrink": 0
+        }
+      }
+    ]
+  }
+}

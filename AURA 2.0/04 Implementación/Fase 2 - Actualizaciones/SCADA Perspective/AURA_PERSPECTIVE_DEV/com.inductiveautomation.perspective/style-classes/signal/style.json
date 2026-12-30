@@ -1,0 +1,10 @@
+{
+  "base": {
+    "style": {
+      "padding": "6px 9px",
+      "backgroundColor": "#ffffff",
+      "border": "1px solid #96aabd",
+      "borderRadius": "6px"
+    }
+  }
+}

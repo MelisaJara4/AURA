@@ -1,0 +1,265 @@
+{
+  "custom": {},
+  "params": {},
+  "propConfig": {},
+  "props": {
+    "defaultSize": {
+      "width": 440,
+      "height": 390
+    }
+  },
+  "root": {
+    "type": "ia.container.flex",
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column",
+      "style": {
+        "gap": "16px",
+        "backgroundColor": "#f1f5f9",
+        "padding": "16px",
+        "overflow": "auto"
+      }
+    },
+    "children": [
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "EquipmentTitle"
+        },
+        "props": {
+          "text": "Servomotor · Banda 1",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "fontSize": "23px",
+            "fontWeight": 700,
+            "color": "#142b40"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Mode"
+        },
+        "props": {
+          "text": "SIMULACIÓN · SOLO LECTURA",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "fontSize": "12px",
+            "fontWeight": 650,
+            "color": "#92400e",
+            "backgroundColor": "#fef3c7",
+            "padding": "8px",
+            "borderRadius": "6px"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.container.flex",
+        "meta": {
+          "name": "Signals"
+        },
+        "props": {
+          "direction": "column",
+          "style": {
+            "gap": "10px",
+            "backgroundColor": "#ffffff",
+            "border": "1px solid #d5dee8",
+            "borderRadius": "10px",
+            "padding": "16px",
+            "overflow": "visible"
+          }
+        },
+        "children": [
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "SignalsHeading"
+            },
+            "props": {
+              "text": "Señales del equipo",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "fontSize": "17px",
+                "fontWeight": 650,
+                "color": "#24374b"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            }
+          },
+          {
+            "type": "ia.container.flex",
+            "meta": {
+              "name": "SignalsContents"
+            },
+            "props": {
+              "direction": "column",
+              "style": {
+                "gap": "10px",
+                "overflow": "visible"
+              }
+            },
+            "children": [
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "B1_SER_01_ENA_MAN"
+                },
+                "props": {
+                  "text": "Habilitación manual · Sin comunicación",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "color": "#2b4257",
+                    "classes": "signal",
+                    "fontSize": "14px"
+                  }
+                },
+                "position": {
+                  "basis": "38px",
+                  "shrink": 0
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]B1_SER_01_ENA_MAN",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Habilitación manual · Sin comunicación\"\n\treturn u\"Habilitación manual · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                        }
+                      ]
+                    }
+                  },
+                  "props.style.color": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]B1_SER_01_ENA_MAN",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#334155\" if value else \"#526579\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "B1_SER_01_STR_MAN"
+                },
+                "props": {
+                  "text": "Solicitud de marcha · Sin comunicación",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "color": "#2b4257",
+                    "classes": "signal",
+                    "fontSize": "14px"
+                  }
+                },
+                "position": {
+                  "basis": "38px",
+                  "shrink": 0
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]B1_SER_01_STR_MAN",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Solicitud de marcha · Sin comunicación\"\n\treturn u\"Solicitud de marcha · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                        }
+                      ]
+                    }
+                  },
+                  "props.style.color": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]B1_SER_01_STR_MAN",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#334155\" if value else \"#526579\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ],
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            }
+          }
+        ],
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Locked"
+        },
+        "props": {
+          "text": "Mandos deshabilitados",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "fontSize": "14px",
+            "fontWeight": 650,
+            "color": "#526579",
+            "backgroundColor": "#e2e8f0",
+            "padding": "12px",
+            "borderRadius": "6px",
+            "textAlign": "center"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      }
+    ]
+  }
+}

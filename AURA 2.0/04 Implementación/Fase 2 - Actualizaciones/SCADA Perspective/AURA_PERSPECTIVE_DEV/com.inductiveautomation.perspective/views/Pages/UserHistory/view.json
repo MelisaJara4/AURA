@@ -1,0 +1,217 @@
+{
+  "custom": {},
+  "params": {},
+  "propConfig": {},
+  "props": {
+    "defaultSize": {
+      "width": 1080,
+      "height": 800
+    }
+  },
+  "root": {
+    "type": "ia.container.flex",
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column",
+      "style": {
+        "gap": "10px",
+        "padding": "16px",
+        "overflow": "auto",
+        "backgroundColor": "#f4f7fa"
+      }
+    },
+    "children": [
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Title"
+        },
+        "props": {
+          "text": "Auditoría de usuarios",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "fontSize": "28px",
+            "fontWeight": 750,
+            "color": "#13283b"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Provenance"
+        },
+        "props": {
+          "text": "Datos de prueba. Filtros en hora de Madrid y filas en UTC. Se requiere AURA_SIM_SQLite.",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.container.flex",
+        "meta": {
+          "name": "Filter"
+        },
+        "props": {
+          "direction": "row",
+          "style": {
+            "gap": "10px"
+          },
+          "wrap": "wrap"
+        },
+        "children": [
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "ActorCaption"
+            },
+            "props": {
+              "text": "Usuario",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            }
+          },
+          {
+            "type": "ia.input.dropdown",
+            "meta": {
+              "name": "Actor"
+            },
+            "props": {
+              "value": "",
+              "options": [
+                {
+                  "label": "Todos",
+                  "value": ""
+                },
+                {
+                  "label": "sim_operador",
+                  "value": "sim_operador"
+                },
+                {
+                  "label": "sim_mantenimiento",
+                  "value": "sim_mantenimiento"
+                }
+              ]
+            },
+            "position": {
+              "basis": "190px",
+              "shrink": 0
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "FromCaption"
+            },
+            "props": {
+              "text": "Desde",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            }
+          },
+          {
+            "type": "ia.input.date-time-input",
+            "meta": {
+              "name": "From"
+            },
+            "props": {
+              "value": null,
+              "format": "DD/MM/YYYY HH:mm",
+              "placeholder": "Sin límite inicial"
+            },
+            "position": {
+              "basis": "185px",
+              "shrink": 0
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "ThroughCaption"
+            },
+            "props": {
+              "text": "Hasta",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            }
+          },
+          {
+            "type": "ia.input.date-time-input",
+            "meta": {
+              "name": "Through"
+            },
+            "props": {
+              "value": null,
+              "format": "DD/MM/YYYY HH:mm",
+              "placeholder": "Sin límite final"
+            },
+            "position": {
+              "basis": "185px",
+              "shrink": 0
+            }
+          }
+        ]
+      },
+      {
+        "type": "ia.display.table",
+        "meta": {
+          "name": "Audit"
+        },
+        "props": {
+          "data": []
+        },
+        "position": {
+          "basis": "460px",
+          "shrink": 0
+        },
+        "propConfig": {
+          "props.data": {
+            "binding": {
+              "type": "query",
+              "config": {
+                "queryPath": "getAuditEvents",
+                "returnFormat": "dataset",
+                "parameters": {
+                  "usuario": "{../Filter/Actor.props.value}",
+                  "fechaInicio": "if(isNull({../Filter/From.props.value}), null, toMillis({../Filter/From.props.value}))",
+                  "fechaFin": "if(isNull({../Filter/Through.props.value}), null, toMillis({../Filter/Through.props.value}))"
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

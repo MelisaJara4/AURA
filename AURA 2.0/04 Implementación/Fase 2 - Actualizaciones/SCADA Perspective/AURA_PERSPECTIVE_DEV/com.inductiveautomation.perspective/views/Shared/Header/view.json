@@ -1,0 +1,98 @@
+{
+  "custom": {},
+  "params": {},
+  "propConfig": {},
+  "props": {
+    "defaultSize": {
+      "width": 1080,
+      "height": 112
+    }
+  },
+  "root": {
+    "type": "ia.container.flex",
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column",
+      "style": {
+        "gap": "10px",
+        "padding": "16px",
+        "overflow": "auto",
+        "backgroundColor": "#13283b"
+      }
+    },
+    "children": [
+      {
+        "type": "ia.container.flex",
+        "meta": {
+          "name": "Identity"
+        },
+        "props": {
+          "direction": "row",
+          "style": {
+            "gap": "10px"
+          },
+          "wrap": "wrap"
+        },
+        "children": [
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "Brand"
+            },
+            "props": {
+              "text": "Célula FANUC · SICMA21",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#ffffff",
+                "fontSize": "20px",
+                "fontWeight": 750
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "Mode"
+            },
+            "props": {
+              "text": "SIMULACIÓN · Solo lectura",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#13283b",
+                "backgroundColor": "#fedc8a",
+                "borderRadius": "5px",
+                "padding": "4px 10px",
+                "fontWeight": 700
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            }
+          }
+        ]
+      },
+      {
+        "type": "ia.display.view",
+        "meta": {
+          "name": "Navigation"
+        },
+        "props": {
+          "path": "Shared/Navigation"
+        },
+        "position": {
+          "basis": "44px",
+          "shrink": 0
+        }
+      }
+    ]
+  }
+}

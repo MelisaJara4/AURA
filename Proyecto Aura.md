@@ -29,7 +29,7 @@ AURA (Aula de Uso Robótico y Automático) es el proyecto de recuperación y mod
 
 ### Fase 2 — Actualización de la célula
 
-- Migrar el control del PLC OMRON a un PLC Siemens y verificar las señales y las comunicaciones afectadas por el cambio.
+- Mantener en servicio el PLC original OMRON CJ1M-CPU21 y verificar sus señales y comunicaciones para integrar la visión. La migración a un PLC Siemens queda aplazada.
 - Incorporar una caja para las piezas y aplicar las mejoras estéticas previstas.
 - Incorporar cámaras de visión artificial en color y comprobar su funcionamiento en la inspección de piezas.
 
@@ -41,4 +41,4 @@ AURA (Aula de Uso Robótico y Automático) es el proyecto de recuperación y mod
 ## Seguimiento
 
 - [[AURA 2.0/Índice AURA 2.0|Índice de AURA 2.0]] reúne la documentación de diagnóstico, implementación y pruebas.
-- [Tareas general](Tareas%20general.md) centraliza las acciones pendientes y el seguimiento de las intervenciones.
+- [Inicio de AURA](Inicio%20-%20AURA.md) reúne los pendientes activos, el trabajo reciente y los accesos por tema.

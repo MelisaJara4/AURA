@@ -1,0 +1,1101 @@
+{
+  "custom": {},
+  "params": {},
+  "propConfig": {},
+  "props": {
+    "defaultSize": {
+      "width": 560,
+      "height": 650
+    }
+  },
+  "root": {
+    "type": "ia.container.flex",
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column",
+      "style": {
+        "gap": "16px",
+        "backgroundColor": "#f1f5f9",
+        "padding": "16px",
+        "overflow": "auto"
+      }
+    },
+    "children": [
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "EquipmentTitle"
+        },
+        "props": {
+          "text": "Robot FANUC",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "fontSize": "23px",
+            "fontWeight": 700,
+            "color": "#142b40"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Mode"
+        },
+        "props": {
+          "text": "SIMULACIÓN · SOLO LECTURA",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "fontSize": "12px",
+            "fontWeight": 650,
+            "color": "#92400e",
+            "backgroundColor": "#fef3c7",
+            "padding": "8px",
+            "borderRadius": "6px"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.container.flex",
+        "meta": {
+          "name": "Signals"
+        },
+        "props": {
+          "direction": "column",
+          "style": {
+            "gap": "10px",
+            "backgroundColor": "#ffffff",
+            "border": "1px solid #d5dee8",
+            "borderRadius": "10px",
+            "padding": "16px",
+            "overflow": "visible"
+          }
+        },
+        "children": [
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "SignalsHeading"
+            },
+            "props": {
+              "text": "Señales del equipo",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "fontSize": "17px",
+                "fontWeight": 650,
+                "color": "#24374b"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            }
+          },
+          {
+            "type": "ia.container.flex",
+            "meta": {
+              "name": "SignalsContents"
+            },
+            "props": {
+              "direction": "column",
+              "style": {
+                "gap": "10px",
+                "overflow": "visible"
+              }
+            },
+            "children": [
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "RB_ROB_01_RDY"
+                },
+                "props": {
+                  "text": "Robot listo · Sin comunicación",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "color": "#2b4257",
+                    "classes": "signal",
+                    "fontSize": "14px"
+                  }
+                },
+                "position": {
+                  "basis": "38px",
+                  "shrink": 0
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]RB_ROB_01_RDY",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Robot listo · Sin comunicación\"\n\treturn u\"Robot listo · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                        }
+                      ]
+                    }
+                  },
+                  "props.style.color": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]RB_ROB_01_RDY",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#166534\" if value else \"#526579\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "RB_ROB_01_ENA_MAN"
+                },
+                "props": {
+                  "text": "Habilitación manual · Sin comunicación",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "color": "#2b4257",
+                    "classes": "signal",
+                    "fontSize": "14px"
+                  }
+                },
+                "position": {
+                  "basis": "38px",
+                  "shrink": 0
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]RB_ROB_01_ENA_MAN",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Habilitación manual · Sin comunicación\"\n\treturn u\"Habilitación manual · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                        }
+                      ]
+                    }
+                  },
+                  "props.style.color": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]RB_ROB_01_ENA_MAN",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#334155\" if value else \"#526579\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "Job1"
+                },
+                "props": {
+                  "text": "Trabajo 1",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "fontWeight": 700
+                  }
+                },
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                }
+              },
+              {
+                "type": "ia.container.flex",
+                "meta": {
+                  "name": "Signals1"
+                },
+                "props": {
+                  "direction": "row",
+                  "style": {
+                    "gap": "10px",
+                    "overflow": "visible"
+                  },
+                  "wrap": "wrap"
+                },
+                "children": [
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RB_ROB_01_RT1_MAN"
+                    },
+                    "props": {
+                      "text": "Solicitud · Sin comunicación",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "color": "#2b4257",
+                        "classes": "signal",
+                        "fontSize": "14px",
+                        "minWidth": "190px",
+                        "minHeight": "42px"
+                      }
+                    },
+                    "position": {
+                      "basis": "235px",
+                      "shrink": 1,
+                      "grow": 1
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_RT1_MAN",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Solicitud · Sin comunicación\"\n\treturn u\"Solicitud · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                            }
+                          ]
+                        }
+                      },
+                      "props.style.color": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_RT1_MAN",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#334155\" if value else \"#526579\""
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RB_ROB_01_B1"
+                    },
+                    "props": {
+                      "text": "Ocupado · Sin comunicación",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "color": "#2b4257",
+                        "classes": "signal",
+                        "fontSize": "14px",
+                        "minWidth": "190px",
+                        "minHeight": "42px"
+                      }
+                    },
+                    "position": {
+                      "basis": "235px",
+                      "shrink": 1,
+                      "grow": 1
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_B1",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Ocupado · Sin comunicación\"\n\treturn u\"Ocupado · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                            }
+                          ]
+                        }
+                      },
+                      "props.style.color": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_B1",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#166534\" if value else \"#526579\""
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RB_ROB_01_D1"
+                    },
+                    "props": {
+                      "text": "Terminado · Sin comunicación",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "color": "#2b4257",
+                        "classes": "signal",
+                        "fontSize": "14px",
+                        "minWidth": "190px",
+                        "minHeight": "42px"
+                      }
+                    },
+                    "position": {
+                      "basis": "235px",
+                      "shrink": 1,
+                      "grow": 1
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_D1",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Terminado · Sin comunicación\"\n\treturn u\"Terminado · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                            }
+                          ]
+                        }
+                      },
+                      "props.style.color": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_D1",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#166534\" if value else \"#526579\""
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ],
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "Job2"
+                },
+                "props": {
+                  "text": "Trabajo 2",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "fontWeight": 700
+                  }
+                },
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                }
+              },
+              {
+                "type": "ia.container.flex",
+                "meta": {
+                  "name": "Signals2"
+                },
+                "props": {
+                  "direction": "row",
+                  "style": {
+                    "gap": "10px",
+                    "overflow": "visible"
+                  },
+                  "wrap": "wrap"
+                },
+                "children": [
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RB_ROB_01_RT2_MAN"
+                    },
+                    "props": {
+                      "text": "Solicitud · Sin comunicación",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "color": "#2b4257",
+                        "classes": "signal",
+                        "fontSize": "14px",
+                        "minWidth": "190px",
+                        "minHeight": "42px"
+                      }
+                    },
+                    "position": {
+                      "basis": "235px",
+                      "shrink": 1,
+                      "grow": 1
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_RT2_MAN",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Solicitud · Sin comunicación\"\n\treturn u\"Solicitud · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                            }
+                          ]
+                        }
+                      },
+                      "props.style.color": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_RT2_MAN",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#334155\" if value else \"#526579\""
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RB_ROB_01_B2"
+                    },
+                    "props": {
+                      "text": "Ocupado · Sin comunicación",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "color": "#2b4257",
+                        "classes": "signal",
+                        "fontSize": "14px",
+                        "minWidth": "190px",
+                        "minHeight": "42px"
+                      }
+                    },
+                    "position": {
+                      "basis": "235px",
+                      "shrink": 1,
+                      "grow": 1
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_B2",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Ocupado · Sin comunicación\"\n\treturn u\"Ocupado · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                            }
+                          ]
+                        }
+                      },
+                      "props.style.color": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_B2",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#166534\" if value else \"#526579\""
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RB_ROB_01_D2"
+                    },
+                    "props": {
+                      "text": "Terminado · Sin comunicación",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "color": "#2b4257",
+                        "classes": "signal",
+                        "fontSize": "14px",
+                        "minWidth": "190px",
+                        "minHeight": "42px"
+                      }
+                    },
+                    "position": {
+                      "basis": "235px",
+                      "shrink": 1,
+                      "grow": 1
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_D2",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Terminado · Sin comunicación\"\n\treturn u\"Terminado · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                            }
+                          ]
+                        }
+                      },
+                      "props.style.color": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_D2",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#166534\" if value else \"#526579\""
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ],
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "Job3"
+                },
+                "props": {
+                  "text": "Trabajo 3",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "fontWeight": 700
+                  }
+                },
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                }
+              },
+              {
+                "type": "ia.container.flex",
+                "meta": {
+                  "name": "Signals3"
+                },
+                "props": {
+                  "direction": "row",
+                  "style": {
+                    "gap": "10px",
+                    "overflow": "visible"
+                  },
+                  "wrap": "wrap"
+                },
+                "children": [
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RB_ROB_01_RT3_MAN"
+                    },
+                    "props": {
+                      "text": "Solicitud · Sin comunicación",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "color": "#2b4257",
+                        "classes": "signal",
+                        "fontSize": "14px",
+                        "minWidth": "190px",
+                        "minHeight": "42px"
+                      }
+                    },
+                    "position": {
+                      "basis": "235px",
+                      "shrink": 1,
+                      "grow": 1
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_RT3_MAN",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Solicitud · Sin comunicación\"\n\treturn u\"Solicitud · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                            }
+                          ]
+                        }
+                      },
+                      "props.style.color": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_RT3_MAN",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#334155\" if value else \"#526579\""
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RB_ROB_01_B3"
+                    },
+                    "props": {
+                      "text": "Ocupado · Sin comunicación",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "color": "#2b4257",
+                        "classes": "signal",
+                        "fontSize": "14px",
+                        "minWidth": "190px",
+                        "minHeight": "42px"
+                      }
+                    },
+                    "position": {
+                      "basis": "235px",
+                      "shrink": 1,
+                      "grow": 1
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_B3",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Ocupado · Sin comunicación\"\n\treturn u\"Ocupado · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                            }
+                          ]
+                        }
+                      },
+                      "props.style.color": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_B3",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#166534\" if value else \"#526579\""
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RB_ROB_01_D3"
+                    },
+                    "props": {
+                      "text": "Terminado · Sin comunicación",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "color": "#2b4257",
+                        "classes": "signal",
+                        "fontSize": "14px",
+                        "minWidth": "190px",
+                        "minHeight": "42px"
+                      }
+                    },
+                    "position": {
+                      "basis": "235px",
+                      "shrink": 1,
+                      "grow": 1
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_D3",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Terminado · Sin comunicación\"\n\treturn u\"Terminado · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                            }
+                          ]
+                        }
+                      },
+                      "props.style.color": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_D3",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#166534\" if value else \"#526579\""
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ],
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "Job4"
+                },
+                "props": {
+                  "text": "Trabajo 4",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "fontWeight": 700
+                  }
+                },
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                }
+              },
+              {
+                "type": "ia.container.flex",
+                "meta": {
+                  "name": "Signals4"
+                },
+                "props": {
+                  "direction": "row",
+                  "style": {
+                    "gap": "10px",
+                    "overflow": "visible"
+                  },
+                  "wrap": "wrap"
+                },
+                "children": [
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RB_ROB_01_RT4_MAN"
+                    },
+                    "props": {
+                      "text": "Solicitud · Sin comunicación",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "color": "#2b4257",
+                        "classes": "signal",
+                        "fontSize": "14px",
+                        "minWidth": "190px",
+                        "minHeight": "42px"
+                      }
+                    },
+                    "position": {
+                      "basis": "235px",
+                      "shrink": 1,
+                      "grow": 1
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_RT4_MAN",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Solicitud · Sin comunicación\"\n\treturn u\"Solicitud · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                            }
+                          ]
+                        }
+                      },
+                      "props.style.color": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_RT4_MAN",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#334155\" if value else \"#526579\""
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RB_ROB_01_B4"
+                    },
+                    "props": {
+                      "text": "Ocupado · Sin comunicación",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "color": "#2b4257",
+                        "classes": "signal",
+                        "fontSize": "14px",
+                        "minWidth": "190px",
+                        "minHeight": "42px"
+                      }
+                    },
+                    "position": {
+                      "basis": "235px",
+                      "shrink": 1,
+                      "grow": 1
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_B4",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Ocupado · Sin comunicación\"\n\treturn u\"Ocupado · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                            }
+                          ]
+                        }
+                      },
+                      "props.style.color": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_B4",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#166534\" if value else \"#526579\""
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ia.display.label",
+                    "meta": {
+                      "name": "RB_ROB_01_D4"
+                    },
+                    "props": {
+                      "text": "Terminado · Sin comunicación",
+                      "style": {
+                        "whiteSpace": "normal",
+                        "overflowWrap": "anywhere",
+                        "color": "#2b4257",
+                        "classes": "signal",
+                        "fontSize": "14px",
+                        "minWidth": "190px",
+                        "minHeight": "42px"
+                      }
+                    },
+                    "position": {
+                      "basis": "235px",
+                      "shrink": 1,
+                      "grow": 1
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_D4",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Terminado · Sin comunicación\"\n\treturn u\"Terminado · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                            }
+                          ]
+                        }
+                      },
+                      "props.style.color": {
+                        "binding": {
+                          "type": "tag",
+                          "config": {
+                            "mode": "direct",
+                            "tagPath": "[AURA_SIM]RB_ROB_01_D4",
+                            "fallbackDelay": 2.5
+                          },
+                          "transforms": [
+                            {
+                              "type": "script",
+                              "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#166534\" if value else \"#526579\""
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ],
+                "position": {
+                  "basis": "auto",
+                  "shrink": 0
+                }
+              }
+            ],
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            }
+          }
+        ],
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Locked"
+        },
+        "props": {
+          "text": "Mandos deshabilitados",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "fontSize": "14px",
+            "fontWeight": 650,
+            "color": "#526579",
+            "backgroundColor": "#e2e8f0",
+            "padding": "12px",
+            "borderRadius": "6px",
+            "textAlign": "center"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      }
+    ]
+  }
+}

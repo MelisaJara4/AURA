@@ -1,0 +1,217 @@
+{
+  "custom": {},
+  "params": {},
+  "propConfig": {},
+  "props": {
+    "defaultSize": {
+      "width": 1080,
+      "height": 70
+    }
+  },
+  "root": {
+    "type": "ia.container.flex",
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column",
+      "style": {
+        "gap": "6px",
+        "padding": "0",
+        "overflow": "visible",
+        "backgroundColor": "#142b40"
+      }
+    },
+    "children": [
+      {
+        "type": "ia.container.flex",
+        "meta": {
+          "name": "Links"
+        },
+        "props": {
+          "direction": "row",
+          "style": {
+            "gap": "6px"
+          },
+          "wrap": "wrap"
+        },
+        "children": [
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "Nav_"
+            },
+            "props": {
+              "text": "Principal",
+              "style": {
+                "minHeight": "34px",
+                "classes": "navigation"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "nav",
+                  "scope": "C",
+                  "config": {
+                    "page": "/",
+                    "newTab": false
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "Nav_audit"
+            },
+            "props": {
+              "text": "Usuarios",
+              "style": {
+                "minHeight": "34px",
+                "classes": "navigation"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "nav",
+                  "scope": "C",
+                  "config": {
+                    "page": "/audit",
+                    "newTab": false
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "Nav_alarms"
+            },
+            "props": {
+              "text": "Alarmas",
+              "style": {
+                "minHeight": "34px",
+                "classes": "navigation"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "nav",
+                  "scope": "C",
+                  "config": {
+                    "page": "/alarms",
+                    "newTab": false
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "NavDiagnostics"
+            },
+            "props": {
+              "text": "Diagnóstico",
+              "style": {
+                "minHeight": "34px",
+                "classes": "navigation"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "nav",
+                  "scope": "C",
+                  "config": {
+                    "page": "/diagnostics",
+                    "newTab": false
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "Nav_trends"
+            },
+            "props": {
+              "text": "Producción",
+              "style": {
+                "minHeight": "34px",
+                "classes": "navigation"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "nav",
+                  "scope": "C",
+                  "config": {
+                    "page": "/trends",
+                    "newTab": false
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "Nav_help"
+            },
+            "props": {
+              "text": "Documentación",
+              "style": {
+                "minHeight": "34px",
+                "classes": "navigation"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "nav",
+                  "scope": "C",
+                  "config": {
+                    "page": "/help",
+                    "newTab": false
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

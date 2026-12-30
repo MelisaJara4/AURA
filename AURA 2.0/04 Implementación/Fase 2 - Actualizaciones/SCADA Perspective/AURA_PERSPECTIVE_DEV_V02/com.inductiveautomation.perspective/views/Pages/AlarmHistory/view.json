@@ -1,0 +1,264 @@
+{
+  "custom": {},
+  "params": {},
+  "propConfig": {},
+  "props": {
+    "defaultSize": {
+      "width": 1080,
+      "height": 800
+    }
+  },
+  "root": {
+    "type": "ia.container.flex",
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column",
+      "style": {
+        "gap": "16px",
+        "backgroundColor": "#f1f5f9",
+        "padding": "20px",
+        "overflow": "auto"
+      }
+    },
+    "children": [
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Title"
+        },
+        "props": {
+          "text": "Alarmas",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "fontSize": "28px",
+            "fontWeight": 700,
+            "color": "#142b40"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Provenance"
+        },
+        "props": {
+          "text": "Eventos de simulación. Se requiere el diario AURA_SIM_Alarmas.",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.container.flex",
+        "meta": {
+          "name": "CurrentPanel"
+        },
+        "props": {
+          "direction": "column",
+          "style": {
+            "gap": "10px",
+            "backgroundColor": "#ffffff",
+            "border": "1px solid #d5dee8",
+            "borderRadius": "10px",
+            "padding": "16px"
+          }
+        },
+        "children": [
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "CurrentPanelHeading"
+            },
+            "props": {
+              "text": "Estado actual",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "fontSize": "17px",
+                "fontWeight": 650,
+                "color": "#24374b"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            }
+          },
+          {
+            "type": "ia.container.flex",
+            "meta": {
+              "name": "CurrentPanelContents"
+            },
+            "props": {
+              "direction": "row",
+              "style": {
+                "gap": "10px"
+              },
+              "wrap": "wrap"
+            },
+            "children": [
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "SCD_EST_ALM"
+                },
+                "props": {
+                  "text": "Alarma de célula · Sin comunicación",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "color": "#2b4257",
+                    "classes": "signal",
+                    "fontSize": "14px"
+                  }
+                },
+                "position": {
+                  "basis": "38px",
+                  "shrink": 0
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_EST_ALM",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Alarma de célula · Sin comunicación\"\n\treturn u\"Alarma de célula · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                        }
+                      ]
+                    }
+                  },
+                  "props.style.color": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_EST_ALM",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#a16207\" if value else \"#526579\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "type": "ia.display.label",
+                "meta": {
+                  "name": "SCD_EST_FAULT"
+                },
+                "props": {
+                  "text": "Fallo de célula · Sin comunicación",
+                  "style": {
+                    "whiteSpace": "normal",
+                    "overflowWrap": "anywhere",
+                    "color": "#2b4257",
+                    "classes": "signal",
+                    "fontSize": "14px"
+                  }
+                },
+                "position": {
+                  "basis": "38px",
+                  "shrink": 0
+                },
+                "propConfig": {
+                  "props.text": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_EST_FAULT",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Fallo de célula · Sin comunicación\"\n\treturn u\"Fallo de célula · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                        }
+                      ]
+                    }
+                  },
+                  "props.style.color": {
+                    "binding": {
+                      "type": "tag",
+                      "config": {
+                        "mode": "direct",
+                        "tagPath": "[AURA_SIM]SCD_EST_FAULT",
+                        "fallbackDelay": 2.5
+                      },
+                      "transforms": [
+                        {
+                          "type": "script",
+                          "code": "\tif not quality.isGood() or value is None:\n\t\treturn \"#64748b\"\n\treturn \"#b91c1c\" if value else \"#526579\""
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "JournalTitle"
+        },
+        "props": {
+          "text": "Histórico de eventos",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "fontSize": "17px",
+            "fontWeight": 650,
+            "color": "#24374b"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.display.alarmjournaltable",
+        "meta": {
+          "name": "Journal"
+        },
+        "props": {
+          "name": "AURA_SIM_Alarmas",
+          "filter": {
+            "conditions": {
+              "source": "prov:AURA_SIM:/tag:*"
+            }
+          }
+        },
+        "position": {
+          "basis": "510px",
+          "shrink": 0
+        }
+      }
+    ]
+  }
+}

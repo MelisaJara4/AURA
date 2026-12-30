@@ -1,0 +1,165 @@
+{
+  "custom": {},
+  "params": {
+    "valveId": ""
+  },
+  "propConfig": {
+    "params.valveId": {
+      "paramDirection": "input"
+    }
+  },
+  "props": {
+    "defaultSize": {
+      "width": 420,
+      "height": 240
+    }
+  },
+  "root": {
+    "type": "ia.container.flex",
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column",
+      "style": {
+        "gap": "10px",
+        "padding": "16px",
+        "overflow": "auto",
+        "backgroundColor": "#f4f7fa"
+      }
+    },
+    "children": [
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Mode"
+        },
+        "props": {
+          "text": "SIMULACIÓN · Solo lectura",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Manual"
+        },
+        "props": {
+          "text": "Mando manual · Sin comunicación",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "color": "#2b4257",
+            "classes": "signal",
+            "fontSize": "14px"
+          }
+        },
+        "position": {
+          "basis": "36px",
+          "shrink": 0
+        },
+        "propConfig": {
+          "props.text": {
+            "binding": {
+              "type": "tag",
+              "config": {
+                "mode": "expression",
+                "tagPath": "case({view.params.valveId}, \"CV_1\", \"[AURA_SIM]B1_CV_01_MAN\", \"CV_2\", \"[AURA_SIM]B1_CV_02_MAN\", \"CV_3\", \"[AURA_SIM]B1_CV_03_MAN\", \"CV_4\", \"[AURA_SIM]B1_CV_04_MAN\", \"CV_5\", \"[AURA_SIM]B2_CV_05_MAN\", \"CV_6\", \"[AURA_SIM]B2_CV_06_MAN\", \"CV_7\", \"[AURA_SIM]B2_CV_07_MAN\", \"\")",
+                "fallbackDelay": 2.5
+              },
+              "transforms": [
+                {
+                  "type": "script",
+                  "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Mando manual · Sin comunicación\"\n\treturn u\"Mando manual · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "XH"
+        },
+        "props": {
+          "text": "Final XH · Sin comunicación",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "color": "#2b4257",
+            "classes": "signal",
+            "fontSize": "14px"
+          }
+        },
+        "position": {
+          "basis": "36px",
+          "shrink": 0
+        },
+        "propConfig": {
+          "props.text": {
+            "binding": {
+              "type": "tag",
+              "config": {
+                "mode": "expression",
+                "tagPath": "case({view.params.valveId}, \"CV_1\", \"[AURA_SIM]B1_XH_01\", \"CV_2\", \"[AURA_SIM]B1_XH_02\", \"CV_3\", \"[AURA_SIM]B1_XH_03\", \"CV_4\", \"[AURA_SIM]B1_XH_04\", \"CV_5\", \"[AURA_SIM]B2_XH_05\", \"CV_6\", \"[AURA_SIM]B2_XH_06\", \"CV_7\", \"[AURA_SIM]B2_XH_07\", \"\")",
+                "fallbackDelay": 2.5
+              },
+              "transforms": [
+                {
+                  "type": "script",
+                  "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Final XH · Sin comunicación\"\n\treturn u\"Final XH · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "XL"
+        },
+        "props": {
+          "text": "Final XL · Sin comunicación",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "color": "#2b4257",
+            "classes": "signal",
+            "fontSize": "14px"
+          }
+        },
+        "position": {
+          "basis": "36px",
+          "shrink": 0
+        },
+        "propConfig": {
+          "props.text": {
+            "binding": {
+              "type": "tag",
+              "config": {
+                "mode": "expression",
+                "tagPath": "case({view.params.valveId}, \"CV_1\", \"[AURA_SIM]B1_XL_01\", \"CV_2\", \"[AURA_SIM]B1_XL_02\", \"CV_3\", \"[AURA_SIM]B1_XL_03\", \"CV_4\", \"[AURA_SIM]B1_XL_04\", \"CV_5\", \"[AURA_SIM]B2_XL_05\", \"CV_6\", \"[AURA_SIM]B2_XL_06\", \"CV_7\", \"[AURA_SIM]B2_XL_07\", \"\")",
+                "fallbackDelay": 2.5
+              },
+              "transforms": [
+                {
+                  "type": "script",
+                  "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Final XL · Sin comunicación\"\n\treturn u\"Final XL · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  }
+}

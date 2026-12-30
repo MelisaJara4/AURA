@@ -1,0 +1,188 @@
+{
+  "custom": {},
+  "params": {},
+  "propConfig": {},
+  "props": {
+    "defaultSize": {
+      "width": 1080,
+      "height": 70
+    }
+  },
+  "root": {
+    "type": "ia.container.flex",
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column",
+      "style": {
+        "gap": "10px",
+        "padding": "0",
+        "overflow": "visible",
+        "backgroundColor": "#13283b"
+      }
+    },
+    "children": [
+      {
+        "type": "ia.container.flex",
+        "meta": {
+          "name": "Links"
+        },
+        "props": {
+          "direction": "row",
+          "style": {
+            "gap": "10px"
+          },
+          "wrap": "wrap"
+        },
+        "children": [
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "Nav_"
+            },
+            "props": {
+              "text": "Principal",
+              "style": {
+                "minHeight": "34px",
+                "classes": "navigation"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "nav",
+                  "scope": "C",
+                  "config": {
+                    "page": "/",
+                    "newTab": false
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "Nav_audit"
+            },
+            "props": {
+              "text": "Usuarios",
+              "style": {
+                "minHeight": "34px",
+                "classes": "navigation"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "nav",
+                  "scope": "C",
+                  "config": {
+                    "page": "/audit",
+                    "newTab": false
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "Nav_alarms"
+            },
+            "props": {
+              "text": "Alarmas",
+              "style": {
+                "minHeight": "34px",
+                "classes": "navigation"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "nav",
+                  "scope": "C",
+                  "config": {
+                    "page": "/alarms",
+                    "newTab": false
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "Nav_trends"
+            },
+            "props": {
+              "text": "Tags",
+              "style": {
+                "minHeight": "34px",
+                "classes": "navigation"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "nav",
+                  "scope": "C",
+                  "config": {
+                    "page": "/trends",
+                    "newTab": false
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "Nav_help"
+            },
+            "props": {
+              "text": "Información",
+              "style": {
+                "minHeight": "34px",
+                "classes": "navigation"
+              }
+            },
+            "position": {
+              "basis": "auto",
+              "shrink": 0
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "nav",
+                  "scope": "C",
+                  "config": {
+                    "page": "/help",
+                    "newTab": false
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

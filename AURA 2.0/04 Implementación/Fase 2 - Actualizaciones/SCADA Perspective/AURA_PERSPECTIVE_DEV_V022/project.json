@@ -1,0 +1,7 @@
+{
+  "title": "AURA_PERSPECTIVE_DEV_V022",
+  "description": "AURA v0.2.2 - Vista de proceso según P&ID",
+  "enabled": true,
+  "inheritable": false,
+  "parent": ""
+}

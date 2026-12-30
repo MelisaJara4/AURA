@@ -1,0 +1,2374 @@
+{
+  "custom": {},
+  "params": {},
+  "propConfig": {},
+  "props": {
+    "defaultSize": {
+      "width": 1080,
+      "height": 800
+    }
+  },
+  "root": {
+    "type": "ia.container.flex",
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column",
+      "style": {
+        "gap": "10px",
+        "padding": "16px",
+        "overflow": "auto",
+        "backgroundColor": "#f4f7fa"
+      }
+    },
+    "children": [
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Title"
+        },
+        "props": {
+          "text": "Supervisión de la célula",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "fontSize": "28px",
+            "fontWeight": 750,
+            "color": "#13283b"
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.container.flex",
+        "meta": {
+          "name": "Counters"
+        },
+        "props": {
+          "direction": "row",
+          "style": {
+            "gap": "10px"
+          },
+          "wrap": "wrap"
+        },
+        "children": [
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "STAT_BLUE_CNT"
+            },
+            "props": {
+              "text": "Azules · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#1d4ed8",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]STAT_BLUE_CNT",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Azules · Sin comunicación\"\n\treturn u\"Azules · \" + (unicode(value) + u\" piezas\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "STAT_RED_CNT"
+            },
+            "props": {
+              "text": "Rojas · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#b91c1c",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]STAT_RED_CNT",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Rojas · Sin comunicación\"\n\treturn u\"Rojas · \" + (unicode(value) + u\" piezas\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "STAT_GREEN_CNT"
+            },
+            "props": {
+              "text": "Verdes · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#047857",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]STAT_GREEN_CNT",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Verdes · Sin comunicación\"\n\treturn u\"Verdes · \" + (unicode(value) + u\" piezas\")"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "type": "ia.container.coord",
+        "meta": {
+          "name": "Cell"
+        },
+        "props": {
+          "mode": "percent",
+          "style": {
+            "backgroundColor": "#e6eef4",
+            "borderRadius": "12px"
+          }
+        },
+        "position": {
+          "basis": "340px",
+          "shrink": 0
+        },
+        "children": [
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "Belt1"
+            },
+            "props": {
+              "text": "",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "backgroundColor": "#cbd8e3",
+                "border": "2px solid #698096",
+                "borderRadius": "8px",
+                "fontWeight": 700,
+                "textAlign": "center",
+                "color": "#13283b"
+              }
+            },
+            "position": {
+              "x": 0.025,
+              "y": 0.04,
+              "width": 0.2,
+              "height": 0.92
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "Belt1Title"
+            },
+            "props": {
+              "text": "BANDA 1",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "fontWeight": 700,
+                "textAlign": "center"
+              }
+            },
+            "position": {
+              "x": 0.045,
+              "y": 0.06,
+              "width": 0.16,
+              "height": 0.15
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "Belt2"
+            },
+            "props": {
+              "text": "BANDA 2",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "backgroundColor": "#cbd8e3",
+                "border": "2px solid #698096",
+                "borderRadius": "8px",
+                "fontWeight": 700,
+                "textAlign": "center",
+                "color": "#13283b"
+              }
+            },
+            "position": {
+              "x": 0.225,
+              "y": 0.04,
+              "width": 0.75,
+              "height": 0.16
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "MOTOR_1"
+            },
+            "props": {
+              "text": "Servo B1",
+              "style": {
+                "minHeight": "34px",
+                "classes": "equipment"
+              }
+            },
+            "position": {
+              "x": 0.258,
+              "y": 0.6,
+              "width": 0.15,
+              "height": 0.12
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "popup",
+                  "scope": "C",
+                  "config": {
+                    "type": "open",
+                    "id": "MOTOR_1",
+                    "title": "Motor 1 · Servomotor Beckhoff",
+                    "viewPath": "Equipment/Servo",
+                    "draggable": true,
+                    "resizable": true,
+                    "showCloseIcon": true,
+                    "modal": false,
+                    "overlayDismiss": false,
+                    "viewportBound": true
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "MOTOR_2"
+            },
+            "props": {
+              "text": "Variador B2",
+              "style": {
+                "minHeight": "34px",
+                "classes": "equipment"
+              }
+            },
+            "position": {
+              "x": 0.81,
+              "y": 0.23,
+              "width": 0.165,
+              "height": 0.12
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "popup",
+                  "scope": "C",
+                  "config": {
+                    "type": "open",
+                    "id": "MOTOR_2",
+                    "title": "Motor 2 · Variador",
+                    "viewPath": "Equipment/VFD",
+                    "draggable": true,
+                    "resizable": true,
+                    "showCloseIcon": true,
+                    "modal": false,
+                    "overlayDismiss": false,
+                    "viewportBound": true
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "RBT_FANUC"
+            },
+            "props": {
+              "text": "Robot FANUC",
+              "style": {
+                "minHeight": "34px",
+                "classes": "equipment"
+              }
+            },
+            "position": {
+              "x": 0.53,
+              "y": 0.58,
+              "width": 0.25,
+              "height": 0.16
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "popup",
+                  "scope": "C",
+                  "config": {
+                    "type": "open",
+                    "id": "RBT_FANUC",
+                    "title": "Robot FANUC",
+                    "viewPath": "Equipment/Robot",
+                    "draggable": true,
+                    "resizable": true,
+                    "showCloseIcon": true,
+                    "modal": false,
+                    "overlayDismiss": false,
+                    "viewportBound": true
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B1_SER_01_ENA_MAN"
+            },
+            "props": {
+              "text": "Servo B1 · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "12px"
+              }
+            },
+            "position": {
+              "x": 0.258,
+              "y": 0.73,
+              "width": 0.22,
+              "height": 0.1
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B1_SER_01_ENA_MAN",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Servo B1 · Sin comunicación\"\n\treturn u\"Servo B1 · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B2_VFD_01_EN_MAN"
+            },
+            "props": {
+              "text": "Variador B2 · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "12px"
+              }
+            },
+            "position": {
+              "x": 0.76,
+              "y": 0.36,
+              "width": 0.215,
+              "height": 0.1
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B2_VFD_01_EN_MAN",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Variador B2 · Sin comunicación\"\n\treturn u\"Variador B2 · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "RB_ROB_01_RDY"
+            },
+            "props": {
+              "text": "Robot listo · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "12px"
+              }
+            },
+            "position": {
+              "x": 0.53,
+              "y": 0.76,
+              "width": 0.25,
+              "height": 0.1
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]RB_ROB_01_RDY",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Robot listo · Sin comunicación\"\n\treturn u\"Robot listo · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "CV_1"
+            },
+            "props": {
+              "text": "CV_1",
+              "style": {
+                "minHeight": "34px",
+                "classes": "equipment"
+              }
+            },
+            "position": {
+              "x": 0.046,
+              "y": 0.245,
+              "width": 0.155,
+              "height": 0.11
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "popup",
+                  "scope": "C",
+                  "config": {
+                    "type": "open",
+                    "id": "CV_1",
+                    "title": "Electroválvula 1",
+                    "viewPath": "Equipment/Valve",
+                    "draggable": true,
+                    "resizable": true,
+                    "showCloseIcon": true,
+                    "modal": false,
+                    "overlayDismiss": false,
+                    "viewportBound": true,
+                    "viewParams": {
+                      "valveId": "CV_1"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "CV_2"
+            },
+            "props": {
+              "text": "CV_2",
+              "style": {
+                "minHeight": "34px",
+                "classes": "equipment"
+              }
+            },
+            "position": {
+              "x": 0.046,
+              "y": 0.405,
+              "width": 0.155,
+              "height": 0.11
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "popup",
+                  "scope": "C",
+                  "config": {
+                    "type": "open",
+                    "id": "CV_2",
+                    "title": "Electroválvula 2",
+                    "viewPath": "Equipment/Valve",
+                    "draggable": true,
+                    "resizable": true,
+                    "showCloseIcon": true,
+                    "modal": false,
+                    "overlayDismiss": false,
+                    "viewportBound": true,
+                    "viewParams": {
+                      "valveId": "CV_2"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "CV_3"
+            },
+            "props": {
+              "text": "CV_3",
+              "style": {
+                "minHeight": "34px",
+                "classes": "equipment"
+              }
+            },
+            "position": {
+              "x": 0.046,
+              "y": 0.565,
+              "width": 0.155,
+              "height": 0.11
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "popup",
+                  "scope": "C",
+                  "config": {
+                    "type": "open",
+                    "id": "CV_3",
+                    "title": "Electroválvula 3",
+                    "viewPath": "Equipment/Valve",
+                    "draggable": true,
+                    "resizable": true,
+                    "showCloseIcon": true,
+                    "modal": false,
+                    "overlayDismiss": false,
+                    "viewportBound": true,
+                    "viewParams": {
+                      "valveId": "CV_3"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "CV_4"
+            },
+            "props": {
+              "text": "CV_4",
+              "style": {
+                "minHeight": "34px",
+                "classes": "equipment"
+              }
+            },
+            "position": {
+              "x": 0.046,
+              "y": 0.725,
+              "width": 0.155,
+              "height": 0.11
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "popup",
+                  "scope": "C",
+                  "config": {
+                    "type": "open",
+                    "id": "CV_4",
+                    "title": "Electroválvula 4",
+                    "viewPath": "Equipment/Valve",
+                    "draggable": true,
+                    "resizable": true,
+                    "showCloseIcon": true,
+                    "modal": false,
+                    "overlayDismiss": false,
+                    "viewportBound": true,
+                    "viewParams": {
+                      "valveId": "CV_4"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "CV_5"
+            },
+            "props": {
+              "text": "CV_5",
+              "style": {
+                "minHeight": "34px",
+                "classes": "equipment"
+              }
+            },
+            "position": {
+              "x": 0.26,
+              "y": 0.24,
+              "width": 0.145,
+              "height": 0.11
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "popup",
+                  "scope": "C",
+                  "config": {
+                    "type": "open",
+                    "id": "CV_5",
+                    "title": "Electroválvula 5",
+                    "viewPath": "Equipment/Valve",
+                    "draggable": true,
+                    "resizable": true,
+                    "showCloseIcon": true,
+                    "modal": false,
+                    "overlayDismiss": false,
+                    "viewportBound": true,
+                    "viewParams": {
+                      "valveId": "CV_5"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "CV_6"
+            },
+            "props": {
+              "text": "CV_6",
+              "style": {
+                "minHeight": "34px",
+                "classes": "equipment"
+              }
+            },
+            "position": {
+              "x": 0.43000000000000005,
+              "y": 0.24,
+              "width": 0.145,
+              "height": 0.11
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "popup",
+                  "scope": "C",
+                  "config": {
+                    "type": "open",
+                    "id": "CV_6",
+                    "title": "Electroválvula 6",
+                    "viewPath": "Equipment/Valve",
+                    "draggable": true,
+                    "resizable": true,
+                    "showCloseIcon": true,
+                    "modal": false,
+                    "overlayDismiss": false,
+                    "viewportBound": true,
+                    "viewParams": {
+                      "valveId": "CV_6"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.input.button",
+            "meta": {
+              "name": "CV_7"
+            },
+            "props": {
+              "text": "CV_7",
+              "style": {
+                "minHeight": "34px",
+                "classes": "equipment"
+              }
+            },
+            "position": {
+              "x": 0.6000000000000001,
+              "y": 0.24,
+              "width": 0.145,
+              "height": 0.11
+            },
+            "events": {
+              "component": {
+                "onActionPerformed": {
+                  "type": "popup",
+                  "scope": "C",
+                  "config": {
+                    "type": "open",
+                    "id": "CV_7",
+                    "title": "Electroválvula 7",
+                    "viewPath": "Equipment/Valve",
+                    "draggable": true,
+                    "resizable": true,
+                    "showCloseIcon": true,
+                    "modal": false,
+                    "overlayDismiss": false,
+                    "viewportBound": true,
+                    "viewParams": {
+                      "valveId": "CV_7"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "StateTitle"
+        },
+        "props": {
+          "text": "Estados de la célula",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "fontWeight": 700
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.container.flex",
+        "meta": {
+          "name": "State"
+        },
+        "props": {
+          "direction": "row",
+          "style": {
+            "gap": "10px"
+          },
+          "wrap": "wrap"
+        },
+        "children": [
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "SCD_EST_AUT"
+            },
+            "props": {
+              "text": "Automático · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]SCD_EST_AUT",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Automático · Sin comunicación\"\n\treturn u\"Automático · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "SCD_EST_MAN"
+            },
+            "props": {
+              "text": "Manual · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]SCD_EST_MAN",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Manual · Sin comunicación\"\n\treturn u\"Manual · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "SCD_EST_RUN"
+            },
+            "props": {
+              "text": "Marcha · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]SCD_EST_RUN",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Marcha · Sin comunicación\"\n\treturn u\"Marcha · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "SCD_EST_STOP"
+            },
+            "props": {
+              "text": "Stop · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]SCD_EST_STOP",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Stop · Sin comunicación\"\n\treturn u\"Stop · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "SCD_EST_REQ_RESET"
+            },
+            "props": {
+              "text": "Reset requerido · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]SCD_EST_REQ_RESET",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Reset requerido · Sin comunicación\"\n\treturn u\"Reset requerido · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "SCD_EST_ALM"
+            },
+            "props": {
+              "text": "Alarma de célula · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]SCD_EST_ALM",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Alarma de célula · Sin comunicación\"\n\treturn u\"Alarma de célula · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "SCD_EST_FAULT"
+            },
+            "props": {
+              "text": "Fallo de célula · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]SCD_EST_FAULT",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Fallo de célula · Sin comunicación\"\n\treturn u\"Fallo de célula · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Band1Title"
+        },
+        "props": {
+          "text": "Sensores de banda 1",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "fontWeight": 700
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.container.flex",
+        "meta": {
+          "name": "Band1Sensors"
+        },
+        "props": {
+          "direction": "row",
+          "style": {
+            "gap": "10px"
+          },
+          "wrap": "wrap"
+        },
+        "children": [
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B1_ZS_01"
+            },
+            "props": {
+              "text": "ZS_01 · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B1_ZS_01",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"ZS_01 · Sin comunicación\"\n\treturn u\"ZS_01 · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B1_ZS_02"
+            },
+            "props": {
+              "text": "ZS_02 · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B1_ZS_02",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"ZS_02 · Sin comunicación\"\n\treturn u\"ZS_02 · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B1_ZS_03"
+            },
+            "props": {
+              "text": "ZS_03 · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B1_ZS_03",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"ZS_03 · Sin comunicación\"\n\treturn u\"ZS_03 · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B1_ZS_04"
+            },
+            "props": {
+              "text": "ZS_04 · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B1_ZS_04",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"ZS_04 · Sin comunicación\"\n\treturn u\"ZS_04 · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B1_ZS_05"
+            },
+            "props": {
+              "text": "ZS_05 · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B1_ZS_05",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"ZS_05 · Sin comunicación\"\n\treturn u\"ZS_05 · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B1_ZS_06"
+            },
+            "props": {
+              "text": "ZS_06 · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B1_ZS_06",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"ZS_06 · Sin comunicación\"\n\treturn u\"ZS_06 · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B1_LS_02"
+            },
+            "props": {
+              "text": "LS_02 · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B1_LS_02",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"LS_02 · Sin comunicación\"\n\treturn u\"LS_02 · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B1_LS_04"
+            },
+            "props": {
+              "text": "LS_04 · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B1_LS_04",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"LS_04 · Sin comunicación\"\n\treturn u\"LS_04 · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B1_XH_01"
+            },
+            "props": {
+              "text": "CV_1 · XH · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B1_XH_01",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"CV_1 · XH · Sin comunicación\"\n\treturn u\"CV_1 · XH · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B1_XL_01"
+            },
+            "props": {
+              "text": "CV_1 · XL · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B1_XL_01",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"CV_1 · XL · Sin comunicación\"\n\treturn u\"CV_1 · XL · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B1_XH_02"
+            },
+            "props": {
+              "text": "CV_2 · XH · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B1_XH_02",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"CV_2 · XH · Sin comunicación\"\n\treturn u\"CV_2 · XH · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B1_XL_02"
+            },
+            "props": {
+              "text": "CV_2 · XL · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B1_XL_02",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"CV_2 · XL · Sin comunicación\"\n\treturn u\"CV_2 · XL · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B1_XH_03"
+            },
+            "props": {
+              "text": "CV_3 · XH · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B1_XH_03",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"CV_3 · XH · Sin comunicación\"\n\treturn u\"CV_3 · XH · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B1_XL_03"
+            },
+            "props": {
+              "text": "CV_3 · XL · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B1_XL_03",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"CV_3 · XL · Sin comunicación\"\n\treturn u\"CV_3 · XL · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B1_XH_04"
+            },
+            "props": {
+              "text": "CV_4 · XH · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B1_XH_04",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"CV_4 · XH · Sin comunicación\"\n\treturn u\"CV_4 · XH · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B1_XL_04"
+            },
+            "props": {
+              "text": "CV_4 · XL · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B1_XL_04",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"CV_4 · XL · Sin comunicación\"\n\treturn u\"CV_4 · XL · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "Band2Title"
+        },
+        "props": {
+          "text": "Sensores de banda 2",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "fontWeight": 700
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.container.flex",
+        "meta": {
+          "name": "Band2Sensors"
+        },
+        "props": {
+          "direction": "row",
+          "style": {
+            "gap": "10px"
+          },
+          "wrap": "wrap"
+        },
+        "children": [
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B2_ZS_07"
+            },
+            "props": {
+              "text": "ZS_07 · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B2_ZS_07",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"ZS_07 · Sin comunicación\"\n\treturn u\"ZS_07 · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B2_ZS_08"
+            },
+            "props": {
+              "text": "ZS_08 · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B2_ZS_08",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"ZS_08 · Sin comunicación\"\n\treturn u\"ZS_08 · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B2_ZS_09"
+            },
+            "props": {
+              "text": "ZS_09 · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B2_ZS_09",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"ZS_09 · Sin comunicación\"\n\treturn u\"ZS_09 · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B2_ZS_10"
+            },
+            "props": {
+              "text": "ZS_10 · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B2_ZS_10",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"ZS_10 · Sin comunicación\"\n\treturn u\"ZS_10 · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B2_XH_05"
+            },
+            "props": {
+              "text": "CV_5 · XH · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B2_XH_05",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"CV_5 · XH · Sin comunicación\"\n\treturn u\"CV_5 · XH · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B2_XL_05"
+            },
+            "props": {
+              "text": "CV_5 · XL · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B2_XL_05",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"CV_5 · XL · Sin comunicación\"\n\treturn u\"CV_5 · XL · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B2_XH_06"
+            },
+            "props": {
+              "text": "CV_6 · XH · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B2_XH_06",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"CV_6 · XH · Sin comunicación\"\n\treturn u\"CV_6 · XH · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B2_XL_06"
+            },
+            "props": {
+              "text": "CV_6 · XL · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B2_XL_06",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"CV_6 · XL · Sin comunicación\"\n\treturn u\"CV_6 · XL · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B2_XH_07"
+            },
+            "props": {
+              "text": "CV_7 · XH · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B2_XH_07",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"CV_7 · XH · Sin comunicación\"\n\treturn u\"CV_7 · XH · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "B2_XL_07"
+            },
+            "props": {
+              "text": "CV_7 · XL · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]B2_XL_07",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"CV_7 · XL · Sin comunicación\"\n\treturn u\"CV_7 · XL · \" + (u\"Activo\" if value else u\"Inactivo\")"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "type": "ia.display.label",
+        "meta": {
+          "name": "CommandTitle"
+        },
+        "props": {
+          "text": "Mandos originales · Solo lectura",
+          "style": {
+            "whiteSpace": "normal",
+            "overflowWrap": "anywhere",
+            "fontWeight": 700
+          }
+        },
+        "position": {
+          "basis": "auto",
+          "shrink": 0
+        }
+      },
+      {
+        "type": "ia.container.flex",
+        "meta": {
+          "name": "Commands"
+        },
+        "props": {
+          "direction": "row",
+          "style": {
+            "gap": "10px"
+          },
+          "wrap": "wrap"
+        },
+        "children": [
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "SCD_CMD_MAN"
+            },
+            "props": {
+              "text": "Manual · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]SCD_CMD_MAN",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Manual · Sin comunicación\"\n\treturn u\"Manual · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "SCD_CMD_AUT"
+            },
+            "props": {
+              "text": "Automático · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]SCD_CMD_AUT",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Automático · Sin comunicación\"\n\treturn u\"Automático · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "SCD_CMD_START"
+            },
+            "props": {
+              "text": "Start · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]SCD_CMD_START",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Start · Sin comunicación\"\n\treturn u\"Start · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "SCD_CMD_STOP"
+            },
+            "props": {
+              "text": "Stop · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]SCD_CMD_STOP",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Stop · Sin comunicación\"\n\treturn u\"Stop · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "type": "ia.display.label",
+            "meta": {
+              "name": "SCD_CMD_RESET"
+            },
+            "props": {
+              "text": "Reset · Sin comunicación",
+              "style": {
+                "whiteSpace": "normal",
+                "overflowWrap": "anywhere",
+                "color": "#2b4257",
+                "classes": "signal",
+                "fontSize": "14px"
+              }
+            },
+            "position": {
+              "basis": "36px",
+              "shrink": 0
+            },
+            "propConfig": {
+              "props.text": {
+                "binding": {
+                  "type": "tag",
+                  "config": {
+                    "mode": "direct",
+                    "tagPath": "[AURA_SIM]SCD_CMD_RESET",
+                    "fallbackDelay": 2.5
+                  },
+                  "transforms": [
+                    {
+                      "type": "script",
+                      "code": "\tif not quality.isGood() or value is None:\n\t\treturn u\"Reset · Sin comunicación\"\n\treturn u\"Reset · \" + (u\"Solicitado\" if value else u\"Sin solicitud\")"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
