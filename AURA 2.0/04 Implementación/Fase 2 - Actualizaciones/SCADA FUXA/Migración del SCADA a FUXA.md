@@ -16,7 +16,7 @@ La copia contiene **103 tags locales** y **15 pantallas editables**. En el edito
 | Alarmas | Tabla de alarmas activas y registro de eventos locales para `SCD_EST_ALM` y `SCD_EST_FAULT`. El reconocimiento corresponde al registro de FUXA. |
 | Auditoría e información | Vista de auditoría con estado vacío hasta recuperar los registros de Ignition. Vista de información con el contexto y la autoría del proyecto original. |
 
-[Exportación de Ignition Vision](../../../../AURA%201.0/maquina%20virtual/SCADA/SCADA_CELULA_FANUC_2026-12-16_1241.zip) · [CJ1M.csv de KepServerEX](../../../../AURA%201.0/maquina%20virtual/OPC%20UA/CJ1M.csv)
+[Exportación de Ignition Vision](../../../../AURA%201.0/Software%20de%20la%20celda/SCADA%20Ignition/Proyecto%20Vision/SCADA_CELULA_FANUC_2026-12-16_1241.zip) · [CJ1M.csv de KepServerEX](../../../../AURA%201.0/Software%20de%20la%20celda/OPC%20UA/CJ1M.csv)
 
 ## Verificación y puesta en servicio
 

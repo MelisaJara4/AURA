@@ -1,0 +1,43 @@
+$ DeviceNet Configurator Generated Electronic Data Sheet 
+$
+
+[File]
+	DescText ="";
+	CreateTime = 04-08-2005;
+	CreateTime = 15:01:29;
+	ModDate = 04-24-2012;
+	ModTime = 20:23:15;
+	Revision = 1.2;
+	HomeURL = "";
+
+[Device]
+	VendCode = 591;
+	VendName = "FANUC Ltd.";
+	ProdType = 12;
+	ProdTypeStr = "";
+	ProdCode = 3;
+	MajRev = 1;
+	MinRev = 2;
+	ProdName = "A20B-8101-0330";
+	Catalog = "";
+	Icon = "";
+
+[IO_Info]
+	Default = 0x0001;
+	PollInfo = 0x0001,
+		1,
+		1;
+	Input1 = 8,
+		0,
+		0x0001,
+		"",
+		6,
+		"20 04 24 64 30 03",
+		"";
+	Output1 = 8,
+		0,
+		0x0001,
+		"",
+		6,
+		"20 04 24 65 30 03",
+		"";

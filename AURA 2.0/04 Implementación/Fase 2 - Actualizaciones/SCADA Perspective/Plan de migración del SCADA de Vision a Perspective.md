@@ -12,9 +12,9 @@ Treat the AURA repository root as the vault root. Read its AGENTS.md first. The 
 
 | Input | Exact location / purpose |
 | --- | --- |
-| Original Vision project | AURA 1.0/maquina virtual/SCADA/SCADA_CELULA_FANUC_2026-12-16_1241/ and its adjacent ZIP; keep both unchanged. |
-| PLC tag inventory | AURA 1.0/maquina virtual/OPC UA/CJ1M.csv (103 entries). |
-| Supplied Gateway backup | C:/Users/mjaramillo/Downloads/Ignition-DOMOOFICINA-094_Ignition-backup-maker20261224-1351.gwbk; 13,022,967 bytes; SHA256 4E3585B6F378A65CDA8A4B86F2F38C92C1255B55C88AA025A651C235E4D880F9. If unavailable, use the user-attached file of the same name or the separately attached (1) copy after verifying identity. Do not publish or commit the backup. |
+| Original Vision project | [Extracted Vision project](../../../../AURA%201.0/Software%20de%20la%20celda/SCADA%20Ignition/Proyecto%20Vision/SCADA_CELULA_FANUC_2026-12-16_1241/) and [adjacent ZIP](../../../../AURA%201.0/Software%20de%20la%20celda/SCADA%20Ignition/Proyecto%20Vision/SCADA_CELULA_FANUC_2026-12-16_1241.zip); keep both unchanged. |
+| PLC tag inventory | [CJ1M.csv](../../../../AURA%201.0/Software%20de%20la%20celda/OPC%20UA/CJ1M.csv) (103 entries). |
+| Supplied Gateway backup | [Maker test backup](../../../../AURA%201.0/Software%20de%20la%20celda/SCADA%20Ignition/Respaldos%20de%20Gateway/Ignition-DOMOOFICINA-094_Ignition-backup-maker20261224-1351.gwbk); 13,022,967 bytes; SHA256 4E3585B6F378A65CDA8A4B86F2F38C92C1255B55C88AA025A651C235E4D880F9. If unavailable, use the user-attached file of the same name or the separately attached (1) copy after verifying identity. Do not publish or commit the backup. |
 | Installed Ignition sample | C:/Program Files/Inductive Automation/Ignition/data/projects/samplequickstart/; read-only native 8.3 schema reference for Perspective components, property bindings, events, view resources, page configuration and historian components. Do not modify the installation or copy sample application content wholesale. |
 | Earlier FUXA conversion | [Bank migration note](../SCADA%20FUXA/Migraci%C3%B3n%20del%20SCADA%20a%20FUXA.md) and its local .fuxap; useful corroborating reference, not a substitute for Vision source. |
 | Output | This note's directory (AURA 2.0/04 Implementación/Fase 2 - Actualizaciones/SCADA Perspective/). Use a new project identity (AURA_PERSPECTIVE_DEV). |
@@ -84,7 +84,7 @@ Se recomienda **importar una copia del proyecto Vision en un Gateway de pruebas,
 
 ## 2. Diagnóstico de la exportación
 
-Fuente principal: [ZIP de SCADA_CELULA_FANUC_2026-12-16_1241](../../../../AURA%201.0/maquina%20virtual/SCADA/SCADA_CELULA_FANUC_2026-12-16_1241.zip) y su carpeta extraída. Se revisaron los recursos JSON, el SQL, el script y las cadenas recuperables de los 15 archivos window.bin mediante descompresión GZIP, sin cargar los objetos serializados.
+Fuente principal: [ZIP de SCADA_CELULA_FANUC_2026-12-16_1241](../../../../AURA%201.0/Software%20de%20la%20celda/SCADA%20Ignition/Proyecto%20Vision/SCADA_CELULA_FANUC_2026-12-16_1241.zip) y su carpeta extraída. Se revisaron los recursos JSON, el SQL, el script y las cadenas recuperables de los 15 archivos window.bin mediante descompresión GZIP, sin cargar los objetos serializados.
 
 | Recurso | Resultado de revisión | Estrategia |
 | --- | --- | --- |
@@ -92,7 +92,7 @@ Fuente principal: [ZIP de SCADA_CELULA_FANUC_2026-12-16_1241](../../../../AURA%2
 | Perspective | page-config/config.json contiene pages vacío; no hay directorio de vistas. Existe session-props con locale es-ES y zona horaria Europe/Madrid. | Crear páginas, vistas y navegación desde cero; revisar las propiedades de sesión. |
 | Scripting | onStartup.py sin lógica; se detectan llamadas system.nav.openWindow, centerWindow y closeParentWindow dentro de las ventanas. | Sustituir navegación por acciones Perspective. Revisar todos los eventos, permisos y bindings originales en Designer; la extracción de cadenas no prueba su comportamiento. |
 | Named Query | getAuditEvents, consulta a audit_events en Sicma21_DB_Local, filtros usuario, fechaInicio y fechaFin; compara marcas en milisegundos. | Reutilizar en una Table con Query Binding, validar parámetros, fechas, límites, disponibilidad y autorización de auditoría. |
-| Tags | 68 nombres distintos detectados en referencias explícitas de ventanas (incluidos [default] y [Sicma21_TagsProvider]); todos aparecen en [CJ1M.csv](../../../../AURA%201.0/maquina%20virtual/OPC%20UA/CJ1M.csv). | Cotejar con exportación real de tags Ignition; usar rutas explícitas de proveedor. El CSV contiene direcciones de memoria, no NodeId OPC confirmados. |
+| Tags | 68 nombres distintos detectados en referencias explícitas de ventanas (incluidos [default] y [Sicma21_TagsProvider]); todos aparecen en [CJ1M.csv](../../../../AURA%201.0/Software%20de%20la%20celda/OPC%20UA/CJ1M.csv). | Cotejar con exportación real de tags Ignition; usar rutas explícitas de proveedor. El CSV contiene direcciones de memoria, no NodeId OPC confirmados. |
 | CSV KepServerEX | 103 entradas: 100 Boolean y 3 Word; 34 Boolean R/W, 66 Boolean RO y 3 Word RO. | Crear inventario de señales y comprobar tipos, permisos, calidad, unidades y dirección de cada una. No trasladar automáticamente el permiso R/W a Perspective. |
 | Históricos | Cadenas de Historian_Sicma21, Alarmas_SICMA21 y getAuditEvents; el proyecto no contiene la base SQLite ni los perfiles Gateway. | Recuperar respaldos y comprobar los datos reales antes de certificar continuidad histórica. |
 | Imágenes | Referencias a Images/Logo_Sicma21.jpg, Images/UPC.png y recursos Builtin. | Recuperar imágenes originales del Gateway o documentación autorizada; comprobar disponibilidad. |

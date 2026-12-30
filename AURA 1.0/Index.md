@@ -2,7 +2,7 @@
 
 Use this index to find the final SICMA21 FANUC robotic cell documents, open the editable project files, and locate earlier versions. Folder links show the project structure. If your Markdown viewer opens only file links, browse the corresponding folders under `TESIS - SICMA21` in File Explorer.
 
-[AURA home](../Inicio%20-%20AURA.md) · [Thesis summary](Resumen%20del%20Proyecto%20V1.0.md) · [AURA 2.0 index](../AURA%202.0/%C3%8Dndice%20AURA%202.0.md)
+[AURA home](../Inicio%20-%20AURA.md) · [Cell software](#Cell%20software) · [Thesis summary](Resumen%20del%20Proyecto%20V1.0.md) · [AURA 2.0 index](../AURA%202.0/%C3%8Dndice%20AURA%202.0.md)
 
 ## Original SICMA21 mini production line
 
@@ -41,11 +41,17 @@ The archived CAD is a reference for the early design. Its exact relationship to 
 | FANUC and DeviceNet | See the [FANUC DeviceNet manual (PDF)](TESIS%20-%20SICMA21/1.%20Fase%20Proyecto/4.%20Programacion/Comunicación_DeviceNET/Manual%20deviceNET%20Fanuc.pdf) and the [DeviceNet manuals folder](TESIS%20-%20SICMA21/1.%20Fase%20Proyecto/4.%20Programacion/Comunicaci%C3%B3n_DeviceNET/) for the R-J3iC maintenance and R30iA DeviceNet manuals. |
 | SCADA and testing | Browse [SCADA screenshots](TESIS%20-%20SICMA21/Anexo/IMG%20SCADA/), [driver–PLC setup captures](TESIS%20-%20SICMA21/Anexo/Adiccional%20Tesis/Comunicacion%20Driver%20-%20PLC/), and [test screenshots](TESIS%20-%20SICMA21/Anexo/Adiccional%20Tesis/pRUEBAS/). Open the [FANUC cell data exchange workbook](TESIS%20-%20SICMA21/Anexo/Adiccional%20Tesis/Fichero_Intercambio_CelulaFanuc_V1.xlsx) or [I/O counts (Word)](TESIS%20-%20SICMA21/Anexo/Adiccional%20Tesis/Cantidad%20de%20entradas%20y%20salidad.docx). |
 
-## Archived SCADA and OPC sources
+## Cell software
 
-- [Original Ignition Vision project ZIP](maquina%20virtual/SCADA/SCADA_CELULA_FANUC_2026-12-16_1241.zip) and [extracted project](maquina%20virtual/SCADA/SCADA_CELULA_FANUC_2026-12-16_1241/). The export contains the 15 Vision windows.
-- [CJ1M signal export](maquina%20virtual/OPC%20UA/CJ1M.csv). KepServerEX reference for the 103 OMRON signals.
-- [Saved Ignition Gateway backup](maquina%20virtual/SCADA/_Ignition-DESKTOP-FJPG40C_Ignition-backup-20261228-1644_.gwbk). The [Vision source inventory](../AURA%202.0/04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20Perspective/Inventario%20de%20fuentes%20Vision.md) records how the backup compares with the project ZIP.
+The [software folder](Software%20de%20la%20celda/) holds the projects and backups copied from the virtual machine. Each folder has a short usage note.
+
+| Area | Contents |
+| --- | --- |
+| [PLC OMRON](Software%20de%20la%20celda/PLC%20OMRON/PLC%20OMRON.md) | Two editable CX-Programmer projects for the PLC, with DeviceNet and CX-Server files. |
+| [Robot FANUC](Software%20de%20la%20celda/Robot%20FANUC/Robot%20FANUC.md) | Six teach-pendant programs, including T1–T4. |
+| [OPC UA](Software%20de%20la%20celda/OPC%20UA/OPC%20UA.md) | KepServerEX tag export for the CJ1M and a simulation demo. |
+| [SCADA Ignition](Software%20de%20la%20celda/SCADA%20Ignition/SCADA%20Ignition.md) | Vision project ZIP, extracted resources and two Gateway backups. |
+| [Cell backups](Software%20de%20la%20celda/Respaldos%20de%20la%20celda/Respaldos%20de%20la%20celda.md) | Original archive with PLC and Toolbus/OPC packages. |
 
 ## Planning, drafts, and archive
 

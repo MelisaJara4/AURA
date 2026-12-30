@@ -14,8 +14,8 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 TOOLS = Path(__file__).resolve().parent
 OUT = TOOLS.parent
 VAULT = OUT.parents[3]
-SOURCE = VAULT / "AURA 1.0/maquina virtual"
-VISION = SOURCE / "SCADA/SCADA_CELULA_FANUC_2026-12-16_1241.zip"
+SOURCE = VAULT / "AURA 1.0/Software de la celda"
+VISION = SOURCE / "SCADA Ignition/Proyecto Vision/SCADA_CELULA_FANUC_2026-12-16_1241.zip"
 CSV = SOURCE / "OPC UA/CJ1M.csv"
 FUXA = OUT.parent / "SCADA FUXA/AURA 2.0 - SCADA FANUC.fuxap"
 BACKUP_NAME = "Ignition-DOMOOFICINA-094_Ignition-backup-maker20261224-1351.gwbk"

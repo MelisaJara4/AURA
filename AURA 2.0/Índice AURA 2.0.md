@@ -4,6 +4,8 @@
 
 Consulta el [[Proyecto Aura|alcance y las fases]], sigue las [tareas de puesta a punto](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/tareas%20de%20fase.md) y documenta los resultados en el [registro de trabajo de AURA 2.0](Tareas.md). Para consultar la tesis, los planos y el estado original de la línea, abre el [índice de AURA 1.0](../AURA%201.0/Index.md).
 
+Los proyectos originales del PLC OMRON, el robot FANUC, OPC UA e Ignition están enlazados en [Software de la celda](../AURA%201.0/Index.md#Cell%20software).
+
 ## Diagnóstico y planificación
 
 - [Informe inicial de la celda](00%20Diagn%C3%B3stico/Informe%20inicial%20de%20la%20celda.md) · Inventario, incidencias D-01 a D-07, comprobaciones pendientes y galería fotográfica.

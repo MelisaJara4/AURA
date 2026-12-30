@@ -34,7 +34,7 @@ Para crear la base de auditoría de ejemplo, ejecuta desde esta carpeta. El arch
 python -X utf8 .\tools\generate.py --audit-db 'C:\ruta\de\banco\AURA_SIM_Auditoria.db'
 ~~~
 
-Configura **Connections → Databases** con el tipo SQLite y la URL `jdbc:sqlite:C:/ruta/de/banco/AURA_SIM_Auditoria.db`. La consulta `getAuditEvents` solo ejecuta un `SELECT` sobre esa conexión. El SQL de producción permanece como referencia en el [ZIP Vision original](../../../../AURA%201.0/maquina%20virtual/SCADA/SCADA_CELULA_FANUC_2026-12-16_1241.zip), bajo `ignition/named-query/getAuditEvents/query.sql`. La adaptación [getAuditEvents.sim.sql](tools/getAuditEvents.sim.sql) usa parámetros y UTC.
+Configura **Connections → Databases** con el tipo SQLite y la URL `jdbc:sqlite:C:/ruta/de/banco/AURA_SIM_Auditoria.db`. La consulta `getAuditEvents` solo ejecuta un `SELECT` sobre esa conexión. El SQL de producción permanece como referencia en el [ZIP Vision original](../../../../AURA%201.0/Software%20de%20la%20celda/SCADA%20Ignition/Proyecto%20Vision/SCADA_CELULA_FANUC_2026-12-16_1241.zip), bajo `ignition/named-query/getAuditEvents/query.sql`. La adaptación [getAuditEvents.sim.sql](tools/getAuditEvents.sim.sql) usa parámetros y UTC.
 
 ## Importar y abrir el proyecto
 
