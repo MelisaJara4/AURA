@@ -9,7 +9,7 @@ Consulta el [[Proyecto Aura|alcance y las fases]], sigue las [tareas de puesta a
 - [Informe inicial de la celda](00%20Diagn%C3%B3stico/Informe%20inicial%20de%20la%20celda.md) · Inventario, incidencias D-01 a D-07, comprobaciones pendientes y galería fotográfica.
 - [Informe inicial del proyecto AURA 2.0](06%20Entregables/Informe%20inicial%20del%20proyecto%20AURA%202.0.md) · Resumen del estado de partida, objetivos, soluciones propuestas y Gantt preliminar de doce semanas.
 - [Presentación inicial del proyecto AURA 2.0 en Canva](https://canva.link/ia5pd8o6368s5vg) · Ocho diapositivas sobre el diagnóstico, las fases, los hitos y los criterios de validación.
-- [reunión del 11 de diciembre de 2026](reunión%20del%2011%20de%20diciembre%20de%202026.md) · Propuesta de prototipo modular, prueba de cámaras en color e histórico de ciclos.
+- [Reunión del 11 de diciembre de 2026](03%20Bit%C3%A1cora/reuni%C3%B3n%20del%2011%20de%20diciembre%20de%202026.md) · Propuesta de prototipo modular, prueba de cámaras en color e histórico de ciclos.
 
 ## Investigación
 
@@ -23,8 +23,9 @@ Consulta el [[Proyecto Aura|alcance y las fases]], sigue las [tareas de puesta a
 | Carpeta | Qué guardar |
 | --- | --- |
 | `00 Diagnóstico` | Inventario del equipo instalado, estado inicial de la celda, incidencias y fotos de partida. |
+| `01 Plan` | [Vista de trabajo reciente](../Inicio%20-%20AURA.md#Trabajo%20reciente), con enlaces a las notas de AURA 2.0. |
 | `02 Investigación` | Fichas técnicas, manuales, comparativas y notas de investigación. Registra la fuente y la fecha de consulta cuando corresponda. |
-| `03 Bitácora` | Una nota por sesión de trabajo con fecha, observaciones, decisiones y próximos pasos. Enlaza los archivos y pruebas de esa sesión. |
+| [03 Bitácora](03%20Bit%C3%A1cora/) | Una nota por sesión de trabajo con fecha, observaciones, decisiones y próximos pasos. Enlaza los archivos y pruebas de esa sesión. |
 | `04 Implementación` | Notas de cambios y archivos editables, como CAD, esquemas y proyectos de PLC. Usa la carpeta de la fase correspondiente. |
 | `05 Pruebas` | Procedimientos de validación, condiciones de prueba, resultados y evidencias. Indica qué se comprobó y qué queda pendiente. |
 | `06 Entregables` | Informes, planos exportados y paquetes de entrega con su fecha o versión. |
@@ -37,13 +38,15 @@ Consulta el [[Proyecto Aura|alcance y las fases]], sigue las [tareas de puesta a
   - [Propuesta de organización del CAD en SOLIDWORKS](06%20Entregables/CAD/Propuesta%20de%20organizaci%C3%B3n%20del%20CAD%20en%20SOLIDWORKS.md). Propuesta inicial archivada con enlaces a los archivos CAD actuales.
 - **Fase 2 - Actualizaciones**. Integración de visión en color con el PLC OMRON original y caja de piezas.
   - [Plan de migración del SCADA de Vision a Perspective](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20Perspective/Plan%20de%20migraci%C3%B3n%20del%20SCADA%20de%20Vision%20a%20Perspective.md). Inventario de las 15 ventanas, reutilización de los tags y plan de pruebas y seguridad.
-  - [Perspective v0.1 e instrucciones de banco](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20Perspective/Instrucciones%20de%20importaci%C3%B3n%20y%20pruebas.md). Paquete generado con cinco páginas, diez popups y 103 tags de memoria. Pruebas en Gateway pendientes.
-  - [Perspective v0.2 — Diseño y pruebas](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20Perspective/Perspective%20v0.2%20-%20Dise%C3%B1o%20y%20pruebas.md). Rediseño visual, seis páginas, diagnóstico de 103 tags y estado de validación en el banco 8089.
-  - [Perspective v0.2.2 - Vista de proceso P&ID](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20Perspective/Perspective%20v0.2%20-%20Dise%C3%B1o%20y%20pruebas.md) — Nueva disposición ilustrativa de la celda; paquete de banco pendiente de prueba en 8090.
+  - [Inventario de fuentes Vision](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20Perspective/Inventario%20de%20fuentes%20Vision.md). Ventanas, señales y comparación del ZIP original con el respaldo de Ignition.
+  - [Perspective v0.1 e instrucciones de banco](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20Perspective/Instrucciones%20de%20importaci%C3%B3n%20y%20pruebas.md). Guía del paquete inicial, sus cinco páginas, diez popups y 103 tags de memoria.
+  - [Diseño y pruebas de Perspective v0.2 y v0.2.1](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20Perspective/Perspective%20v0.2%20-%20Dise%C3%B1o%20y%20pruebas.md). En v0.2.1 se comprobaron las seis páginas, diez popups y cuatro filas de auditoría SQLite en el banco 8089.
+  - [Perspective v0.2.2 y vista de proceso según el P&ID](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20Perspective/Perspective%20v0.2%20-%20Dise%C3%B1o%20y%20pruebas.md#v0.2.2%20-%20Vista%20de%20proceso%20seg%C3%BAn%20P%26ID%20%2829-12-2026%29). Los 103 tags de simulación se verificaron en 8090. Queda pendiente instalar esa versión y comprobar el renderizado y los popups.
   - [Migración del SCADA a FUXA](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/SCADA%20FUXA/Migraci%C3%B3n%20del%20SCADA%20a%20FUXA.md). Copia de banco con 103 tags del CJ1M y las 15 pantallas Vision recreadas.
   - [Mapa de comunicaciones de las cámaras](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/Mapa%20de%20comunicaciones%20de%20las%20c%C3%A1maras.md). Red de visión PoE e intercambio con el OMRON CJ1M-CPU21 mediante KepServerEX y Toolbus.
   - Resumen de comunicaciones de las cámaras AURA 2.0 v2.4 en [PDF](06%20Entregables/Resumen%20de%20comunicaciones%20de%20las%20c%C3%A1maras%20AURA%202.0%20v2.4.pdf) y [Word editable](06%20Entregables/Resumen%20de%20comunicaciones%20de%20las%20c%C3%A1maras%20AURA%202.0%20v2.4.docx). Esquema ilustrado, IP propuestas y comprobaciones del piloto.
   - [Cotización de cámaras v2.0](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/COTIZACION%20v2.0.md). Solicitud de oferta para tres Basler a2A1920-51gcBAS con objetivos, switch PoE con fuente y cuatro latiguillos de visión.
+  - [Cotización inicial de cámaras](04%20Implementaci%C3%B3n/Fase%202%20-%20Actualizaciones/COTIZACION.md). Selección preliminar Daheng y Basler para consultar como antecedente.
 - **Fase 3 - InduBrainAI**. Documentación de la integración con la celda.
   - [Plan de acceso a datos de AURA para InduBrainAI](04%20Implementaci%C3%B3n/Fase%203%20-%20InduBrainAI/Plan%20de%20acceso%20a%20datos%20de%20AURA%20para%20InduBrainAI.md). Histórico de Ignition y SQLite de AURA 1.0, piloto de solo lectura y registro de ciclos para la migración a Siemens.
 

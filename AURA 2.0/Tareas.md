@@ -2,6 +2,10 @@
 
 Track commissioning actions in the [Phase 1 task list](04%20Implementaci%C3%B3n/Fase%201%20-%20Puesta%20a%20punto/tareas%20de%20fase.md).
 
+## 2026-12-30
+
+- Updated the [AURA 1.0 index](../AURA%201.0/Index.md), the [AURA 2.0 index](%C3%8Dndice%20AURA%202.0.md), and the [vault homepage](../Inicio%20-%20AURA.md). Repaired links to archived documents and added the original SCADA sources and Perspective test status. The Perspective test note records that all 103 simulation tags were verified on 8090 after the earlier check. Installation and rendering of v0.2.2 on that Gateway remain pending.
+
 ## 2026-12-29
 
 - Prepared and statically validated Perspective v0.2.2, aligning the process overview with the original P&ID: orthogonal conveyors, seven cylinder/valve stations, two hoppers, the FANUC work zone, and 28 quality-aware sensor indicators. Preserved v0.2.1, all ten equipment popups, and all 103 tag references. Runtime import/rendering on 8090 remains pending.
